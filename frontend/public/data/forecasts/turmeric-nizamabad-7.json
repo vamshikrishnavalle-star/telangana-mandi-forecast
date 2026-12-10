@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-11-19",
-  "currentPrice": 9996,
-  "forecastPrice": 10495,
-  "expectedChangePct": 4.9,
-  "rangeMin": 10066,
-  "rangeMax": 10495,
+  "asOf": "2026-12-10",
+  "currentPrice": 10593,
+  "forecastPrice": 10485,
+  "expectedChangePct": -1.0,
+  "rangeMin": 10485,
+  "rangeMax": 10578,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-11-20",
-      "forecast": 10066,
-      "lower": 9899,
-      "upper": 10233
+      "date": "2026-12-11",
+      "forecast": 10578,
+      "lower": 10396,
+      "upper": 10759
     },
     {
       "day": 2,
-      "date": "2026-11-21",
-      "forecast": 10136,
-      "lower": 9898,
-      "upper": 10374
+      "date": "2026-12-12",
+      "forecast": 10562,
+      "lower": 10305,
+      "upper": 10819
     },
     {
       "day": 3,
-      "date": "2026-11-22",
-      "forecast": 10207,
-      "lower": 9914,
-      "upper": 10500
+      "date": "2026-12-13",
+      "forecast": 10547,
+      "lower": 10232,
+      "upper": 10862
     },
     {
       "day": 4,
-      "date": "2026-11-23",
-      "forecast": 10278,
-      "lower": 9937,
-      "upper": 10619
+      "date": "2026-12-14",
+      "forecast": 10531,
+      "lower": 10167,
+      "upper": 10895
     },
     {
       "day": 5,
-      "date": "2026-11-24",
-      "forecast": 10350,
-      "lower": 9966,
-      "upper": 10734
+      "date": "2026-12-15",
+      "forecast": 10516,
+      "lower": 10109,
+      "upper": 10922
     },
     {
       "day": 6,
-      "date": "2026-11-25",
-      "forecast": 10422,
-      "lower": 9998,
-      "upper": 10846
+      "date": "2026-12-16",
+      "forecast": 10500,
+      "lower": 10055,
+      "upper": 10945
     },
     {
       "day": 7,
-      "date": "2026-11-26",
-      "forecast": 10495,
-      "lower": 10034,
-      "upper": 10956
+      "date": "2026-12-17",
+      "forecast": 10485,
+      "lower": 10004,
+      "upper": 10966
     }
   ]
 }

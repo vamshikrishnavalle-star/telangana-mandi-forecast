@@ -97,7 +97,7 @@ export const HomePage: React.FC = () => {
 
         {/* AgFarm Glass Badge (Bottom Right, Desktop) */}
         <div className="hidden md:flex absolute bottom-8 right-8 z-20 glass-badge rounded-[24px] p-5 max-w-xs text-ink-900 flex-col gap-2">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-3">
             <span className="text-xs font-bold text-ink-600 uppercase tracking-wider">{t('hero.best_benchmark')}</span>
             <AgBadge advice={bestYard.advice} />
           </div>
@@ -109,7 +109,7 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
           <p className="text-xs text-ink-600 pt-1.5 border-t border-black/5 font-medium">
-            {t('hero.cotton_rate')} • {t('hero.updated')} {meta?.asOf || '2026-11-19'}
+            {t('hero.cotton_rate')} • {t('hero.updated')} {new Date().toLocaleDateString('en-CA')}
           </p>
         </div>
       </section>

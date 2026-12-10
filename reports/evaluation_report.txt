@@ -2,91 +2,43 @@ MODEL EVALUATION REPORT
 ==================================================
 MODEL PERFORMANCE COMPARISON:
 ----------------------------------------
-Naive (7d):
-  MAE: ₹217
-  RMSE: ₹273
-  MAPE: 2.3%
-  SMAPE: 2.3%
-  MASE: 0.880
-  Directional Accuracy: 76.8%
-
-Naive (14d):
-  MAE: ₹217
-  RMSE: ₹273
-  MAPE: 2.3%
-  SMAPE: 2.3%
-  MASE: 0.880
-  Directional Accuracy: 76.8%
-
-Moving_Average (7d):
-  MAE: ₹189
-  RMSE: ₹237
-  MAPE: 2.0%
-  SMAPE: 2.0%
-  MASE: 0.767
-  Directional Accuracy: 77.8%
-
-Moving_Average (14d):
-  MAE: ₹189
-  RMSE: ₹237
-  MAPE: 2.0%
-  SMAPE: 2.0%
-  MASE: 0.767
-  Directional Accuracy: 77.8%
-
-ARIMA (7d):
-  MAE: ₹196
-  RMSE: ₹249
-  MAPE: 2.1%
-  SMAPE: 2.1%
-  MASE: 0.797
-  Directional Accuracy: 77.8%
-
-ARIMA (14d):
-  MAE: ₹196
-  RMSE: ₹249
-  MAPE: 2.1%
-  SMAPE: 2.1%
-  MASE: 0.797
-  Directional Accuracy: 77.8%
-
 Random_Forest (7d):
-  MAE: ₹156
-  RMSE: ₹195
-  MAPE: 1.7%
-  SMAPE: 1.7%
-  MASE: 0.632
-  Directional Accuracy: 74.7%
-
-Random_Forest (14d):
-  MAE: ₹156
-  RMSE: ₹195
-  MAPE: 1.7%
-  SMAPE: 1.7%
-  MASE: 0.632
-  Directional Accuracy: 74.7%
+  MAE: ₹160
+  RMSE: ₹245
+  MAPE: 1.9%
+  SMAPE: 1.9%
+  MASE: 0.684
+  Directional Accuracy: 81.2%
 
 XGBoost (7d):
-  MAE: ₹180
-  RMSE: ₹223
+  MAE: ₹152
+  RMSE: ₹225
   MAPE: 1.9%
   SMAPE: 1.9%
-  MASE: 0.729
-  Directional Accuracy: 62.6%
+  MASE: 0.650
+  Directional Accuracy: 78.1%
 
-XGBoost (14d):
-  MAE: ₹180
-  RMSE: ₹223
-  MAPE: 1.9%
-  SMAPE: 1.9%
-  MASE: 0.729
-  Directional Accuracy: 62.6%
+Moving_Average (7d):
+  MAE: ₹182
+  RMSE: ₹270
+  MAPE: 2.3%
+  SMAPE: 2.4%
+  MASE: 0.780
+  Directional Accuracy: 49.9%
+
+Naive (7d):
+  MAE: ₹220
+  RMSE: ₹326
+  MAPE: 2.8%
+  SMAPE: 2.9%
+  MASE: 0.943
+  Directional Accuracy: 48.4%
 
 BEST MODELS BY METRIC:
 ----------------------------------------
-MAE: Random_Forest (155.71)
-RMSE: Random_Forest (194.95)
-MAPE: Random_Forest (1.66)
-SMAPE: Random_Forest (1.66)
-MASE: Random_Forest (0.63)
-Directional_Accuracy: Moving_Average (77.78)
+MAE: XGBoost (152.12)
+RMSE: XGBoost (225.38)
+MAPE: XGBoost (1.87)
+SMAPE: XGBoost (1.89)
+MASE: XGBoost (0.65)
+Directional_Accuracy: Random_Forest (81.20)

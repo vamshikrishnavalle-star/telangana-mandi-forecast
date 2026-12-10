@@ -1,0 +1,59 @@
+name: Daily Mandi ML Pipeline
+
+on:
+  schedule:
+    # Runs daily at 14:30 UTC (20:00 IST, after Telangana mandi auctions close)
+    - cron: "30 14 * * *"
+  workflow_dispatch:
+    inputs:
+      simulate_today:
+        description: "Simulate daily incremental price update if no external API key is set"
+        required: false
+        default: "false"
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-daily-ml-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy scikit-learn requests xgboost statsmodels fastapi uvicorn
+
+      - name: Run End-to-End Daily ML Pipeline
+        env:
+          DATA_GOV_API_KEY: ${{ secrets.DATA_GOV_API_KEY }}
+          DATA_GOV_RESOURCE_ID: ${{ secrets.DATA_GOV_RESOURCE_ID }}
+          TELANGANA_CKAN_RESOURCE_ID: ${{ secrets.TELANGANA_CKAN_RESOURCE_ID }}
+        run: |
+          if [ "${{ github.event.inputs.simulate_today }}" = "true" ]; then
+            python src/daily_pipeline.py --simulate-today
+          else
+            python src/daily_pipeline.py
+          fi
+
+      - name: Commit & Push Updated Forecasts to main (triggers Vercel auto-deploy)
+        run: |
+          git config user.name "smart-mandi-bot"
+          git config user.email "smart-mandi-bot@users.noreply.github.com"
+          git add frontend/public/data/ data/processed/market_data_cleaned.csv reports/
+          if git diff --staged --quiet; then
+            echo "No new price or forecast changes to commit."
+          else
+            git commit -m "chore(pipeline): daily mandi price & ML forecast update ($(date -u +%Y-%m-%d))"
+            git push
+          fi

@@ -221,7 +221,7 @@ const translations: Record<Language, Record<string, string>> = {
     // Footer
     'footer.dept': 'Telangana State Agricultural Marketing Department',
     'footer.disclaimer': 'Prices and forecasts are algorithmic estimates based on historical mandi arrivals, minimum support prices (MSP), and machine learning time-series models. Market conditions may change rapidly due to weather and regional arrivals.',
-    'footer.validation': 'Validated against 76,710 records across Telangana market yards (2020–2026). Data updated as of November 19, 2026.',
+    'footer.validation': 'Validated against {count} records across Telangana market yards ({period}). Data updated as of {date}.',
   },
   te: {
     // Brand & Nav
@@ -431,7 +431,7 @@ const translations: Record<Language, Record<string, string>> = {
     // Footer
     'footer.dept': 'తెలంగాణ రాష్ట్ర వ్యవసాయ మార్కెటింగ్ శాఖ',
     'footer.disclaimer': 'ముఖ్య గమనిక: ధరలు మరియు అంచనాలు చారిత్రక మార్కెట్ రాకలు, కనీస మద్దతు ధరలు (MSP), మరియు మెషిన్ లెర్నింగ్ మోడల్స్ ఆధారంగా రూపొందించిన అంచనాలు మాత్రమే. వాతావరణం మరియు మార్కెట్ రాకలను బట్టి ధరలు మారవచ్చు.',
-    'footer.validation': 'తెలంగాణ మార్కెట్ యార్డులలోని 76,710 రికార్డుల ఆధారంగా ప్రామాణీకరించబడింది (2020–2026). డేటా తాజాకరణ: 19 నవంబర్ 2026.',
+    'footer.validation': 'తెలంగాణ మార్కెట్ యార్డులలోని {count} రికార్డుల ఆధారంగా ప్రామాణీకరించబడింది ({period}). డేటా తాజాకరణ: {date}.',
   },
 };
 

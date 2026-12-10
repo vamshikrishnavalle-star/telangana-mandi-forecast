@@ -1,27 +1,27 @@
 [
   {
-    "model": "Random Forest",
-    "mae": 155.71,
-    "rmse": 194.95,
-    "mape": 1.66,
-    "mase": 0.632,
-    "directionalAccuracy": 74.75
+    "model": "XGBoost",
+    "mae": 152.12,
+    "rmse": 225.38,
+    "mape": 1.87,
+    "mase": 0.65,
+    "directionalAccuracy": 78.09
   },
   {
-    "model": "XGBoost",
-    "mae": 179.63,
-    "rmse": 222.57,
-    "mape": 1.93,
-    "mase": 0.729,
-    "directionalAccuracy": 62.63
+    "model": "Random Forest",
+    "mae": 159.88,
+    "rmse": 245.43,
+    "mape": 1.87,
+    "mase": 0.684,
+    "directionalAccuracy": 81.2
   },
   {
     "model": "Moving Average",
-    "mae": 189.05,
-    "rmse": 237.29,
-    "mape": 2.03,
-    "mase": 0.767,
-    "directionalAccuracy": 77.78
+    "mae": 182.36,
+    "rmse": 269.73,
+    "mape": 2.34,
+    "mase": 0.78,
+    "directionalAccuracy": 49.94
   },
   {
     "model": "ARIMA",
@@ -33,10 +33,10 @@
   },
   {
     "model": "Naive",
-    "mae": 216.84,
-    "rmse": 272.87,
-    "mape": 2.32,
-    "mase": 0.88,
-    "directionalAccuracy": 76.77
+    "mae": 220.45,
+    "rmse": 326.01,
+    "mape": 2.84,
+    "mase": 0.943,
+    "directionalAccuracy": 48.39
   }
 ]

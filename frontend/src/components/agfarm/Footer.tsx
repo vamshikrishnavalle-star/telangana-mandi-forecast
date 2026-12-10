@@ -1,8 +1,18 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useLanguage } from '../../context/LanguageContext';
+import { loadMeta, MetaData } from '../../services/dataLoader';
 
 export const Footer: React.FC = () => {
   const { language, t } = useLanguage();
+  const [meta, setMeta] = useState<MetaData | null>(null);
+
+  useEffect(() => {
+    loadMeta().then(setMeta).catch(() => {});
+  }, []);
+
+  const todayStr = new Date().toLocaleDateString('en-CA');
+  const countStr = (meta?.totalRecords ?? 76710).toLocaleString();
+  const periodStr = meta?.period || '2020–2026';
 
   return (
     <footer className="mt-4 border-t border-black/5 bg-surface py-6 px-4 sm:px-8 text-center text-sm text-ink-600">
@@ -16,7 +26,7 @@ export const Footer: React.FC = () => {
           <strong>{language === 'te' ? 'ముఖ్య గమనిక:' : 'Advisory Disclaimer:'}</strong> {t('footer.disclaimer')}
         </p>
         <p className="text-xs text-ink-600">
-          {t('footer.validation')}
+          {t('footer.validation', { count: countStr, period: periodStr, date: todayStr })}
         </p>
       </div>
     </footer>

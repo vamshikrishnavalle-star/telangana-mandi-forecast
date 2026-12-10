@@ -88,7 +88,7 @@ def prepare_features_for_ml(df, feature_cols):
     y = df['modal_price'].copy()
     
     # Handle missing values
-    X = X.fillna(method='ffill').fillna(method='bfill')
+    X = X.ffill().bfill()
     
     return X, y
 

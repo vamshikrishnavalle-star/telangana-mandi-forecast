@@ -1,1 +1,1262 @@
-[{"date": "2026-05-23", "modal": 2185, "min": 2076, "max": 2294, "arrivals": 1579}, {"date": "2026-05-24", "modal": 2189, "min": 2080, "max": 2298, "arrivals": 1928}, {"date": "2026-05-25", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 2251}, {"date": "2026-05-26", "modal": 2198, "min": 2088, "max": 2308, "arrivals": 2251}, {"date": "2026-05-27", "modal": 2203, "min": 2093, "max": 2313, "arrivals": 1928}, {"date": "2026-05-28", "modal": 2208, "min": 2098, "max": 2318, "arrivals": 1579}, {"date": "2026-05-29", "modal": 2213, "min": 2102, "max": 2324, "arrivals": 1525}, {"date": "2026-05-30", "modal": 2218, "min": 2107, "max": 2329, "arrivals": 1815}, {"date": "2026-05-31", "modal": 2223, "min": 2112, "max": 2334, "arrivals": 2183}, {"date": "2026-06-01", "modal": 2227, "min": 2116, "max": 2338, "arrivals": 2290}, {"date": "2026-06-02", "modal": 2232, "min": 2120, "max": 2344, "arrivals": 2038}, {"date": "2026-06-03", "modal": 2236, "min": 2124, "max": 2348, "arrivals": 1659}, {"date": "2026-06-04", "modal": 2239, "min": 2127, "max": 2351, "arrivals": 1501}, {"date": "2026-06-05", "modal": 2242, "min": 2130, "max": 2354, "arrivals": 1709}, {"date": "2026-06-06", "modal": 2244, "min": 2132, "max": 2356, "arrivals": 2093}, {"date": "2026-06-07", "modal": 2246, "min": 2134, "max": 2358, "arrivals": 2299}, {"date": "2026-06-08", "modal": 2248, "min": 2136, "max": 2360, "arrivals": 2137}, {"date": "2026-06-09", "modal": 2248, "min": 2136, "max": 2360, "arrivals": 1758}, {"date": "2026-06-10", "modal": 2249, "min": 2137, "max": 2361, "arrivals": 1508}, {"date": "2026-06-11", "modal": 2248, "min": 2136, "max": 2360, "arrivals": 1619}, {"date": "2026-06-12", "modal": 2247, "min": 2135, "max": 2359, "arrivals": 1987}, {"date": "2026-06-13", "modal": 2245, "min": 2133, "max": 2357, "arrivals": 2275}, {"date": "2026-06-14", "modal": 2243, "min": 2131, "max": 2355, "arrivals": 2218}, {"date": "2026-06-15", "modal": 2241, "min": 2129, "max": 2353, "arrivals": 1868}, {"date": "2026-06-16", "modal": 2238, "min": 2126, "max": 2350, "arrivals": 1547}, {"date": "2026-06-17", "modal": 2234, "min": 2122, "max": 2346, "arrivals": 1550}, {"date": "2026-06-18", "modal": 2231, "min": 2119, "max": 2343, "arrivals": 1875}, {"date": "2026-06-19", "modal": 2227, "min": 2116, "max": 2338, "arrivals": 2222}, {"date": "2026-06-20", "modal": 2223, "min": 2112, "max": 2334, "arrivals": 2273}, {"date": "2026-06-21", "modal": 2219, "min": 2108, "max": 2330, "arrivals": 1980}, {"date": "2026-06-22", "modal": 2215, "min": 2104, "max": 2326, "arrivals": 1614}, {"date": "2026-06-23", "modal": 2211, "min": 2100, "max": 2322, "arrivals": 1510}, {"date": "2026-06-24", "modal": 2208, "min": 2098, "max": 2318, "arrivals": 1764}, {"date": "2026-06-25", "modal": 2204, "min": 2094, "max": 2314, "arrivals": 2143}, {"date": "2026-06-26", "modal": 2201, "min": 2091, "max": 2311, "arrivals": 2298}, {"date": "2026-06-27", "modal": 2199, "min": 2089, "max": 2309, "arrivals": 2087}, {"date": "2026-06-28", "modal": 2197, "min": 2087, "max": 2307, "arrivals": 1703}, {"date": "2026-06-29", "modal": 2195, "min": 2085, "max": 2305, "arrivals": 1500}, {"date": "2026-06-30", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 1664}, {"date": "2026-07-01", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 2045}, {"date": "2026-07-02", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 2292}, {"date": "2026-07-03", "modal": 2195, "min": 2085, "max": 2305, "arrivals": 2178}, {"date": "2026-07-04", "modal": 2197, "min": 2087, "max": 2307, "arrivals": 1808}, {"date": "2026-07-05", "modal": 2199, "min": 2089, "max": 2309, "arrivals": 1522}, {"date": "2026-07-06", "modal": 2202, "min": 2092, "max": 2312, "arrivals": 1583}, {"date": "2026-07-07", "modal": 2206, "min": 2096, "max": 2316, "arrivals": 1935}, {"date": "2026-07-08", "modal": 2210, "min": 2100, "max": 2320, "arrivals": 2254}, {"date": "2026-07-09", "modal": 2215, "min": 2104, "max": 2326, "arrivals": 2247}, {"date": "2026-07-10", "modal": 2220, "min": 2109, "max": 2331, "arrivals": 1921}, {"date": "2026-07-11", "modal": 2226, "min": 2115, "max": 2337, "arrivals": 1575}, {"date": "2026-07-12", "modal": 2232, "min": 2120, "max": 2344, "arrivals": 1527}, {"date": "2026-07-13", "modal": 2238, "min": 2126, "max": 2350, "arrivals": 1822}, {"date": "2026-07-14", "modal": 2245, "min": 2133, "max": 2357, "arrivals": 2188}, {"date": "2026-07-15", "modal": 2252, "min": 2139, "max": 2365, "arrivals": 2289}, {"date": "2026-07-16", "modal": 2258, "min": 2145, "max": 2371, "arrivals": 2031}, {"date": "2026-07-17", "modal": 2265, "min": 2152, "max": 2378, "arrivals": 1653}, {"date": "2026-07-18", "modal": 2272, "min": 2158, "max": 2386, "arrivals": 1501}, {"date": "2026-07-19", "modal": 2278, "min": 2164, "max": 2392, "arrivals": 1716}, {"date": "2026-07-20", "modal": 2284, "min": 2170, "max": 2398, "arrivals": 2099}, {"date": "2026-07-21", "modal": 2290, "min": 2176, "max": 2404, "arrivals": 2299}, {"date": "2026-07-22", "modal": 2295, "min": 2180, "max": 2410, "arrivals": 2132}, {"date": "2026-07-23", "modal": 2300, "min": 2185, "max": 2415, "arrivals": 1751}, {"date": "2026-07-24", "modal": 2304, "min": 2189, "max": 2419, "arrivals": 1507}, {"date": "2026-07-25", "modal": 2307, "min": 2192, "max": 2422, "arrivals": 1624}, {"date": "2026-07-26", "modal": 2310, "min": 2194, "max": 2426, "arrivals": 1994}, {"date": "2026-07-27", "modal": 2312, "min": 2196, "max": 2428, "arrivals": 2278}, {"date": "2026-07-28", "modal": 2313, "min": 2197, "max": 2429, "arrivals": 2213}, {"date": "2026-07-29", "modal": 2313, "min": 2197, "max": 2429, "arrivals": 1861}, {"date": "2026-07-30", "modal": 2313, "min": 2197, "max": 2429, "arrivals": 1544}, {"date": "2026-07-31", "modal": 2311, "min": 2195, "max": 2427, "arrivals": 1554}, {"date": "2026-08-01", "modal": 2309, "min": 2194, "max": 2424, "arrivals": 1882}, {"date": "2026-08-02", "modal": 2307, "min": 2192, "max": 2422, "arrivals": 2226}, {"date": "2026-08-03", "modal": 2303, "min": 2188, "max": 2418, "arrivals": 2270}, {"date": "2026-08-04", "modal": 2299, "min": 2184, "max": 2414, "arrivals": 1973}, {"date": "2026-08-05", "modal": 2294, "min": 2179, "max": 2409, "arrivals": 1609}, {"date": "2026-08-06", "modal": 2289, "min": 2175, "max": 2403, "arrivals": 1511}, {"date": "2026-08-07", "modal": 2283, "min": 2169, "max": 2397, "arrivals": 1771}, {"date": "2026-08-08", "modal": 2277, "min": 2163, "max": 2391, "arrivals": 2149}, {"date": "2026-08-09", "modal": 2271, "min": 2157, "max": 2385, "arrivals": 2297}, {"date": "2026-08-10", "modal": 2264, "min": 2151, "max": 2377, "arrivals": 2080}, {"date": "2026-08-11", "modal": 2257, "min": 2144, "max": 2370, "arrivals": 1697}, {"date": "2026-08-12", "modal": 2250, "min": 2138, "max": 2362, "arrivals": 1500}, {"date": "2026-08-13", "modal": 2244, "min": 2132, "max": 2356, "arrivals": 1670}, {"date": "2026-08-14", "modal": 2237, "min": 2125, "max": 2349, "arrivals": 2051}, {"date": "2026-08-15", "modal": 2231, "min": 2119, "max": 2343, "arrivals": 2293}, {"date": "2026-08-16", "modal": 2224, "min": 2113, "max": 2335, "arrivals": 2173}, {"date": "2026-08-17", "modal": 2219, "min": 2108, "max": 2330, "arrivals": 1801}, {"date": "2026-08-18", "modal": 2214, "min": 2103, "max": 2325, "arrivals": 1520}, {"date": "2026-08-19", "modal": 2209, "min": 2099, "max": 2319, "arrivals": 1588}, {"date": "2026-08-20", "modal": 2205, "min": 2095, "max": 2315, "arrivals": 1942}, {"date": "2026-08-21", "modal": 2201, "min": 2091, "max": 2311, "arrivals": 2257}, {"date": "2026-08-22", "modal": 2198, "min": 2088, "max": 2308, "arrivals": 2244}, {"date": "2026-08-23", "modal": 2196, "min": 2086, "max": 2306, "arrivals": 1914}, {"date": "2026-08-24", "modal": 2195, "min": 2085, "max": 2305, "arrivals": 1571}, {"date": "2026-08-25", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 1530}, {"date": "2026-08-26", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 1829}, {"date": "2026-08-27", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 2193}, {"date": "2026-08-28", "modal": 2195, "min": 2085, "max": 2305, "arrivals": 2287}, {"date": "2026-08-29", "modal": 2197, "min": 2087, "max": 2307, "arrivals": 2025}, {"date": "2026-08-30", "modal": 2199, "min": 2089, "max": 2309, "arrivals": 1648}, {"date": "2026-08-31", "modal": 2202, "min": 2092, "max": 2312, "arrivals": 1502}, {"date": "2026-09-01", "modal": 2205, "min": 2095, "max": 2315, "arrivals": 1722}, {"date": "2026-09-02", "modal": 2208, "min": 2098, "max": 2318, "arrivals": 2105}, {"date": "2026-09-03", "modal": 2212, "min": 2101, "max": 2323, "arrivals": 2299}, {"date": "2026-09-04", "modal": 2216, "min": 2105, "max": 2327, "arrivals": 2126}, {"date": "2026-09-05", "modal": 2220, "min": 2109, "max": 2331, "arrivals": 1744}, {"date": "2026-09-06", "modal": 2224, "min": 2113, "max": 2335, "arrivals": 1505}, {"date": "2026-09-07", "modal": 2228, "min": 2117, "max": 2339, "arrivals": 1629}, {"date": "2026-09-08", "modal": 2232, "min": 2120, "max": 2344, "arrivals": 2001}, {"date": "2026-09-09", "modal": 2235, "min": 2123, "max": 2347, "arrivals": 2280}, {"date": "2026-09-10", "modal": 2238, "min": 2126, "max": 2350, "arrivals": 2209}, {"date": "2026-09-11", "modal": 2241, "min": 2129, "max": 2353, "arrivals": 1854}, {"date": "2026-09-12", "modal": 2244, "min": 2132, "max": 2356, "arrivals": 1540}, {"date": "2026-09-13", "modal": 2246, "min": 2134, "max": 2358, "arrivals": 1557}, {"date": "2026-09-14", "modal": 2247, "min": 2135, "max": 2359, "arrivals": 1889}, {"date": "2026-09-15", "modal": 2248, "min": 2136, "max": 2360, "arrivals": 2230}, {"date": "2026-09-16", "modal": 2249, "min": 2137, "max": 2361, "arrivals": 2268}, {"date": "2026-09-17", "modal": 2248, "min": 2136, "max": 2360, "arrivals": 1966}, {"date": "2026-09-18", "modal": 2247, "min": 2135, "max": 2359, "arrivals": 1604}, {"date": "2026-09-19", "modal": 2246, "min": 2134, "max": 2358, "arrivals": 1513}, {"date": "2026-09-20", "modal": 2244, "min": 2132, "max": 2356, "arrivals": 1778}, {"date": "2026-09-21", "modal": 2241, "min": 2129, "max": 2353, "arrivals": 2154}, {"date": "2026-09-22", "modal": 2238, "min": 2126, "max": 2350, "arrivals": 2297}, {"date": "2026-09-23", "modal": 2235, "min": 2123, "max": 2347, "arrivals": 2074}, {"date": "2026-09-24", "modal": 2231, "min": 2119, "max": 2343, "arrivals": 1691}, {"date": "2026-09-25", "modal": 2227, "min": 2116, "max": 2338, "arrivals": 1500}, {"date": "2026-09-26", "modal": 2222, "min": 2111, "max": 2333, "arrivals": 1676}, {"date": "2026-09-27", "modal": 2217, "min": 2106, "max": 2328, "arrivals": 2058}, {"date": "2026-09-28", "modal": 2212, "min": 2101, "max": 2323, "arrivals": 2294}, {"date": "2026-09-29", "modal": 2207, "min": 2097, "max": 2317, "arrivals": 2168}, {"date": "2026-09-30", "modal": 2202, "min": 2092, "max": 2312, "arrivals": 1795}, {"date": "2026-10-01", "modal": 2197, "min": 2087, "max": 2307, "arrivals": 1518}, {"date": "2026-10-02", "modal": 2193, "min": 2083, "max": 2303, "arrivals": 1592}, {"date": "2026-10-03", "modal": 2188, "min": 2079, "max": 2297, "arrivals": 1949}, {"date": "2026-10-04", "modal": 2184, "min": 2075, "max": 2293, "arrivals": 2260}, {"date": "2026-10-05", "modal": 2181, "min": 2072, "max": 2290, "arrivals": 2240}, {"date": "2026-10-06", "modal": 2178, "min": 2069, "max": 2287, "arrivals": 1907}, {"date": "2026-10-07", "modal": 2175, "min": 2066, "max": 2284, "arrivals": 1567}, {"date": "2026-10-08", "modal": 2173, "min": 2064, "max": 2282, "arrivals": 1533}, {"date": "2026-10-09", "modal": 2172, "min": 2063, "max": 2281, "arrivals": 1836}, {"date": "2026-10-10", "modal": 2172, "min": 2063, "max": 2281, "arrivals": 2198}, {"date": "2026-10-11", "modal": 2172, "min": 2063, "max": 2281, "arrivals": 2285}, {"date": "2026-10-12", "modal": 2173, "min": 2064, "max": 2282, "arrivals": 2018}, {"date": "2026-10-13", "modal": 2175, "min": 2066, "max": 2284, "arrivals": 1642}, {"date": "2026-10-14", "modal": 2177, "min": 2068, "max": 2286, "arrivals": 1503}, {"date": "2026-10-15", "modal": 2181, "min": 2072, "max": 2290, "arrivals": 1728}, {"date": "2026-10-16", "modal": 2185, "min": 2076, "max": 2294, "arrivals": 2111}, {"date": "2026-10-17", "modal": 2189, "min": 2080, "max": 2298, "arrivals": 2299}, {"date": "2026-10-18", "modal": 2194, "min": 2084, "max": 2304, "arrivals": 2120}, {"date": "2026-10-19", "modal": 2200, "min": 2090, "max": 2310, "arrivals": 1738}, {"date": "2026-10-20", "modal": 2206, "min": 2096, "max": 2316, "arrivals": 1504}, {"date": "2026-10-21", "modal": 2213, "min": 2102, "max": 2324, "arrivals": 1634}, {"date": "2026-10-22", "modal": 2220, "min": 2109, "max": 2331, "arrivals": 2008}, {"date": "2026-10-23", "modal": 2227, "min": 2116, "max": 2338, "arrivals": 2282}, {"date": "2026-10-24", "modal": 2234, "min": 2122, "max": 2346, "arrivals": 2205}, {"date": "2026-10-25", "modal": 2242, "min": 2130, "max": 2354, "arrivals": 1847}, {"date": "2026-10-26", "modal": 2249, "min": 2137, "max": 2361, "arrivals": 1537}, {"date": "2026-10-27", "modal": 2256, "min": 2143, "max": 2369, "arrivals": 1561}, {"date": "2026-10-28", "modal": 2264, "min": 2151, "max": 2377, "arrivals": 1896}, {"date": "2026-10-29", "modal": 2270, "min": 2156, "max": 2384, "arrivals": 2234}, {"date": "2026-10-30", "modal": 2277, "min": 2163, "max": 2391, "arrivals": 2265}, {"date": "2026-10-31", "modal": 2283, "min": 2169, "max": 2397, "arrivals": 1959}, {"date": "2026-11-01", "modal": 2288, "min": 2174, "max": 2402, "arrivals": 1599}, {"date": "2026-11-02", "modal": 2293, "min": 2178, "max": 2408, "arrivals": 1515}, {"date": "2026-11-03", "modal": 2297, "min": 2182, "max": 2412, "arrivals": 1784}, {"date": "2026-11-04", "modal": 2300, "min": 2185, "max": 2415, "arrivals": 2160}, {"date": "2026-11-05", "modal": 2303, "min": 2188, "max": 2418, "arrivals": 2296}, {"date": "2026-11-06", "modal": 2305, "min": 2190, "max": 2420, "arrivals": 2068}, {"date": "2026-11-07", "modal": 2306, "min": 2191, "max": 2421, "arrivals": 1685}, {"date": "2026-11-08", "modal": 2306, "min": 2191, "max": 2421, "arrivals": 1500}, {"date": "2026-11-09", "modal": 2306, "min": 2191, "max": 2421, "arrivals": 1682}, {"date": "2026-11-10", "modal": 2305, "min": 2190, "max": 2420, "arrivals": 2064}, {"date": "2026-11-11", "modal": 2303, "min": 2188, "max": 2418, "arrivals": 2295}, {"date": "2026-11-12", "modal": 2300, "min": 2185, "max": 2415, "arrivals": 2162}, {"date": "2026-11-13", "modal": 2297, "min": 2182, "max": 2412, "arrivals": 1788}, {"date": "2026-11-14", "modal": 2293, "min": 2178, "max": 2408, "arrivals": 1516}, {"date": "2026-11-15", "modal": 2289, "min": 2175, "max": 2403, "arrivals": 1597}, {"date": "2026-11-16", "modal": 2284, "min": 2170, "max": 2398, "arrivals": 1956}, {"date": "2026-11-17", "modal": 2279, "min": 2165, "max": 2393, "arrivals": 2263}, {"date": "2026-11-18", "modal": 2274, "min": 2160, "max": 2388, "arrivals": 2236}, {"date": "2026-11-19", "modal": 2269, "min": 2156, "max": 2382, "arrivals": 1900}]
+[
+  {
+    "date": "2026-06-14",
+    "modal": 2561,
+    "min": 2305,
+    "max": 2817,
+    "arrivals": 542
+  },
+  {
+    "date": "2026-06-15",
+    "modal": 2572,
+    "min": 2315,
+    "max": 2829,
+    "arrivals": 252
+  },
+  {
+    "date": "2026-06-16",
+    "modal": 2577,
+    "min": 2319,
+    "max": 2834,
+    "arrivals": 410
+  },
+  {
+    "date": "2026-06-17",
+    "modal": 2629,
+    "min": 2366,
+    "max": 2891,
+    "arrivals": 747
+  },
+  {
+    "date": "2026-06-18",
+    "modal": 2636,
+    "min": 2372,
+    "max": 2899,
+    "arrivals": 352
+  },
+  {
+    "date": "2026-06-19",
+    "modal": 2513,
+    "min": 2262,
+    "max": 2765,
+    "arrivals": 197
+  },
+  {
+    "date": "2026-06-20",
+    "modal": 2593,
+    "min": 2334,
+    "max": 2852,
+    "arrivals": 358
+  },
+  {
+    "date": "2026-06-21",
+    "modal": 2516,
+    "min": 2265,
+    "max": 2768,
+    "arrivals": 892
+  },
+  {
+    "date": "2026-06-22",
+    "modal": 2612,
+    "min": 2351,
+    "max": 2873,
+    "arrivals": 567
+  },
+  {
+    "date": "2026-06-23",
+    "modal": 2600,
+    "min": 2340,
+    "max": 2860,
+    "arrivals": 823
+  },
+  {
+    "date": "2026-06-24",
+    "modal": 2573,
+    "min": 2316,
+    "max": 2830,
+    "arrivals": 623
+  },
+  {
+    "date": "2026-06-25",
+    "modal": 2637,
+    "min": 2373,
+    "max": 2901,
+    "arrivals": 871
+  },
+  {
+    "date": "2026-06-26",
+    "modal": 2583,
+    "min": 2325,
+    "max": 2841,
+    "arrivals": 746
+  },
+  {
+    "date": "2026-06-27",
+    "modal": 2473,
+    "min": 2226,
+    "max": 2721,
+    "arrivals": 923
+  },
+  {
+    "date": "2026-06-28",
+    "modal": 2608,
+    "min": 2348,
+    "max": 2869,
+    "arrivals": 651
+  },
+  {
+    "date": "2026-06-29",
+    "modal": 2506,
+    "min": 2255,
+    "max": 2757,
+    "arrivals": 230
+  },
+  {
+    "date": "2026-06-30",
+    "modal": 2544,
+    "min": 2290,
+    "max": 2799,
+    "arrivals": 503
+  },
+  {
+    "date": "2026-07-01",
+    "modal": 2488,
+    "min": 2239,
+    "max": 2736,
+    "arrivals": 418
+  },
+  {
+    "date": "2026-07-02",
+    "modal": 2491,
+    "min": 2242,
+    "max": 2740,
+    "arrivals": 33
+  },
+  {
+    "date": "2026-07-03",
+    "modal": 2529,
+    "min": 2276,
+    "max": 2781,
+    "arrivals": 466
+  },
+  {
+    "date": "2026-07-04",
+    "modal": 2560,
+    "min": 2304,
+    "max": 2816,
+    "arrivals": 404
+  },
+  {
+    "date": "2026-07-05",
+    "modal": 2481,
+    "min": 2233,
+    "max": 2729,
+    "arrivals": 531
+  },
+  {
+    "date": "2026-07-06",
+    "modal": 2544,
+    "min": 2290,
+    "max": 2798,
+    "arrivals": 730
+  },
+  {
+    "date": "2026-07-07",
+    "modal": 2501,
+    "min": 2250,
+    "max": 2751,
+    "arrivals": 585
+  },
+  {
+    "date": "2026-07-08",
+    "modal": 2505,
+    "min": 2254,
+    "max": 2755,
+    "arrivals": 441
+  },
+  {
+    "date": "2026-07-09",
+    "modal": 2388,
+    "min": 2149,
+    "max": 2626,
+    "arrivals": 541
+  },
+  {
+    "date": "2026-07-10",
+    "modal": 2448,
+    "min": 2204,
+    "max": 2693,
+    "arrivals": 674
+  },
+  {
+    "date": "2026-07-11",
+    "modal": 2451,
+    "min": 2206,
+    "max": 2696,
+    "arrivals": 386
+  },
+  {
+    "date": "2026-07-12",
+    "modal": 2454,
+    "min": 2208,
+    "max": 2699,
+    "arrivals": 606
+  },
+  {
+    "date": "2026-07-13",
+    "modal": 2485,
+    "min": 2236,
+    "max": 2733,
+    "arrivals": 613
+  },
+  {
+    "date": "2026-07-14",
+    "modal": 2343,
+    "min": 2109,
+    "max": 2577,
+    "arrivals": 898
+  },
+  {
+    "date": "2026-07-15",
+    "modal": 2442,
+    "min": 2198,
+    "max": 2687,
+    "arrivals": 653
+  },
+  {
+    "date": "2026-07-16",
+    "modal": 2533,
+    "min": 2280,
+    "max": 2786,
+    "arrivals": 642
+  },
+  {
+    "date": "2026-07-17",
+    "modal": 2454,
+    "min": 2209,
+    "max": 2699,
+    "arrivals": 432
+  },
+  {
+    "date": "2026-07-18",
+    "modal": 2527,
+    "min": 2274,
+    "max": 2780,
+    "arrivals": 500
+  },
+  {
+    "date": "2026-07-19",
+    "modal": 2448,
+    "min": 2204,
+    "max": 2693,
+    "arrivals": 614
+  },
+  {
+    "date": "2026-07-20",
+    "modal": 2640,
+    "min": 2376,
+    "max": 2904,
+    "arrivals": 415
+  },
+  {
+    "date": "2026-07-21",
+    "modal": 2532,
+    "min": 2279,
+    "max": 2786,
+    "arrivals": 545
+  },
+  {
+    "date": "2026-07-22",
+    "modal": 2481,
+    "min": 2233,
+    "max": 2729,
+    "arrivals": 661
+  },
+  {
+    "date": "2026-07-23",
+    "modal": 2551,
+    "min": 2296,
+    "max": 2806,
+    "arrivals": 390
+  },
+  {
+    "date": "2026-07-24",
+    "modal": 2589,
+    "min": 2330,
+    "max": 2848,
+    "arrivals": 502
+  },
+  {
+    "date": "2026-07-25",
+    "modal": 2568,
+    "min": 2311,
+    "max": 2824,
+    "arrivals": 568
+  },
+  {
+    "date": "2026-07-26",
+    "modal": 2505,
+    "min": 2255,
+    "max": 2756,
+    "arrivals": 498
+  },
+  {
+    "date": "2026-07-27",
+    "modal": 2544,
+    "min": 2289,
+    "max": 2798,
+    "arrivals": 280
+  },
+  {
+    "date": "2026-07-28",
+    "modal": 2525,
+    "min": 2273,
+    "max": 2778,
+    "arrivals": 762
+  },
+  {
+    "date": "2026-07-29",
+    "modal": 2534,
+    "min": 2280,
+    "max": 2787,
+    "arrivals": 150
+  },
+  {
+    "date": "2026-07-30",
+    "modal": 2420,
+    "min": 2178,
+    "max": 2662,
+    "arrivals": 504
+  },
+  {
+    "date": "2026-07-31",
+    "modal": 2456,
+    "min": 2210,
+    "max": 2701,
+    "arrivals": 677
+  },
+  {
+    "date": "2026-08-01",
+    "modal": 2416,
+    "min": 2174,
+    "max": 2658,
+    "arrivals": 610
+  },
+  {
+    "date": "2026-08-02",
+    "modal": 2561,
+    "min": 2305,
+    "max": 2817,
+    "arrivals": 504
+  },
+  {
+    "date": "2026-08-03",
+    "modal": 2384,
+    "min": 2145,
+    "max": 2622,
+    "arrivals": 579
+  },
+  {
+    "date": "2026-08-04",
+    "modal": 2461,
+    "min": 2215,
+    "max": 2708,
+    "arrivals": 550
+  },
+  {
+    "date": "2026-08-05",
+    "modal": 2527,
+    "min": 2274,
+    "max": 2779,
+    "arrivals": 262
+  },
+  {
+    "date": "2026-08-06",
+    "modal": 2504,
+    "min": 2254,
+    "max": 2755,
+    "arrivals": 378
+  },
+  {
+    "date": "2026-08-07",
+    "modal": 2527,
+    "min": 2275,
+    "max": 2780,
+    "arrivals": 75
+  },
+  {
+    "date": "2026-08-08",
+    "modal": 2578,
+    "min": 2320,
+    "max": 2836,
+    "arrivals": 445
+  },
+  {
+    "date": "2026-08-09",
+    "modal": 2372,
+    "min": 2135,
+    "max": 2609,
+    "arrivals": 681
+  },
+  {
+    "date": "2026-08-10",
+    "modal": 2475,
+    "min": 2228,
+    "max": 2723,
+    "arrivals": 590
+  },
+  {
+    "date": "2026-08-11",
+    "modal": 2500,
+    "min": 2250,
+    "max": 2750,
+    "arrivals": 507
+  },
+  {
+    "date": "2026-08-12",
+    "modal": 2427,
+    "min": 2184,
+    "max": 2670,
+    "arrivals": 268
+  },
+  {
+    "date": "2026-08-13",
+    "modal": 2438,
+    "min": 2194,
+    "max": 2681,
+    "arrivals": 397
+  },
+  {
+    "date": "2026-08-14",
+    "modal": 2444,
+    "min": 2200,
+    "max": 2688,
+    "arrivals": 522
+  },
+  {
+    "date": "2026-08-15",
+    "modal": 2549,
+    "min": 2294,
+    "max": 2804,
+    "arrivals": 350
+  },
+  {
+    "date": "2026-08-16",
+    "modal": 2436,
+    "min": 2192,
+    "max": 2680,
+    "arrivals": 412
+  },
+  {
+    "date": "2026-08-17",
+    "modal": 2360,
+    "min": 2124,
+    "max": 2596,
+    "arrivals": 1082
+  },
+  {
+    "date": "2026-08-18",
+    "modal": 2388,
+    "min": 2149,
+    "max": 2627,
+    "arrivals": 573
+  },
+  {
+    "date": "2026-08-19",
+    "modal": 2546,
+    "min": 2292,
+    "max": 2801,
+    "arrivals": 252
+  },
+  {
+    "date": "2026-08-20",
+    "modal": 2497,
+    "min": 2247,
+    "max": 2747,
+    "arrivals": 192
+  },
+  {
+    "date": "2026-08-21",
+    "modal": 2396,
+    "min": 2157,
+    "max": 2636,
+    "arrivals": 612
+  },
+  {
+    "date": "2026-08-22",
+    "modal": 2428,
+    "min": 2185,
+    "max": 2671,
+    "arrivals": 790
+  },
+  {
+    "date": "2026-08-23",
+    "modal": 2452,
+    "min": 2207,
+    "max": 2697,
+    "arrivals": 604
+  },
+  {
+    "date": "2026-08-24",
+    "modal": 2403,
+    "min": 2163,
+    "max": 2643,
+    "arrivals": 292
+  },
+  {
+    "date": "2026-08-25",
+    "modal": 2375,
+    "min": 2138,
+    "max": 2613,
+    "arrivals": 313
+  },
+  {
+    "date": "2026-08-26",
+    "modal": 2403,
+    "min": 2162,
+    "max": 2643,
+    "arrivals": 731
+  },
+  {
+    "date": "2026-08-27",
+    "modal": 2469,
+    "min": 2222,
+    "max": 2716,
+    "arrivals": 244
+  },
+  {
+    "date": "2026-08-28",
+    "modal": 2420,
+    "min": 2178,
+    "max": 2662,
+    "arrivals": 493
+  },
+  {
+    "date": "2026-08-29",
+    "modal": 2620,
+    "min": 2358,
+    "max": 2882,
+    "arrivals": 501
+  },
+  {
+    "date": "2026-08-30",
+    "modal": 2472,
+    "min": 2224,
+    "max": 2719,
+    "arrivals": 301
+  },
+  {
+    "date": "2026-08-31",
+    "modal": 2488,
+    "min": 2239,
+    "max": 2736,
+    "arrivals": 776
+  },
+  {
+    "date": "2026-09-01",
+    "modal": 2414,
+    "min": 2173,
+    "max": 2655,
+    "arrivals": 623
+  },
+  {
+    "date": "2026-09-02",
+    "modal": 2458,
+    "min": 2212,
+    "max": 2703,
+    "arrivals": 513
+  },
+  {
+    "date": "2026-09-03",
+    "modal": 2500,
+    "min": 2250,
+    "max": 2750,
+    "arrivals": 340
+  },
+  {
+    "date": "2026-09-04",
+    "modal": 2371,
+    "min": 2134,
+    "max": 2608,
+    "arrivals": 500
+  },
+  {
+    "date": "2026-09-05",
+    "modal": 2401,
+    "min": 2161,
+    "max": 2641,
+    "arrivals": 10
+  },
+  {
+    "date": "2026-09-06",
+    "modal": 2379,
+    "min": 2141,
+    "max": 2617,
+    "arrivals": 73
+  },
+  {
+    "date": "2026-09-07",
+    "modal": 2404,
+    "min": 2163,
+    "max": 2644,
+    "arrivals": 642
+  },
+  {
+    "date": "2026-09-08",
+    "modal": 2426,
+    "min": 2184,
+    "max": 2669,
+    "arrivals": 526
+  },
+  {
+    "date": "2026-09-09",
+    "modal": 2414,
+    "min": 2172,
+    "max": 2655,
+    "arrivals": 542
+  },
+  {
+    "date": "2026-09-10",
+    "modal": 2592,
+    "min": 2333,
+    "max": 2852,
+    "arrivals": 429
+  },
+  {
+    "date": "2026-09-11",
+    "modal": 2422,
+    "min": 2180,
+    "max": 2664,
+    "arrivals": 327
+  },
+  {
+    "date": "2026-09-12",
+    "modal": 2309,
+    "min": 2078,
+    "max": 2540,
+    "arrivals": 553
+  },
+  {
+    "date": "2026-09-13",
+    "modal": 2491,
+    "min": 2242,
+    "max": 2740,
+    "arrivals": 964
+  },
+  {
+    "date": "2026-09-14",
+    "modal": 2412,
+    "min": 2171,
+    "max": 2653,
+    "arrivals": 448
+  },
+  {
+    "date": "2026-09-15",
+    "modal": 2479,
+    "min": 2231,
+    "max": 2727,
+    "arrivals": 842
+  },
+  {
+    "date": "2026-09-16",
+    "modal": 2349,
+    "min": 2114,
+    "max": 2584,
+    "arrivals": 632
+  },
+  {
+    "date": "2026-09-17",
+    "modal": 2533,
+    "min": 2279,
+    "max": 2786,
+    "arrivals": 450
+  },
+  {
+    "date": "2026-09-18",
+    "modal": 2354,
+    "min": 2118,
+    "max": 2589,
+    "arrivals": 657
+  },
+  {
+    "date": "2026-09-19",
+    "modal": 2342,
+    "min": 2108,
+    "max": 2576,
+    "arrivals": 738
+  },
+  {
+    "date": "2026-09-20",
+    "modal": 2542,
+    "min": 2288,
+    "max": 2797,
+    "arrivals": 399
+  },
+  {
+    "date": "2026-09-21",
+    "modal": 2522,
+    "min": 2270,
+    "max": 2775,
+    "arrivals": 626
+  },
+  {
+    "date": "2026-09-22",
+    "modal": 2506,
+    "min": 2256,
+    "max": 2757,
+    "arrivals": 370
+  },
+  {
+    "date": "2026-09-23",
+    "modal": 2460,
+    "min": 2214,
+    "max": 2706,
+    "arrivals": 548
+  },
+  {
+    "date": "2026-09-24",
+    "modal": 2376,
+    "min": 2138,
+    "max": 2613,
+    "arrivals": 429
+  },
+  {
+    "date": "2026-09-25",
+    "modal": 2458,
+    "min": 2212,
+    "max": 2703,
+    "arrivals": 275
+  },
+  {
+    "date": "2026-09-26",
+    "modal": 2351,
+    "min": 2116,
+    "max": 2586,
+    "arrivals": 244
+  },
+  {
+    "date": "2026-09-27",
+    "modal": 2376,
+    "min": 2139,
+    "max": 2614,
+    "arrivals": 557
+  },
+  {
+    "date": "2026-09-28",
+    "modal": 2393,
+    "min": 2153,
+    "max": 2632,
+    "arrivals": 755
+  },
+  {
+    "date": "2026-09-29",
+    "modal": 2336,
+    "min": 2103,
+    "max": 2570,
+    "arrivals": 602
+  },
+  {
+    "date": "2026-09-30",
+    "modal": 2401,
+    "min": 2161,
+    "max": 2641,
+    "arrivals": 479
+  },
+  {
+    "date": "2026-10-01",
+    "modal": 2486,
+    "min": 2237,
+    "max": 2734,
+    "arrivals": 10
+  },
+  {
+    "date": "2026-10-02",
+    "modal": 2316,
+    "min": 2085,
+    "max": 2548,
+    "arrivals": 487
+  },
+  {
+    "date": "2026-10-03",
+    "modal": 2431,
+    "min": 2188,
+    "max": 2674,
+    "arrivals": 214
+  },
+  {
+    "date": "2026-10-04",
+    "modal": 2565,
+    "min": 2308,
+    "max": 2821,
+    "arrivals": 268
+  },
+  {
+    "date": "2026-10-05",
+    "modal": 2412,
+    "min": 2171,
+    "max": 2654,
+    "arrivals": 729
+  },
+  {
+    "date": "2026-10-06",
+    "modal": 2404,
+    "min": 2164,
+    "max": 2644,
+    "arrivals": 326
+  },
+  {
+    "date": "2026-10-07",
+    "modal": 2468,
+    "min": 2221,
+    "max": 2715,
+    "arrivals": 351
+  },
+  {
+    "date": "2026-10-08",
+    "modal": 2468,
+    "min": 2221,
+    "max": 2715,
+    "arrivals": 602
+  },
+  {
+    "date": "2026-10-09",
+    "modal": 2467,
+    "min": 2220,
+    "max": 2714,
+    "arrivals": 735
+  },
+  {
+    "date": "2026-10-10",
+    "modal": 2421,
+    "min": 2179,
+    "max": 2663,
+    "arrivals": 399
+  },
+  {
+    "date": "2026-10-11",
+    "modal": 2439,
+    "min": 2195,
+    "max": 2683,
+    "arrivals": 10
+  },
+  {
+    "date": "2026-10-12",
+    "modal": 2457,
+    "min": 2212,
+    "max": 2703,
+    "arrivals": 434
+  },
+  {
+    "date": "2026-10-13",
+    "modal": 2467,
+    "min": 2221,
+    "max": 2714,
+    "arrivals": 320
+  },
+  {
+    "date": "2026-10-14",
+    "modal": 2525,
+    "min": 2273,
+    "max": 2778,
+    "arrivals": 458
+  },
+  {
+    "date": "2026-10-15",
+    "modal": 2495,
+    "min": 2245,
+    "max": 2744,
+    "arrivals": 398
+  },
+  {
+    "date": "2026-10-16",
+    "modal": 2472,
+    "min": 2225,
+    "max": 2720,
+    "arrivals": 188
+  },
+  {
+    "date": "2026-10-17",
+    "modal": 2313,
+    "min": 2081,
+    "max": 2544,
+    "arrivals": 458
+  },
+  {
+    "date": "2026-10-18",
+    "modal": 2443,
+    "min": 2199,
+    "max": 2688,
+    "arrivals": 480
+  },
+  {
+    "date": "2026-10-19",
+    "modal": 2427,
+    "min": 2184,
+    "max": 2670,
+    "arrivals": 419
+  },
+  {
+    "date": "2026-10-20",
+    "modal": 2485,
+    "min": 2236,
+    "max": 2733,
+    "arrivals": 856
+  },
+  {
+    "date": "2026-10-21",
+    "modal": 2600,
+    "min": 2340,
+    "max": 2860,
+    "arrivals": 718
+  },
+  {
+    "date": "2026-10-22",
+    "modal": 2307,
+    "min": 2076,
+    "max": 2538,
+    "arrivals": 710
+  },
+  {
+    "date": "2026-10-23",
+    "modal": 2507,
+    "min": 2256,
+    "max": 2757,
+    "arrivals": 479
+  },
+  {
+    "date": "2026-10-24",
+    "modal": 2500,
+    "min": 2250,
+    "max": 2750,
+    "arrivals": 572
+  },
+  {
+    "date": "2026-10-25",
+    "modal": 2444,
+    "min": 2199,
+    "max": 2688,
+    "arrivals": 550
+  },
+  {
+    "date": "2026-10-26",
+    "modal": 2411,
+    "min": 2170,
+    "max": 2652,
+    "arrivals": 132
+  },
+  {
+    "date": "2026-10-27",
+    "modal": 2332,
+    "min": 2099,
+    "max": 2565,
+    "arrivals": 683
+  },
+  {
+    "date": "2026-10-28",
+    "modal": 2383,
+    "min": 2145,
+    "max": 2621,
+    "arrivals": 194
+  },
+  {
+    "date": "2026-10-29",
+    "modal": 2351,
+    "min": 2116,
+    "max": 2587,
+    "arrivals": 404
+  },
+  {
+    "date": "2026-10-30",
+    "modal": 2535,
+    "min": 2282,
+    "max": 2789,
+    "arrivals": 470
+  },
+  {
+    "date": "2026-10-31",
+    "modal": 2359,
+    "min": 2123,
+    "max": 2594,
+    "arrivals": 796
+  },
+  {
+    "date": "2026-11-01",
+    "modal": 2523,
+    "min": 2270,
+    "max": 2775,
+    "arrivals": 430
+  },
+  {
+    "date": "2026-11-02",
+    "modal": 2532,
+    "min": 2279,
+    "max": 2785,
+    "arrivals": 502
+  },
+  {
+    "date": "2026-11-03",
+    "modal": 2460,
+    "min": 2214,
+    "max": 2706,
+    "arrivals": 390
+  },
+  {
+    "date": "2026-11-04",
+    "modal": 2429,
+    "min": 2186,
+    "max": 2672,
+    "arrivals": 406
+  },
+  {
+    "date": "2026-11-05",
+    "modal": 2559,
+    "min": 2303,
+    "max": 2815,
+    "arrivals": 680
+  },
+  {
+    "date": "2026-11-06",
+    "modal": 2492,
+    "min": 2243,
+    "max": 2742,
+    "arrivals": 467
+  },
+  {
+    "date": "2026-11-07",
+    "modal": 2441,
+    "min": 2197,
+    "max": 2685,
+    "arrivals": 579
+  },
+  {
+    "date": "2026-11-08",
+    "modal": 2420,
+    "min": 2178,
+    "max": 2662,
+    "arrivals": 666
+  },
+  {
+    "date": "2026-11-09",
+    "modal": 2528,
+    "min": 2275,
+    "max": 2781,
+    "arrivals": 446
+  },
+  {
+    "date": "2026-11-10",
+    "modal": 2529,
+    "min": 2276,
+    "max": 2782,
+    "arrivals": 431
+  },
+  {
+    "date": "2026-11-11",
+    "modal": 2514,
+    "min": 2263,
+    "max": 2766,
+    "arrivals": 542
+  },
+  {
+    "date": "2026-11-12",
+    "modal": 2573,
+    "min": 2316,
+    "max": 2830,
+    "arrivals": 597
+  },
+  {
+    "date": "2026-11-13",
+    "modal": 2566,
+    "min": 2309,
+    "max": 2823,
+    "arrivals": 578
+  },
+  {
+    "date": "2026-11-14",
+    "modal": 2500,
+    "min": 2250,
+    "max": 2750,
+    "arrivals": 602
+  },
+  {
+    "date": "2026-11-15",
+    "modal": 2524,
+    "min": 2271,
+    "max": 2776,
+    "arrivals": 427
+  },
+  {
+    "date": "2026-11-16",
+    "modal": 2419,
+    "min": 2177,
+    "max": 2660,
+    "arrivals": 395
+  },
+  {
+    "date": "2026-11-17",
+    "modal": 2471,
+    "min": 2224,
+    "max": 2718,
+    "arrivals": 611
+  },
+  {
+    "date": "2026-11-18",
+    "modal": 2499,
+    "min": 2249,
+    "max": 2749,
+    "arrivals": 337
+  },
+  {
+    "date": "2026-11-19",
+    "modal": 2493,
+    "min": 2244,
+    "max": 2742,
+    "arrivals": 435
+  },
+  {
+    "date": "2026-11-20",
+    "modal": 2448,
+    "min": 2203,
+    "max": 2693,
+    "arrivals": 793
+  },
+  {
+    "date": "2026-11-21",
+    "modal": 2492,
+    "min": 2243,
+    "max": 2741,
+    "arrivals": 341
+  },
+  {
+    "date": "2026-11-22",
+    "modal": 2403,
+    "min": 2163,
+    "max": 2644,
+    "arrivals": 517
+  },
+  {
+    "date": "2026-11-23",
+    "modal": 2534,
+    "min": 2281,
+    "max": 2787,
+    "arrivals": 369
+  },
+  {
+    "date": "2026-11-24",
+    "modal": 2511,
+    "min": 2260,
+    "max": 2763,
+    "arrivals": 281
+  },
+  {
+    "date": "2026-11-25",
+    "modal": 2489,
+    "min": 2240,
+    "max": 2738,
+    "arrivals": 716
+  },
+  {
+    "date": "2026-11-26",
+    "modal": 2489,
+    "min": 2240,
+    "max": 2738,
+    "arrivals": 371
+  },
+  {
+    "date": "2026-11-27",
+    "modal": 2584,
+    "min": 2325,
+    "max": 2842,
+    "arrivals": 539
+  },
+  {
+    "date": "2026-11-28",
+    "modal": 2473,
+    "min": 2226,
+    "max": 2720,
+    "arrivals": 326
+  },
+  {
+    "date": "2026-11-29",
+    "modal": 2434,
+    "min": 2191,
+    "max": 2677,
+    "arrivals": 585
+  },
+  {
+    "date": "2026-11-30",
+    "modal": 2549,
+    "min": 2294,
+    "max": 2804,
+    "arrivals": 500
+  },
+  {
+    "date": "2026-12-01",
+    "modal": 2571,
+    "min": 2314,
+    "max": 2828,
+    "arrivals": 617
+  },
+  {
+    "date": "2026-12-02",
+    "modal": 2498,
+    "min": 2248,
+    "max": 2748,
+    "arrivals": 515
+  },
+  {
+    "date": "2026-12-03",
+    "modal": 2584,
+    "min": 2326,
+    "max": 2842,
+    "arrivals": 582
+  },
+  {
+    "date": "2026-12-04",
+    "modal": 2612,
+    "min": 2351,
+    "max": 2873,
+    "arrivals": 418
+  },
+  {
+    "date": "2026-12-05",
+    "modal": 2694,
+    "min": 2425,
+    "max": 2964,
+    "arrivals": 283
+  },
+  {
+    "date": "2026-12-06",
+    "modal": 2554,
+    "min": 2299,
+    "max": 2810,
+    "arrivals": 671
+  },
+  {
+    "date": "2026-12-07",
+    "modal": 2545,
+    "min": 2290,
+    "max": 2799,
+    "arrivals": 522
+  },
+  {
+    "date": "2026-12-08",
+    "modal": 2551,
+    "min": 2296,
+    "max": 2806,
+    "arrivals": 421
+  },
+  {
+    "date": "2026-12-09",
+    "modal": 2505,
+    "min": 2255,
+    "max": 2756,
+    "arrivals": 652
+  },
+  {
+    "date": "2026-12-10",
+    "modal": 2630,
+    "min": 2367,
+    "max": 2893,
+    "arrivals": 655
+  }
+]

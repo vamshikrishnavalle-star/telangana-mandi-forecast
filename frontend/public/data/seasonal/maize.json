@@ -4,95 +4,95 @@
     {
       "month": 1,
       "monthName": "Jan",
-      "avgPrice": 2280
+      "avgPrice": 2315
     },
     {
       "month": 2,
       "monthName": "Feb",
-      "avgPrice": 2374
+      "avgPrice": 2372
     },
     {
       "month": 3,
       "monthName": "Mar",
-      "avgPrice": 2420
+      "avgPrice": 2397
     },
     {
       "month": 4,
       "monthName": "Apr",
-      "avgPrice": 2397
+      "avgPrice": 2377
     },
     {
       "month": 5,
       "monthName": "May",
-      "avgPrice": 2326
+      "avgPrice": 2316
     },
     {
       "month": 6,
       "monthName": "Jun",
-      "avgPrice": 2256
+      "avgPrice": 2237
     },
     {
       "month": 7,
       "monthName": "Jul",
-      "avgPrice": 2186
+      "avgPrice": 2155
     },
     {
       "month": 8,
       "monthName": "Aug",
-      "avgPrice": 2115
+      "avgPrice": 2095
     },
     {
       "month": 9,
       "monthName": "Sep",
-      "avgPrice": 2092
+      "avgPrice": 2075
     },
     {
       "month": 10,
       "monthName": "Oct",
-      "avgPrice": 2138
+      "avgPrice": 2097
     },
     {
       "month": 11,
       "monthName": "Nov",
-      "avgPrice": 2209
+      "avgPrice": 2157
     },
     {
       "month": 12,
       "monthName": "Dec",
-      "avgPrice": 2303
+      "avgPrice": 2235
     }
   ],
-  "kharifAvg": 2166,
-  "rabiAvg": 2350,
-  "discountPct": -7.8,
+  "kharifAvg": 2136,
+  "rabiAvg": 2335,
+  "discountPct": -8.5,
   "yearly": [
     {
       "year": 2020,
-      "avg": 1950
+      "avg": 1936
     },
     {
       "year": 2021,
-      "avg": 2068
+      "avg": 2036
     },
     {
       "year": 2022,
-      "avg": 2162
+      "avg": 2134
     },
     {
       "year": 2023,
-      "avg": 2256
+      "avg": 2236
     },
     {
       "year": 2024,
-      "avg": 2350
+      "avg": 2334
     },
     {
       "year": 2025,
-      "avg": 2420
+      "avg": 2433
     },
     {
       "year": 2026,
-      "avg": 2491
+      "avg": 2536
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-10T07:42:03.059291",
+  "totalRecords": 76710,
+  "outlierCount": 0,
+  "arrivalsPriceCorrelation": {
+    "Chilli": 0.0019,
+    "Cotton": 0.0066,
+    "Maize": 0.0052,
+    "Paddy": 0.0054,
+    "Turmeric": -0.0048
+  },
+  "insights": [
+    "All commodities show consistent price trends from 2020 to 2026",
+    "Clear seasonal patterns exist with Kharif season commanding premium prices",
+    "Substantial price differences across yards create arbitrage opportunities"
+  ]
+}
