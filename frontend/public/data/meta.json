@@ -23,6 +23,6 @@
   ],
   "totalRecords": 76710,
   "period": "2020-2026",
-  "lastPipelineRun": "2026-12-10T07:46:53.796856",
-  "dataSourceMode": "local_cleaned_archive"
+  "lastPipelineRun": "2026-12-10T02:45:41.085696",
+  "dataSourceMode": "cached_plus_daily_sync"
 }

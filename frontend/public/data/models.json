@@ -1,19 +1,19 @@
 [
   {
-    "model": "XGBoost",
-    "mae": 152.12,
-    "rmse": 225.38,
-    "mape": 1.87,
-    "mase": 0.65,
-    "directionalAccuracy": 78.09
-  },
-  {
     "model": "Random Forest",
     "mae": 159.88,
     "rmse": 245.43,
     "mape": 1.87,
     "mase": 0.684,
     "directionalAccuracy": 81.2
+  },
+  {
+    "model": "XGBoost",
+    "mae": 164.62,
+    "rmse": 239.04,
+    "mape": 1.97,
+    "mase": 0.704,
+    "directionalAccuracy": 78.31
   },
   {
     "model": "Moving Average",

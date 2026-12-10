@@ -11,12 +11,12 @@ Random_Forest (7d):
   Directional Accuracy: 81.2%
 
 XGBoost (7d):
-  MAE: ₹152
-  RMSE: ₹225
-  MAPE: 1.9%
-  SMAPE: 1.9%
-  MASE: 0.650
-  Directional Accuracy: 78.1%
+  MAE: ₹165
+  RMSE: ₹239
+  MAPE: 2.0%
+  SMAPE: 2.0%
+  MASE: 0.704
+  Directional Accuracy: 78.3%
 
 Moving_Average (7d):
   MAE: ₹182
@@ -36,9 +36,9 @@ Naive (7d):
 
 BEST MODELS BY METRIC:
 ----------------------------------------
-MAE: XGBoost (152.12)
-RMSE: XGBoost (225.38)
-MAPE: XGBoost (1.87)
-SMAPE: XGBoost (1.89)
-MASE: XGBoost (0.65)
+MAE: Random_Forest (159.88)
+RMSE: XGBoost (239.04)
+MAPE: Random_Forest (1.87)
+SMAPE: Random_Forest (1.89)
+MASE: Random_Forest (0.68)
 Directional_Accuracy: Random_Forest (81.20)
