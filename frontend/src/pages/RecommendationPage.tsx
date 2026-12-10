@@ -312,8 +312,11 @@ export const RecommendationPage: React.FC = () => {
                   <td className="py-3.5 px-4 text-right">
                     {s.yard !== activeYard.yard && (
                       <button
-                        onClick={() => setSelectedYardName(s.yard)}
-                        className="text-sm font-bold text-brand-900 hover:text-brand-700 underline"
+                        onClick={() => {
+                          setSelectedYardName(s.yard);
+                          window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }}
+                        className="text-sm font-bold text-brand-900 hover:text-brand-700 underline cursor-pointer"
                       >
                         {t('rec.btn_calc')}
                       </button>
