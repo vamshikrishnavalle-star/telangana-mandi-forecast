@@ -4,8 +4,6 @@ Phase 3: Exploratory Analysis
 
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
 
 def analyze_price_trends(df):
     """Analyze price trends over time"""
@@ -51,6 +49,7 @@ def generate_insights(df):
 
 def create_visualizations(df, output_dir):
     """Create exploratory analysis visualizations"""
+    import matplotlib.pyplot as plt
     # Price trends plot
     plt.figure(figsize=(12, 6))
     yearly_avg = analyze_price_trends(df)

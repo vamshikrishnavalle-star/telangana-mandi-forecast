@@ -4,7 +4,6 @@ Phase 7: Model Evaluation and Comparison
 
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
 def calculate_comprehensive_metrics(actual, predicted):
@@ -64,6 +63,7 @@ def compare_models(results_df):
 
 def create_evaluation_visualizations(results_df, output_dir):
     """Create visualizations for model comparison"""
+    import matplotlib.pyplot as plt
     # MAE comparison
     plt.figure(figsize=(12, 6))
     mae_pivot = results_df.pivot(index='Model', columns='Horizon', values='MAE')
