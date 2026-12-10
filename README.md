@@ -1,7 +1,9 @@
 # 🌾 Smart Mandi Advisory — Telangana Price Forecasting & Sell-Time Advisory
 
 > **Price forecasting and sell-time advisory for Telangana farmers using daily market yard data.**  
-> Built end-to-end: Python ML pipeline → FastAPI backend → React + Leaflet dashboard.
+> Built end-to-end: Python ML pipeline → FastAPI backend → Bilingual (EN / తెలుగు) React + Leaflet dashboard.
+
+[![Smart Mandi Home Dashboard](docs/dashboard/home-preview.jpg)](https://telangana-mandi-forecast.vercel.app/)
 
 ---
 
