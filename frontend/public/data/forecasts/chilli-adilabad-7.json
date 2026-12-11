@@ -2,63 +2,63 @@
   "crop": "Chilli",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-10",
-  "currentPrice": 14273,
-  "forecastPrice": 14266,
-  "expectedChangePct": -0.0,
-  "rangeMin": 14266,
-  "rangeMax": 14272,
+  "asOf": "2026-12-11",
+  "currentPrice": 14472,
+  "forecastPrice": 14401,
+  "expectedChangePct": -0.5,
+  "rangeMin": 14401,
+  "rangeMax": 14462,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-11",
-      "forecast": 14272,
-      "lower": 14090,
-      "upper": 14454
+      "date": "2026-12-12",
+      "forecast": 14462,
+      "lower": 14280,
+      "upper": 14644
     },
     {
       "day": 2,
-      "date": "2026-12-12",
-      "forecast": 14271,
-      "lower": 14014,
-      "upper": 14528
+      "date": "2026-12-13",
+      "forecast": 14452,
+      "lower": 14195,
+      "upper": 14709
     },
     {
       "day": 3,
-      "date": "2026-12-13",
-      "forecast": 14270,
-      "lower": 13955,
-      "upper": 14585
+      "date": "2026-12-14",
+      "forecast": 14442,
+      "lower": 14127,
+      "upper": 14757
     },
     {
       "day": 4,
-      "date": "2026-12-14",
-      "forecast": 14269,
-      "lower": 13905,
-      "upper": 14633
+      "date": "2026-12-15",
+      "forecast": 14431,
+      "lower": 14068,
+      "upper": 14795
     },
     {
       "day": 5,
-      "date": "2026-12-15",
-      "forecast": 14268,
-      "lower": 13861,
-      "upper": 14674
+      "date": "2026-12-16",
+      "forecast": 14421,
+      "lower": 14015,
+      "upper": 14828
     },
     {
       "day": 6,
-      "date": "2026-12-16",
-      "forecast": 14267,
-      "lower": 13821,
-      "upper": 14712
+      "date": "2026-12-17",
+      "forecast": 14411,
+      "lower": 13966,
+      "upper": 14856
     },
     {
       "day": 7,
-      "date": "2026-12-17",
-      "forecast": 14266,
-      "lower": 13785,
-      "upper": 14747
+      "date": "2026-12-18",
+      "forecast": 14401,
+      "lower": 13920,
+      "upper": 14882
     }
   ]
 }

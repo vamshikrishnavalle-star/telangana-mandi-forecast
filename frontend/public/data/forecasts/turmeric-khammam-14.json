@@ -2,112 +2,112 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 14,
-  "asOf": "2026-12-10",
-  "currentPrice": 10330,
-  "forecastPrice": 10343,
-  "expectedChangePct": 0.1,
-  "rangeMin": 10331,
-  "rangeMax": 10343,
+  "asOf": "2026-12-11",
+  "currentPrice": 10256,
+  "forecastPrice": 10296,
+  "expectedChangePct": 0.4,
+  "rangeMin": 10259,
+  "rangeMax": 10296,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-11",
-      "forecast": 10331,
-      "lower": 10149,
-      "upper": 10513
+      "date": "2026-12-12",
+      "forecast": 10259,
+      "lower": 10077,
+      "upper": 10441
     },
     {
       "day": 2,
-      "date": "2026-12-12",
-      "forecast": 10332,
-      "lower": 10075,
-      "upper": 10589
+      "date": "2026-12-13",
+      "forecast": 10262,
+      "lower": 10005,
+      "upper": 10519
     },
     {
       "day": 3,
-      "date": "2026-12-13",
-      "forecast": 10333,
-      "lower": 10018,
-      "upper": 10648
+      "date": "2026-12-14",
+      "forecast": 10265,
+      "lower": 9950,
+      "upper": 10580
     },
     {
       "day": 4,
-      "date": "2026-12-14",
-      "forecast": 10334,
-      "lower": 9970,
-      "upper": 10698
+      "date": "2026-12-15",
+      "forecast": 10268,
+      "lower": 9904,
+      "upper": 10631
     },
     {
       "day": 5,
-      "date": "2026-12-15",
-      "forecast": 10335,
-      "lower": 9928,
-      "upper": 10742
+      "date": "2026-12-16",
+      "forecast": 10271,
+      "lower": 9864,
+      "upper": 10677
     },
     {
       "day": 6,
-      "date": "2026-12-16",
-      "forecast": 10336,
-      "lower": 9891,
-      "upper": 10781
+      "date": "2026-12-17",
+      "forecast": 10273,
+      "lower": 9828,
+      "upper": 10719
     },
     {
       "day": 7,
-      "date": "2026-12-17",
-      "forecast": 10337,
-      "lower": 9856,
-      "upper": 10818
+      "date": "2026-12-18",
+      "forecast": 10276,
+      "lower": 9795,
+      "upper": 10757
     },
     {
       "day": 8,
-      "date": "2026-12-18",
-      "forecast": 10338,
-      "lower": 9824,
-      "upper": 10852
+      "date": "2026-12-19",
+      "forecast": 10279,
+      "lower": 9765,
+      "upper": 10793
     },
     {
       "day": 9,
-      "date": "2026-12-19",
-      "forecast": 10339,
-      "lower": 9793,
-      "upper": 10884
+      "date": "2026-12-20",
+      "forecast": 10282,
+      "lower": 9737,
+      "upper": 10828
     },
     {
       "day": 10,
-      "date": "2026-12-20",
-      "forecast": 10340,
-      "lower": 9765,
-      "upper": 10915
+      "date": "2026-12-21",
+      "forecast": 10285,
+      "lower": 9710,
+      "upper": 10860
     },
     {
       "day": 11,
-      "date": "2026-12-21",
-      "forecast": 10341,
-      "lower": 9738,
-      "upper": 10944
+      "date": "2026-12-22",
+      "forecast": 10288,
+      "lower": 9685,
+      "upper": 10891
     },
     {
       "day": 12,
-      "date": "2026-12-22",
-      "forecast": 10341,
-      "lower": 9712,
-      "upper": 10971
+      "date": "2026-12-23",
+      "forecast": 10291,
+      "lower": 9661,
+      "upper": 10921
     },
     {
       "day": 13,
-      "date": "2026-12-23",
-      "forecast": 10342,
-      "lower": 9687,
-      "upper": 10998
+      "date": "2026-12-24",
+      "forecast": 10294,
+      "lower": 9638,
+      "upper": 10949
     },
     {
       "day": 14,
-      "date": "2026-12-24",
-      "forecast": 10343,
-      "lower": 9663,
-      "upper": 11024
+      "date": "2026-12-25",
+      "forecast": 10296,
+      "lower": 9616,
+      "upper": 10977
     }
   ]
 }
