@@ -38,8 +38,41 @@ body {
 
 html[lang="te"] body,
 html[lang="te"] .font-sans,
+html[lang="te"] .font-serif,
 html[lang="te"] .font-editorial {
   font-family: 'Plus Jakarta Sans', 'Potti Sreeramulu', 'Noto Sans Telugu', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html[lang="te"] body {
+  word-spacing: 0.12em;
+}
+
+html[lang="te"] .font-serif.italic,
+html[lang="te"] .font-editorial.italic {
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Boost small Telugu text sizes so Potti Sreeramulu remains crisp and legible */
+html[lang="te"] .text-\[10px\] {
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+html[lang="te"] .text-\[11px\] {
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+html[lang="te"] .text-xs {
+  font-size: 14px;
+  line-height: 1.5;
+}
+html[lang="te"] .text-sm {
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+html[lang="te"] .text-base {
+  font-size: 17.5px;
+  line-height: 1.6;
 }
 
 /* AgFarm Glass effect */
