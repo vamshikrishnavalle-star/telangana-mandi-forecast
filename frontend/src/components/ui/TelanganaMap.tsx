@@ -123,6 +123,7 @@ type Props = {
   showDistances: boolean;
   onSelectYard: (yard: string) => void;
   yards?: MarketYard[];
+  activeCropLabel?: string;
 };
 
 export const TelanganaMap: React.FC<Props> = ({
@@ -130,6 +131,7 @@ export const TelanganaMap: React.FC<Props> = ({
   showDistances,
   onSelectYard,
   yards = defaultMarketYards,
+  activeCropLabel,
 }) => {
   const { t, yardName, cropName } = useLanguage();
 
@@ -282,6 +284,11 @@ export const TelanganaMap: React.FC<Props> = ({
                 <h4 className="text-xs font-bold text-slate-800 leading-tight">
                   {yardName(currentSelected.name)}
                 </h4>
+                {activeCropLabel && (
+                  <span className="inline-block mt-1 text-[10px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
+                    {activeCropLabel}
+                  </span>
+                )}
               </div>
               <span className="text-xs bg-red-100 text-red-700 font-bold px-2 py-0.5 rounded-full">
                 {distances.length} {t('map.yards_count')}
