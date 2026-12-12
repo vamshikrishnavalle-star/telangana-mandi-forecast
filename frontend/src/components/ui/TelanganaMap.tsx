@@ -1,9 +1,10 @@
 import React, { useMemo } from 'react';
-import { MapContainer, TileLayer, Marker, Popup, Polyline } from 'react-leaflet';
+import { MapContainer, TileLayer, Marker, Popup, Polyline, Polygon } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './TelanganaMap.css';
 import { useLanguage } from '../../context/LanguageContext';
+import { TELANGANA_BOUNDARY } from '../../data/telanganaBoundary';
 
 // Fix for default Leaflet marker icons in React
 const createCustomIcon = (color: string, label: string) => {
@@ -198,6 +199,19 @@ export const TelanganaMap: React.FC<Props> = ({
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
               url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+            />
+
+            {/* Highlighted Telangana State Border */}
+            <Polygon
+              positions={TELANGANA_BOUNDARY}
+              pathOptions={{
+                color: '#0A4D2E',
+                weight: 3,
+                opacity: 0.9,
+                fillColor: '#10b981',
+                fillOpacity: 0.08,
+              }}
+              interactive={false}
             />
 
             {/* Distance polylines from selected yard */}
