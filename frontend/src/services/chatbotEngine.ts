@@ -93,8 +93,10 @@ function scoreKnowledgeChunk(qLower: string, qTokens: string[], chunk: Knowledge
 
   for (const kw of chunk.keywords) {
     const k = kw.toLowerCase();
-    if (qLower.includes(k)) {
-      score += k.includes(' ') ? 5.0 : 3.2;
+    if (k.includes(' ')) {
+      if (qLower.includes(k)) score += 5.0;
+    } else if (qTokens.includes(k)) {
+      score += 3.2;
     } else if (qTokens.some((t) => k.includes(t) && t.length >= 4)) {
       score += 1.4;
     }
@@ -219,11 +221,13 @@ export async function answerProjectQuestion(
     }
   }
 
-  // 4. Live Model Metrics Table Query
+  // 4. Live Model Metrics Table Query (skip if user asks for metric definitions)
+  const asksMetricDef = /\b(what is|explain|meaning|definition)\b/.test(q);
   const asksLiveMetrics =
-    /\b(mae|rmse|mape|mase|directional|metrics|scores|leaderboard|table|benchmark)\b/.test(q) ||
-    q.includes('మెట్రిక్స్') ||
-    q.includes('పట్టిక');
+    !asksMetricDef &&
+    (/\b(mae|rmse|mape|mase|directional|metrics|scores|leaderboard|table|benchmark)\b/.test(q) ||
+      q.includes('మెట్రిక్స్') ||
+      q.includes('పట్టిక'));
   if (asksLiveMetrics) {
     try {
       const models = await provider.loadModels();

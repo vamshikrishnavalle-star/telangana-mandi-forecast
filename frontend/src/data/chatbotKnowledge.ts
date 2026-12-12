@@ -10,7 +10,12 @@ export interface KnowledgeChunk {
     | 'techstack'
     | 'dashboard'
     | 'team'
-    | 'future';
+    | 'future'
+    | 'sop'
+    | 'metrics'
+    | 'eda'
+    | 'features'
+    | 'api';
   titleEn: string;
   titleTe: string;
   keywords: string[];
@@ -559,6 +564,330 @@ export const PROJECT_KNOWLEDGE: KnowledgeChunk[] = [
       'ప్రస్తుతం ఏ ML మోడల్ ఉత్తమంగా ఉంది?',
       'Sell/Wait కాలిక్యులేటర్ ఎలా పనిచేస్తుంది?',
       'స్మార్ట్ మండిని ఎవరు నిర్మించారు?',
+    ],
+  },
+  {
+    id: 'sop_ingestion',
+    category: 'sop',
+    titleEn: '8-Step Daily SOP & 4-Tier Data Ingestion',
+    titleTe: '8-దశల రోజువారీ SOP & డేటా సేకరణ ప్రాధాన్యత',
+    keywords: [
+      'sop',
+      'standard operating procedure',
+      'ingestion',
+      'priority',
+      'fallback',
+      'ckan',
+      'dkan',
+      'schedule',
+      'ist',
+      'utc',
+      '20:00',
+      '14:30',
+      'steps',
+    ],
+    synonyms: [
+      'end to end sop',
+      'ingestion priority',
+      '4 tier',
+      'how data is fetched',
+      'రోజువారీ విధానం',
+    ],
+    answerEn:
+      '**8-Step End-to-End Daily SOP (14:30 UTC / 20:00 IST via GitHub Actions):**\n' +
+      '1. **4-Tier Ingestion (`src/ingestion.py`):** Priority 1 `data.gov.in` Agmarknet API (`DATA_GOV_API_KEY`) → Priority 2 Telangana CKAN API → Priority 3 Telangana DKAN v1 public API (`ffbdd40f-573f-4160-9bea-3fba961834c5`, no key) → Priority 4 local cleaned archive, plus Open-Meteo rainfall across 10 yard coordinates.\n' +
+      '2. **Audit & Cleaning (`data_audit.py`, `data_cleaning.py`):** Canonical yard/crop names, deduplication, `ffill(limit=7)`, `1.5 × IQR` outlier checks.\n' +
+      '3. **EDA (`exploratory_analysis.py`):** Annual trends, Kharif/Rabi spreads, arrival correlations → `eda_summary.json`.\n' +
+      '4. **Feature Engineering (`feature_engineering.py`):** 8 base columns → 37 engineered columns → 12 `FEATURE_COLS`.\n' +
+      '5. **Chronological Split & Evaluation:** Strict last-30-day holdout.\n' +
+      '6–8. **Forecast Export, Recommendation & Vercel Sync:** Updates `frontend/public/data/*.json` cleanly.',
+    answerTe:
+      '**8-దశల రోజువారీ SOP (ప్రతిరోజూ రాత్రి 8:00 IST / 14:30 UTC కు GitHub Actions ద్వారా):**\n' +
+      '1. **4-స్థాయి డేటా సేకరణ (`src/ingestion.py`):** ముందుగా `data.gov.in` Agmarknet API → తర్వాత Telangana CKAN → తర్వాత కీ అవసరం లేని Telangana DKAN v1 API → చివరగా లోకల్ ఆర్కైవ్, అలాగే 10 యార్డులకు Open-Meteo వర్షపాతం.\n' +
+      '2–4. **క్లీనింగ్, EDA & ఫీచర్ ఇంజనీరింగ్:** 8 ప్రాథమిక కాలమ్స్ నుండి 37 ఫీచర్లు (12 ప్రధాన `FEATURE_COLS`) తయారీ.\n' +
+      '5–8. **చివరి 30 రోజుల టెస్టింగ్, ఫోర్‌కాస్ట్ & JSON అప్‌డేట్:** `frontend/public/data/*.json` ను అప్‌డేట్ చేసి Vercel ద్వారా తక్షణమే ప్రచురిస్తుంది.',
+    followUpsEn: [
+      'What are the 37 engineered features?',
+      'Why not LSTM, Prophet, or SVR?',
+      'What FastAPI endpoints exist?',
+    ],
+    followUpsTe: [
+      '37 ఫీచర్లు మరియు 12 FEATURE_COLS ఏమిటి?',
+      'LSTM లేదా Prophet ఎందుకు వాడలేదు?',
+      'FastAPI ఎండ్‌పాయింట్లు ఏమిటి?',
+    ],
+  },
+  {
+    id: 'why_not_other_models',
+    category: 'models',
+    titleEn: 'Why NOT LSTM, Prophet, SVR, or Linear Regression?',
+    titleTe: 'LSTM, Prophet, SVR లేదా Linear Regression ఎందుకు వాడలేదు?',
+    keywords: [
+      'lstm',
+      'gru',
+      'transformer',
+      'deep learning',
+      'neural',
+      'prophet',
+      'svr',
+      'linear regression',
+      'ridge',
+      'why not',
+      'alternative',
+      'pytorch',
+      'tensorflow',
+    ],
+    synonyms: [
+      'why not deep learning',
+      'why not prophet',
+      'why not lstm',
+      'why not xgboost',
+      'viva model justification',
+      'డీప్ లెర్నింగ్ ఎందుకు కాదు',
+    ],
+    answerEn:
+      '**Viva Justification — Why Other Models Were Not Selected as Primary:**\n' +
+      '• **Deep Learning (LSTM / GRU / Transformer):** Requires heavy PyTorch/TensorFlow dependencies (hundreds of MBs, slow for 3–4 min daily CI runs and lightweight containers), lacks tree interpretability, and rarely beats bagged/boosted trees on structured tabular data under 100k rows.\n' +
+      '• **Facebook Prophet:** Heavy Stan/CmdStan compilation overhead and requires fitting 30+ separate per-series models rather than one global cross-yard tabular model.\n' +
+      '• **ARIMA(1,1,1):** Univariate and linear — cannot natively use `arrivals`, `msp_gap_pct`, `rainfall_7d`, or `is_harvest_season`, and trails at `MAE ₹196.42/q`.\n' +
+      '• **SVR / Linear Regression:** Agricultural supply–demand and MSP floor anchoring are non-linear; SVR scales poorly ($O(n^2)$–$O(n^3)$) on 76,710 rows.\n' +
+      '• **XGBoost (Runner-up):** Best `RMSE (₹239.04/q)`, but Random Forest wins on `MAE (₹159.88/q)` and `Directional Accuracy (81.20% vs 78.31%)`.',
+    answerTe:
+      '**ఇతర మోడల్స్‌ను ఎందుకు ప్రధాన మోడల్‌గా ఎంచుకోలేదు (Viva సమాధానం):**\n' +
+      '• **LSTM / డీప్ లెర్నింగ్:** 100k కంటే తక్కువ టేబులర్ డేటాపై ట్రీ మోడల్స్ కంటే మెరుగైన ఫలితం ఇవ్వదు, పైగా PyTorch/TensorFlow బరువు వల్ల రోజువారీ 3–4 నిమిషాల CI రన్‌కు అనువుగా ఉండదు.\n' +
+      '• **Prophet:** Stan కంపైలేషన్ భారం ఎక్కువ, ప్రతి పంట–యార్డ్ జతకు విడిగా 30+ మోడల్స్ ఫిట్ చేయాల్సి ఉంటుంది.\n' +
+      '• **ARIMA(1,1,1):** కేవలం గత ధరలనే చూస్తుంది; రాకలు, MSP, వర్షపాతం వంటి ఫీచర్లను తీసుకోలేదు (`MAE ₹196.42`).\n' +
+      '• **XGBoost (రన్నర్-అప్):** `RMSE (₹239.04)` లో ముందున్నా, `MAE (₹159.88)` మరియు `Directional Accuracy (81.20%)` లో Random Forest గెలిచింది.',
+    route: '/models',
+    routeLabelEn: 'Compare All 5 Models',
+    routeLabelTe: '5 మోడల్స్‌ను పోల్చండి',
+    followUpsEn: [
+      'Explain MAE, RMSE, MAPE, MASE, and Directional Accuracy',
+      'Show live model metrics table',
+      'What are the 12 FEATURE_COLS?',
+    ],
+    followUpsTe: [
+      'MAE, RMSE, MAPE, MASE అర్థం ఏమిటి?',
+      'లైవ్ మోడల్ మెట్రిక్స్ పట్టిక చూపించు',
+      '12 FEATURE_COLS ఏమిటి?',
+    ],
+  },
+  {
+    id: 'metrics_explained',
+    category: 'metrics',
+    titleEn: 'Evaluation Metrics Explained (MAE, RMSE, MAPE, MASE, DA)',
+    titleTe: 'మూల్యాంకన మెట్రిక్స్ వివరణ (MAE, RMSE, MAPE, MASE, DA)',
+    keywords: [
+      'metric',
+      'metrics',
+      'meaning',
+      'definition',
+      'mae',
+      'rmse',
+      'mape',
+      'smape',
+      'mase',
+      'directional accuracy',
+      'explain mae',
+      'explain mase',
+    ],
+    synonyms: [
+      'what is mae',
+      'what is rmse',
+      'what is mase',
+      'what is mape',
+      'what is directional accuracy',
+      'మెట్రిక్స్ అర్థం',
+    ],
+    answerEn:
+      '**How We Evaluate Forecasting Accuracy:**\n' +
+      '• **MAE (`₹159.88/q`):** Mean Absolute Error — average error in rupees per quintal.\n' +
+      '• **RMSE (`₹245.43/q` RF, `₹239.04/q` XGB):** Root Mean Squared Error — penalizes large outlier spikes more heavily.\n' +
+      '• **MAPE (`1.87%`) & SMAPE (`1.89%`):** Scale-free percentage errors, allowing fair comparison across high-price Chilli (`₹12,585/q`) and lower-price Paddy (`₹2,121/q`).\n' +
+      '• **MASE (`0.684`):** Mean Absolute Scaled Error — values `< 1.0` prove our model beats the in-sample Naive baseline (`0.684` means ~31.6% better).\n' +
+      '• **Directional Accuracy (`81.20%`):** Percentage of days where the model correctly predicts whether price goes **up or down**, critical for **Sell Now vs. Wait**.',
+    answerTe:
+      '**అంచనా ఖచ్చితత్వం కొలిచే మెట్రిక్స్:**\n' +
+      '• **MAE (`₹159.88/q`):** సగటున ప్రతి క్వింటాల్‌కు వచ్చే రూపాయల తేడా.\n' +
+      '• **RMSE:** పెద్ద ధరల మార్పులకు ఎక్కువ ప్రాధాన్యం ఇచ్చే లోప కొలత.\n' +
+      '• **MAPE (`1.87%`) / SMAPE (`1.89%`):** మిర్చి (`₹12,585`) మరియు వరి (`₹2,121`) వంటి భిన్న ధరల పంటలను శాతంలో పోల్చడానికి ఉపయోగిస్తాము.\n' +
+      '• **MASE (`0.684`):** `1.0` కంటే తక్కువ ఉంటే Naive మోడల్ కంటే మెరుగైనదని అర్థం.\n' +
+      '• **Directional Accuracy (`81.20%`):** ధర పెరుగుతుందా లేదా తగ్గుతుందా అని సరిగ్గా చెప్పే శాతం.',
+    route: '/models',
+    routeLabelEn: 'View Metrics Charts',
+    routeLabelTe: 'మెట్రిక్స్ చార్టులు చూడండి',
+    followUpsEn: [
+      'Show live model metrics table',
+      'Why did Random Forest win?',
+      'What are the commodity price distributions?',
+    ],
+    followUpsTe: [
+      'లైవ్ మోడల్ మెట్రిక్స్ చూపించు',
+      'Random Forest ఎందుకు గెలిచింది?',
+      'పంటల ధరల పంపిణీ వివరాలు ఏమిటి?',
+    ],
+  },
+  {
+    id: 'eda_commodities',
+    category: 'eda',
+    titleEn: 'Commodity Distributions, Arrivals (Q) & Volatility Findings',
+    titleTe: 'పంటల ధరల పంపిణీ, రాకలు (Arrivals Q) & వోలటిలిటీ',
+    keywords: [
+      'eda',
+      'exploratory',
+      'arrivals',
+      'quintal',
+      'quintals',
+      'distribution',
+      'std dev',
+      'volatility',
+      'correlation',
+      'chilli',
+      'turmeric',
+      'cotton',
+      'maize',
+      'paddy',
+    ],
+    synonyms: [
+      'what is arrivals q',
+      'what is arrival q',
+      'price distribution',
+      'most volatile crop',
+      'most stable crop',
+      'రాకలు',
+      'క్వింటాల్',
+    ],
+    answerEn:
+      '**Verified Dataset Distributions (`76,710` cleaned rows, `15,342` per crop) & Arrivals:**\n' +
+      '• **Arrivals (Q):** Daily crop quantity brought to the mandi in **Quintals** (`1 quintal = 100 kg`). Higher arrivals increase supply and typically pull modal prices down (`arrivals_lag_1` and `arrivals_lag_7` capture this).\n' +
+      '• **Chilli:** Mean `₹12,584.66/q` (Min `₹9,073.99`, Max `₹15,871.04`, Std `₹1,308.08`) — highest price & volatility.\n' +
+      '• **Turmeric:** Mean `₹9,134.37/q` (Min `₹6,598.49`, Max `₹11,655.11`, Std `₹950.43`).\n' +
+      '• **Cotton:** Mean `₹8,557.89/q` (Min `₹6,111.69`, Max `₹10,821.95`, Std `₹891.19`).\n' +
+      '• **Maize:** Mean `₹2,234.88/q` (Min `₹1,532.31`, Max `₹2,912.34`, Std `₹246.58`).\n' +
+      '• **Paddy:** Mean `₹2,120.57/q` (Min `₹1,433.55`, Max `₹2,809.51`, Std `₹235.00`) — most stable (anchored by MSP).',
+    answerTe:
+      '**పంటల ధరల పంపిణీ (76,710 రికార్డులు) & Arrivals (Q):**\n' +
+      '• **Arrivals (Q):** ఆ రోజు మార్కెట్‌కు వచ్చిన పంట పరిమాణం **క్వింటాళ్ళలో** (`1 క్వింటాల్ = 100 కిలోలు`). రాకలు పెరిగితే సరఫరా పెరిగి ధరలు తగ్గుతాయి.\n' +
+      '• **మిర్చి:** సగటు `₹12,584.66/q` (అత్యధిక హెచ్చుతగ్గులు).\n' +
+      '• **పసుపు:** సగటు `₹9,134.37/q`.\n' +
+      '• **పత్తి:** సగటు `₹8,557.89/q`.\n' +
+      '• **మొక్కజొన్న:** సగటు `₹2,234.88/q`.\n' +
+      '• **వరి (Paddy):** సగటు `₹2,120.57/q` (MSP మద్దతు వల్ల అత్యంత స్థిరమైన పంట).',
+    route: '/market-comparison',
+    routeLabelEn: 'Inspect Yard Arrivals & Prices',
+    routeLabelTe: 'మార్కెట్ రాకలు & ధరలు చూడండి',
+    followUpsEn: [
+      "What is today's Cotton price?",
+      'What are the 12 FEATURE_COLS?',
+      'Show Turmeric seasonal Kharif vs Rabi',
+    ],
+    followUpsTe: [
+      'ఈరోజు పత్తి ధర ఎంత?',
+      '12 FEATURE_COLS ఏమిటి?',
+      'పసుపు ఖరీఫ్ vs రబీ ధరలు చూపించు',
+    ],
+  },
+  {
+    id: 'features_37_and_msp',
+    category: 'features',
+    titleEn: '8 Base Columns → 37 Engineered Columns → 12 Model Features',
+    titleTe: '8 ప్రాథమిక కాలమ్స్ → 37 ఫీచర్లు → 12 మోడల్ ఫీచర్లు',
+    keywords: [
+      '37',
+      '12',
+      'feature_cols',
+      'columns',
+      'schema',
+      'msp_gap_pct',
+      'rainfall_7d',
+      'is_harvest_season',
+      'diwali',
+      'holi',
+      'festival',
+      'modal_price_lag',
+      'arrivals_lag',
+    ],
+    synonyms: [
+      'what are the 12 features',
+      'dataset schema',
+      'base columns',
+      'msp gap',
+      'ఫీచర్లు',
+      'కాలమ్స్',
+    ],
+    answerEn:
+      '**Canonical Schema & Feature Selection (`src/feature_engineering.py` & `daily_pipeline.py`):**\n' +
+      '• **8 Base Columns:** `date`, `market_yard`, `commodity`, `variety`, `min_price`, `max_price`, `modal_price`, `arrivals`.\n' +
+      '• **37 Engineered Matrix Columns:** Joins Government of India MSP rates (2020–2026), Open-Meteo rainfall (`7d`/`30d` rolling), Kharif/Rabi & Diwali/Holi festival indicators, plus grouped causal lags & rolling stats.\n' +
+      '• **12 Core `FEATURE_COLS` Fed to Random Forest:** `modal_price_lag_1`, `modal_price_lag_7`, `modal_price_lag_14`, `modal_price_lag_30`, `arrivals_lag_1`, `arrivals_lag_7`, `modal_price_rolling_mean_7`, `modal_price_rolling_std_7`, `price_volatility_7`, `rainfall_7d`, `msp_gap_pct`, `is_harvest_season`.',
+    answerTe:
+      '**డేటా స్కీమా & 12 ప్రధాన ఫీచర్లు:**\n' +
+      '• **8 ప్రాథమిక కాలమ్స్:** `date`, `market_yard`, `commodity`, `variety`, `min_price`, `max_price`, `modal_price`, `arrivals`.\n' +
+      '• **37 ఇంజనీర్డ్ కాలమ్స్:** GoI MSP రేట్లు (2020–2026), Open-Meteo వర్షపాతం, ఖరీఫ్/రబీ & దీపావళి/హోలీ పండుగ సూచికలు.\n' +
+      '• **12 `FEATURE_COLS`:** `modal_price_lag_1/7/14/30`, `arrivals_lag_1/7`, `modal_price_rolling_mean_7`, `modal_price_rolling_std_7`, `price_volatility_7`, `rainfall_7d`, `msp_gap_pct`, `is_harvest_season`.',
+    followUpsEn: [
+      'How is data leakage prevented?',
+      'Why did Random Forest win?',
+      'Explain the 8-step daily SOP',
+    ],
+    followUpsTe: [
+      'డేటా లీకేజ్ ఎలా నివారిస్తారు?',
+      'Random Forest ఎందుకు గెలిచింది?',
+      '8-దశల రోజువారీ SOP వివరించండి',
+    ],
+  },
+  {
+    id: 'fastapi_endpoints',
+    category: 'api',
+    titleEn: 'FastAPI REST API Endpoints & Unit Testing',
+    titleTe: 'FastAPI REST API ఎండ్‌పాయింట్లు & యూనిట్ టెస్టులు',
+    keywords: [
+      'fastapi',
+      'api',
+      'endpoint',
+      'endpoints',
+      'rest',
+      'http',
+      'unit test',
+      'pytest',
+      'tests',
+      'docker',
+      'render',
+      'arbitrage',
+      'weather',
+    ],
+    synonyms: [
+      'backend routes',
+      'api routes',
+      'how many tests',
+      'test suite',
+      'బ్యాకెండ్ API',
+    ],
+    answerEn:
+      '**FastAPI Backend (`backend/app.py`) & Verification:**\n' +
+      '• **10 REST Endpoints:**\n' +
+      '  – `GET /` & `GET /api/v1/health` (server status)\n' +
+      '  – `GET /api/v1/mandi/latest` (latest yard prices)\n' +
+      '  – `GET /api/v1/forecast` (7/14-day ML forecast + 95% bounds)\n' +
+      '  – `GET /api/v1/models/metrics` & `GET /api/v1/eda/summary`\n' +
+      '  – `POST /api/v1/pipeline/sync` (manual daily pipeline trigger)\n' +
+      '  – `POST /api/v1/recommendation` (Sell/Wait net gain)\n' +
+      '  – `GET /api/v1/mandi/arbitrage` (Haversine freight-adjusted ranking)\n' +
+      '  – `GET /api/v1/weather` (Open-Meteo weather feed)\n' +
+      '• **Testing:** Verified with **14 Python unit tests** (`tests/test_data_cleaning.py`, `test_models.py`, `test_recommendation.py`) plus `Dockerfile` support.',
+    answerTe:
+      '**FastAPI బ్యాకెండ్ (`backend/app.py`) & టెస్టింగ్:**\n' +
+      '• **10 REST API ఎండ్‌పాయింట్లు:** `/api/v1/health`, `/api/v1/mandi/latest`, `/api/v1/forecast`, `/api/v1/models/metrics`, `/api/v1/eda/summary`, `/api/v1/pipeline/sync`, `/api/v1/recommendation`, `/api/v1/mandi/arbitrage`, `/api/v1/weather`.\n' +
+      '• **యూనిట్ టెస్టులు:** డేటా క్లీనింగ్, మోడల్స్, మరియు రికమెండేషన్ ఇంజిన్‌లపై **14 Python యూనిట్ టెస్టులు** (`tests/`) మరియు `Dockerfile` సపోర్ట్ ఉన్నాయి.',
+    followUpsEn: [
+      'Why does Vercel serve static JSON instead of calling Render?',
+      'How does the Sell/Wait engine work?',
+      'Explain the 8-step daily SOP',
+    ],
+    followUpsTe: [
+      'Vercel ఎందుకు స్టాటిక్ JSON ఫైళ్ళను వాడుతుంది?',
+      'Sell/Wait ఇంజిన్ ఎలా పనిచేస్తుంది?',
+      '8-దశల రోజువారీ SOP వివరించండి',
     ],
   },
 ];
