@@ -2,6 +2,7 @@ import { HashRouter, Routes, Route } from 'react-router-dom';
 import { LanguageProvider } from './context/LanguageContext';
 import { Navbar } from './components/agfarm/Navbar';
 import { Footer } from './components/agfarm/Footer';
+import { ProjectChatbot } from './components/agfarm/ProjectChatbot';
 import HomePage from './pages/HomePage';
 import ForecastPage from './pages/ForecastPage';
 import MarketComparisonPage from './pages/MarketComparisonPage';
@@ -31,6 +32,9 @@ export function App() {
 
           {/* AgFarm Footer */}
           <Footer />
+
+          {/* Floating Project AI Assistant */}
+          <ProjectChatbot />
         </div>
       </HashRouter>
     </LanguageProvider>
