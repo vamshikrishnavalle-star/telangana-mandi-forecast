@@ -53,25 +53,37 @@ html[lang="te"] .font-editorial.italic {
   font-weight: 700;
 }
 
-/* Boost small Telugu text sizes so Potti Sreeramulu remains crisp and legible */
-html[lang="te"] .text-\[10px\] {
-  font-size: 12.5px;
-  line-height: 1.45;
-}
-html[lang="te"] .text-\[11px\] {
+/* Boost small Telugu text sizes (including responsive sm/md variants) so Potti Sreeramulu remains crisp and legible */
+html[lang="te"] .text-\[10px\],
+html[lang="te"] .sm\:text-\[10px\] {
   font-size: 13.5px;
   line-height: 1.45;
 }
-html[lang="te"] .text-xs {
-  font-size: 14px;
+html[lang="te"] .text-\[11px\],
+html[lang="te"] .sm\:text-\[11px\] {
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+html[lang="te"] .text-\[12px\],
+html[lang="te"] .text-\[13px\] {
+  font-size: 15px;
   line-height: 1.5;
 }
-html[lang="te"] .text-sm {
-  font-size: 15.5px;
+html[lang="te"] .text-xs,
+html[lang="te"] .sm\:text-xs,
+html[lang="te"] .md\:text-xs {
+  font-size: 15px;
+  line-height: 1.5;
+}
+html[lang="te"] .text-sm,
+html[lang="te"] .sm\:text-sm,
+html[lang="te"] .md\:text-sm {
+  font-size: 16.5px;
   line-height: 1.55;
 }
-html[lang="te"] .text-base {
-  font-size: 17.5px;
+html[lang="te"] .text-base,
+html[lang="te"] .sm\:text-base {
+  font-size: 18.5px;
   line-height: 1.6;
 }
 
