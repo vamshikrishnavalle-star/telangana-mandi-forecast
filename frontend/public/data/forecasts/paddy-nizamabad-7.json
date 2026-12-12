@@ -2,63 +2,63 @@
   "crop": "Paddy",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-12-11",
-  "currentPrice": 2406,
-  "forecastPrice": 2400,
-  "expectedChangePct": -0.2,
-  "rangeMin": 2400,
-  "rangeMax": 2405,
+  "asOf": "2026-12-12",
+  "currentPrice": 2542,
+  "forecastPrice": 2516,
+  "expectedChangePct": -1.0,
+  "rangeMin": 2516,
+  "rangeMax": 2538,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-12",
-      "forecast": 2405,
-      "lower": 2223,
-      "upper": 2587
+      "date": "2026-12-13",
+      "forecast": 2538,
+      "lower": 2357,
+      "upper": 2720
     },
     {
       "day": 2,
-      "date": "2026-12-13",
-      "forecast": 2404,
-      "lower": 2147,
-      "upper": 2661
+      "date": "2026-12-14",
+      "forecast": 2535,
+      "lower": 2277,
+      "upper": 2792
     },
     {
       "day": 3,
-      "date": "2026-12-14",
-      "forecast": 2403,
-      "lower": 2088,
-      "upper": 2718
-    },
-    {
-      "day": 4,
       "date": "2026-12-15",
-      "forecast": 2402,
-      "lower": 2039,
-      "upper": 2766
-    },
-    {
-      "day": 5,
-      "date": "2026-12-16",
-      "forecast": 2401,
-      "lower": 1995,
-      "upper": 2808
-    },
-    {
-      "day": 6,
-      "date": "2026-12-17",
-      "forecast": 2401,
-      "lower": 1955,
+      "forecast": 2531,
+      "lower": 2216,
       "upper": 2846
     },
     {
-      "day": 7,
+      "day": 4,
+      "date": "2026-12-16",
+      "forecast": 2527,
+      "lower": 2163,
+      "upper": 2891
+    },
+    {
+      "day": 5,
+      "date": "2026-12-17",
+      "forecast": 2523,
+      "lower": 2117,
+      "upper": 2930
+    },
+    {
+      "day": 6,
       "date": "2026-12-18",
-      "forecast": 2400,
-      "lower": 1919,
-      "upper": 2881
+      "forecast": 2519,
+      "lower": 2074,
+      "upper": 2965
+    },
+    {
+      "day": 7,
+      "date": "2026-12-19",
+      "forecast": 2516,
+      "lower": 2035,
+      "upper": 2997
     }
   ]
 }

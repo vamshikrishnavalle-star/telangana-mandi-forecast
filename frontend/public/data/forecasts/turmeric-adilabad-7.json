@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-11",
-  "currentPrice": 10346,
-  "forecastPrice": 10342,
-  "expectedChangePct": -0.0,
-  "rangeMin": 10342,
-  "rangeMax": 10346,
+  "asOf": "2026-12-12",
+  "currentPrice": 10172,
+  "forecastPrice": 10189,
+  "expectedChangePct": 0.2,
+  "rangeMin": 10175,
+  "rangeMax": 10189,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-12",
-      "forecast": 10346,
-      "lower": 10164,
-      "upper": 10528
+      "date": "2026-12-13",
+      "forecast": 10175,
+      "lower": 9993,
+      "upper": 10357
     },
     {
       "day": 2,
-      "date": "2026-12-13",
-      "forecast": 10345,
-      "lower": 10088,
-      "upper": 10602
+      "date": "2026-12-14",
+      "forecast": 10177,
+      "lower": 9920,
+      "upper": 10434
     },
     {
       "day": 3,
-      "date": "2026-12-14",
-      "forecast": 10345,
-      "lower": 10030,
-      "upper": 10659
+      "date": "2026-12-15",
+      "forecast": 10180,
+      "lower": 9865,
+      "upper": 10494
     },
     {
       "day": 4,
-      "date": "2026-12-15",
-      "forecast": 10344,
-      "lower": 9980,
-      "upper": 10708
+      "date": "2026-12-16",
+      "forecast": 10182,
+      "lower": 9818,
+      "upper": 10546
     },
     {
       "day": 5,
-      "date": "2026-12-16",
-      "forecast": 10343,
-      "lower": 9937,
-      "upper": 10750
+      "date": "2026-12-17",
+      "forecast": 10184,
+      "lower": 9778,
+      "upper": 10591
     },
     {
       "day": 6,
-      "date": "2026-12-17",
-      "forecast": 10343,
-      "lower": 9897,
-      "upper": 10788
+      "date": "2026-12-18",
+      "forecast": 10187,
+      "lower": 9741,
+      "upper": 10632
     },
     {
       "day": 7,
-      "date": "2026-12-18",
-      "forecast": 10342,
-      "lower": 9861,
-      "upper": 10823
+      "date": "2026-12-19",
+      "forecast": 10189,
+      "lower": 9708,
+      "upper": 10670
     }
   ]
 }

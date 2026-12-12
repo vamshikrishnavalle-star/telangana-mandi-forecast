@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-11",
-  "currentPrice": 10256,
-  "forecastPrice": 10276,
-  "expectedChangePct": 0.2,
-  "rangeMin": 10259,
-  "rangeMax": 10276,
+  "asOf": "2026-12-12",
+  "currentPrice": 10189,
+  "forecastPrice": 10190,
+  "expectedChangePct": 0.0,
+  "rangeMin": 10189,
+  "rangeMax": 10190,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-12",
-      "forecast": 10259,
-      "lower": 10077,
-      "upper": 10441
+      "date": "2026-12-13",
+      "forecast": 10189,
+      "lower": 10007,
+      "upper": 10371
     },
     {
       "day": 2,
-      "date": "2026-12-13",
-      "forecast": 10262,
-      "lower": 10005,
-      "upper": 10519
+      "date": "2026-12-14",
+      "forecast": 10189,
+      "lower": 9932,
+      "upper": 10446
     },
     {
       "day": 3,
-      "date": "2026-12-14",
-      "forecast": 10265,
-      "lower": 9950,
-      "upper": 10580
+      "date": "2026-12-15",
+      "forecast": 10189,
+      "lower": 9875,
+      "upper": 10504
     },
     {
       "day": 4,
-      "date": "2026-12-15",
-      "forecast": 10268,
-      "lower": 9904,
-      "upper": 10631
+      "date": "2026-12-16",
+      "forecast": 10190,
+      "lower": 9826,
+      "upper": 10553
     },
     {
       "day": 5,
-      "date": "2026-12-16",
-      "forecast": 10271,
-      "lower": 9864,
-      "upper": 10677
+      "date": "2026-12-17",
+      "forecast": 10190,
+      "lower": 9783,
+      "upper": 10596
     },
     {
       "day": 6,
-      "date": "2026-12-17",
-      "forecast": 10273,
-      "lower": 9828,
-      "upper": 10719
+      "date": "2026-12-18",
+      "forecast": 10190,
+      "lower": 9745,
+      "upper": 10635
     },
     {
       "day": 7,
-      "date": "2026-12-18",
-      "forecast": 10276,
-      "lower": 9795,
-      "upper": 10757
+      "date": "2026-12-19",
+      "forecast": 10190,
+      "lower": 9709,
+      "upper": 10671
     }
   ]
 }
