@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-12",
-  "currentPrice": 9786,
-  "forecastPrice": 9748,
+  "asOf": "2026-12-13",
+  "currentPrice": 9545,
+  "forecastPrice": 9510,
   "expectedChangePct": -0.4,
-  "rangeMin": 9748,
-  "rangeMax": 9780,
+  "rangeMin": 9510,
+  "rangeMax": 9540,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-13",
-      "forecast": 9780,
-      "lower": 9598,
-      "upper": 9962
+      "date": "2026-12-14",
+      "forecast": 9540,
+      "lower": 9358,
+      "upper": 9722
     },
     {
       "day": 2,
-      "date": "2026-12-14",
-      "forecast": 9775,
-      "lower": 9518,
-      "upper": 10032
+      "date": "2026-12-15",
+      "forecast": 9535,
+      "lower": 9278,
+      "upper": 9792
     },
     {
       "day": 3,
-      "date": "2026-12-15",
-      "forecast": 9770,
-      "lower": 9455,
-      "upper": 10084
+      "date": "2026-12-16",
+      "forecast": 9530,
+      "lower": 9215,
+      "upper": 9845
     },
     {
       "day": 4,
-      "date": "2026-12-16",
-      "forecast": 9764,
-      "lower": 9401,
-      "upper": 10128
+      "date": "2026-12-17",
+      "forecast": 9525,
+      "lower": 9161,
+      "upper": 9889
     },
     {
       "day": 5,
-      "date": "2026-12-17",
-      "forecast": 9759,
-      "lower": 9352,
-      "upper": 10165
+      "date": "2026-12-18",
+      "forecast": 9520,
+      "lower": 9113,
+      "upper": 9927
     },
     {
       "day": 6,
-      "date": "2026-12-18",
-      "forecast": 9754,
-      "lower": 9308,
-      "upper": 10199
+      "date": "2026-12-19",
+      "forecast": 9515,
+      "lower": 9070,
+      "upper": 9960
     },
     {
       "day": 7,
-      "date": "2026-12-19",
-      "forecast": 9748,
-      "lower": 9267,
-      "upper": 10229
+      "date": "2026-12-20",
+      "forecast": 9510,
+      "lower": 9029,
+      "upper": 9991
     }
   ]
 }

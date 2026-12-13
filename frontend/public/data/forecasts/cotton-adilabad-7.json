@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-12",
-  "currentPrice": 10085,
-  "forecastPrice": 10015,
-  "expectedChangePct": -0.7,
-  "rangeMin": 10015,
-  "rangeMax": 10075,
+  "asOf": "2026-12-13",
+  "currentPrice": 10203,
+  "forecastPrice": 10105,
+  "expectedChangePct": -1.0,
+  "rangeMin": 10105,
+  "rangeMax": 10189,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-13",
-      "forecast": 10075,
-      "lower": 9893,
-      "upper": 10257
+      "date": "2026-12-14",
+      "forecast": 10189,
+      "lower": 10007,
+      "upper": 10371
     },
     {
       "day": 2,
-      "date": "2026-12-14",
-      "forecast": 10065,
-      "lower": 9808,
-      "upper": 10322
+      "date": "2026-12-15",
+      "forecast": 10175,
+      "lower": 9918,
+      "upper": 10432
     },
     {
       "day": 3,
-      "date": "2026-12-15",
-      "forecast": 10055,
-      "lower": 9740,
-      "upper": 10370
+      "date": "2026-12-16",
+      "forecast": 10161,
+      "lower": 9846,
+      "upper": 10476
     },
     {
       "day": 4,
-      "date": "2026-12-16",
-      "forecast": 10045,
-      "lower": 9681,
-      "upper": 10408
+      "date": "2026-12-17",
+      "forecast": 10147,
+      "lower": 9783,
+      "upper": 10511
     },
     {
       "day": 5,
-      "date": "2026-12-17",
-      "forecast": 10035,
-      "lower": 9628,
-      "upper": 10441
+      "date": "2026-12-18",
+      "forecast": 10133,
+      "lower": 9726,
+      "upper": 10539
     },
     {
       "day": 6,
-      "date": "2026-12-18",
-      "forecast": 10025,
-      "lower": 9579,
-      "upper": 10470
+      "date": "2026-12-19",
+      "forecast": 10119,
+      "lower": 9673,
+      "upper": 10564
     },
     {
       "day": 7,
-      "date": "2026-12-19",
-      "forecast": 10015,
-      "lower": 9534,
-      "upper": 10496
+      "date": "2026-12-20",
+      "forecast": 10105,
+      "lower": 9624,
+      "upper": 10586
     }
   ]
 }

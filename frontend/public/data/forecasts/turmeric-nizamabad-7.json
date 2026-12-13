@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-12-12",
-  "currentPrice": 10053,
-  "forecastPrice": 10101,
-  "expectedChangePct": 0.5,
-  "rangeMin": 10059,
-  "rangeMax": 10101,
+  "asOf": "2026-12-13",
+  "currentPrice": 10352,
+  "forecastPrice": 10319,
+  "expectedChangePct": -0.3,
+  "rangeMin": 10319,
+  "rangeMax": 10347,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-13",
-      "forecast": 10059,
-      "lower": 9878,
-      "upper": 10241
+      "date": "2026-12-14",
+      "forecast": 10347,
+      "lower": 10166,
+      "upper": 10529
     },
     {
       "day": 2,
-      "date": "2026-12-14",
-      "forecast": 10066,
-      "lower": 9809,
-      "upper": 10323
+      "date": "2026-12-15",
+      "forecast": 10343,
+      "lower": 10086,
+      "upper": 10600
     },
     {
       "day": 3,
-      "date": "2026-12-15",
-      "forecast": 10073,
-      "lower": 9758,
-      "upper": 10388
+      "date": "2026-12-16",
+      "forecast": 10338,
+      "lower": 10023,
+      "upper": 10653
     },
     {
       "day": 4,
-      "date": "2026-12-16",
-      "forecast": 10080,
-      "lower": 9717,
-      "upper": 10444
+      "date": "2026-12-17",
+      "forecast": 10333,
+      "lower": 9970,
+      "upper": 10697
     },
     {
       "day": 5,
-      "date": "2026-12-17",
-      "forecast": 10087,
-      "lower": 9680,
-      "upper": 10494
+      "date": "2026-12-18",
+      "forecast": 10328,
+      "lower": 9922,
+      "upper": 10735
     },
     {
       "day": 6,
-      "date": "2026-12-18",
-      "forecast": 10094,
-      "lower": 9649,
-      "upper": 10539
+      "date": "2026-12-19",
+      "forecast": 10324,
+      "lower": 9878,
+      "upper": 10769
     },
     {
       "day": 7,
-      "date": "2026-12-19",
-      "forecast": 10101,
-      "lower": 9620,
-      "upper": 10582
+      "date": "2026-12-20",
+      "forecast": 10319,
+      "lower": 9838,
+      "upper": 10800
     }
   ]
 }
