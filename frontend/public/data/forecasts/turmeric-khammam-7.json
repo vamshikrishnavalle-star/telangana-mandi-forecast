@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-14",
-  "currentPrice": 10407,
-  "forecastPrice": 10390,
-  "expectedChangePct": -0.2,
-  "rangeMin": 10390,
-  "rangeMax": 10405,
+  "asOf": "2026-12-15",
+  "currentPrice": 10355,
+  "forecastPrice": 10326,
+  "expectedChangePct": -0.3,
+  "rangeMin": 10326,
+  "rangeMax": 10351,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-15",
-      "forecast": 10405,
-      "lower": 10223,
-      "upper": 10587
+      "date": "2026-12-16",
+      "forecast": 10351,
+      "lower": 10169,
+      "upper": 10533
     },
     {
       "day": 2,
-      "date": "2026-12-16",
-      "forecast": 10402,
-      "lower": 10145,
-      "upper": 10660
+      "date": "2026-12-17",
+      "forecast": 10347,
+      "lower": 10090,
+      "upper": 10604
     },
     {
       "day": 3,
-      "date": "2026-12-17",
-      "forecast": 10400,
-      "lower": 10085,
-      "upper": 10715
+      "date": "2026-12-18",
+      "forecast": 10343,
+      "lower": 10028,
+      "upper": 10658
     },
     {
       "day": 4,
-      "date": "2026-12-18",
-      "forecast": 10398,
-      "lower": 10034,
-      "upper": 10761
+      "date": "2026-12-19",
+      "forecast": 10339,
+      "lower": 9975,
+      "upper": 10702
     },
     {
       "day": 5,
-      "date": "2026-12-19",
-      "forecast": 10395,
-      "lower": 9989,
-      "upper": 10802
+      "date": "2026-12-20",
+      "forecast": 10335,
+      "lower": 9928,
+      "upper": 10741
     },
     {
       "day": 6,
-      "date": "2026-12-20",
-      "forecast": 10393,
-      "lower": 9948,
-      "upper": 10838
+      "date": "2026-12-21",
+      "forecast": 10330,
+      "lower": 9885,
+      "upper": 10776
     },
     {
       "day": 7,
-      "date": "2026-12-21",
-      "forecast": 10390,
-      "lower": 9909,
-      "upper": 10872
+      "date": "2026-12-22",
+      "forecast": 10326,
+      "lower": 9845,
+      "upper": 10807
     }
   ]
 }

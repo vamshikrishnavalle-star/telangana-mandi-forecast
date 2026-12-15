@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-14",
-  "currentPrice": 10398,
-  "forecastPrice": 10390,
-  "expectedChangePct": -0.1,
-  "rangeMin": 10390,
-  "rangeMax": 10396,
+  "asOf": "2026-12-15",
+  "currentPrice": 9968,
+  "forecastPrice": 9998,
+  "expectedChangePct": 0.3,
+  "rangeMin": 9972,
+  "rangeMax": 9998,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-15",
-      "forecast": 10396,
-      "lower": 10215,
-      "upper": 10578
+      "date": "2026-12-16",
+      "forecast": 9972,
+      "lower": 9790,
+      "upper": 10154
     },
     {
       "day": 2,
-      "date": "2026-12-16",
-      "forecast": 10395,
-      "lower": 10138,
-      "upper": 10652
+      "date": "2026-12-17",
+      "forecast": 9976,
+      "lower": 9719,
+      "upper": 10234
     },
     {
       "day": 3,
-      "date": "2026-12-17",
-      "forecast": 10394,
-      "lower": 10079,
-      "upper": 10709
+      "date": "2026-12-18",
+      "forecast": 9981,
+      "lower": 9666,
+      "upper": 10296
     },
     {
       "day": 4,
-      "date": "2026-12-18",
-      "forecast": 10393,
-      "lower": 10029,
-      "upper": 10757
+      "date": "2026-12-19",
+      "forecast": 9985,
+      "lower": 9621,
+      "upper": 10349
     },
     {
       "day": 5,
-      "date": "2026-12-19",
-      "forecast": 10392,
-      "lower": 9985,
-      "upper": 10798
+      "date": "2026-12-20",
+      "forecast": 9989,
+      "lower": 9583,
+      "upper": 10396
     },
     {
       "day": 6,
-      "date": "2026-12-20",
-      "forecast": 10391,
-      "lower": 9945,
-      "upper": 10836
+      "date": "2026-12-21",
+      "forecast": 9993,
+      "lower": 9548,
+      "upper": 10439
     },
     {
       "day": 7,
-      "date": "2026-12-21",
-      "forecast": 10390,
-      "lower": 9909,
-      "upper": 10871
+      "date": "2026-12-22",
+      "forecast": 9998,
+      "lower": 9517,
+      "upper": 10479
     }
   ]
 }

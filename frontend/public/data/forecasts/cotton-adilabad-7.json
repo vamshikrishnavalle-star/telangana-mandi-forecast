@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-14",
-  "currentPrice": 9818,
-  "forecastPrice": 9802,
-  "expectedChangePct": -0.2,
-  "rangeMin": 9802,
-  "rangeMax": 9816,
+  "asOf": "2026-12-15",
+  "currentPrice": 9573,
+  "forecastPrice": 9577,
+  "expectedChangePct": 0.0,
+  "rangeMin": 9574,
+  "rangeMax": 9577,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-15",
-      "forecast": 9816,
-      "lower": 9634,
-      "upper": 9998
+      "date": "2026-12-16",
+      "forecast": 9574,
+      "lower": 9392,
+      "upper": 9756
     },
     {
       "day": 2,
-      "date": "2026-12-16",
-      "forecast": 9813,
-      "lower": 9556,
-      "upper": 10071
+      "date": "2026-12-17",
+      "forecast": 9574,
+      "lower": 9317,
+      "upper": 9832
     },
     {
       "day": 3,
-      "date": "2026-12-17",
-      "forecast": 9811,
-      "lower": 9496,
-      "upper": 10126
+      "date": "2026-12-18",
+      "forecast": 9575,
+      "lower": 9260,
+      "upper": 9890
     },
     {
       "day": 4,
-      "date": "2026-12-18",
-      "forecast": 9809,
-      "lower": 9445,
-      "upper": 10172
+      "date": "2026-12-19",
+      "forecast": 9575,
+      "lower": 9212,
+      "upper": 9939
     },
     {
       "day": 5,
-      "date": "2026-12-19",
-      "forecast": 9807,
-      "lower": 9400,
-      "upper": 10213
+      "date": "2026-12-20",
+      "forecast": 9576,
+      "lower": 9169,
+      "upper": 9982
     },
     {
       "day": 6,
-      "date": "2026-12-20",
-      "forecast": 9804,
-      "lower": 9359,
-      "upper": 10250
+      "date": "2026-12-21",
+      "forecast": 9576,
+      "lower": 9131,
+      "upper": 10022
     },
     {
       "day": 7,
-      "date": "2026-12-21",
-      "forecast": 9802,
-      "lower": 9321,
-      "upper": 10283
+      "date": "2026-12-22",
+      "forecast": 9577,
+      "lower": 9096,
+      "upper": 10058
     }
   ]
 }
