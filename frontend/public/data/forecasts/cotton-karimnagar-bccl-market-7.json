@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-15",
-  "currentPrice": 9004,
-  "forecastPrice": 9000,
-  "expectedChangePct": -0.0,
-  "rangeMin": 9000,
-  "rangeMax": 9003,
+  "asOf": "2026-12-16",
+  "currentPrice": 9695,
+  "forecastPrice": 9619,
+  "expectedChangePct": -0.8,
+  "rangeMin": 9619,
+  "rangeMax": 9684,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-16",
-      "forecast": 9003,
-      "lower": 8821,
-      "upper": 9185
+      "date": "2026-12-17",
+      "forecast": 9684,
+      "lower": 9502,
+      "upper": 9866
     },
     {
       "day": 2,
-      "date": "2026-12-17",
-      "forecast": 9003,
-      "lower": 8746,
-      "upper": 9260
+      "date": "2026-12-18",
+      "forecast": 9673,
+      "lower": 9416,
+      "upper": 9930
     },
     {
       "day": 3,
-      "date": "2026-12-18",
-      "forecast": 9002,
-      "lower": 8687,
-      "upper": 9317
+      "date": "2026-12-19",
+      "forecast": 9662,
+      "lower": 9347,
+      "upper": 9977
     },
     {
       "day": 4,
-      "date": "2026-12-19",
-      "forecast": 9002,
-      "lower": 8638,
-      "upper": 9365
+      "date": "2026-12-20",
+      "forecast": 9651,
+      "lower": 9288,
+      "upper": 10015
     },
     {
       "day": 5,
-      "date": "2026-12-20",
-      "forecast": 9001,
-      "lower": 8595,
-      "upper": 9408
+      "date": "2026-12-21",
+      "forecast": 9641,
+      "lower": 9234,
+      "upper": 10047
     },
     {
       "day": 6,
-      "date": "2026-12-21",
-      "forecast": 9001,
-      "lower": 8555,
-      "upper": 9446
+      "date": "2026-12-22",
+      "forecast": 9630,
+      "lower": 9184,
+      "upper": 10075
     },
     {
       "day": 7,
-      "date": "2026-12-22",
-      "forecast": 9000,
-      "lower": 8519,
-      "upper": 9481
+      "date": "2026-12-23",
+      "forecast": 9619,
+      "lower": 9138,
+      "upper": 10100
     }
   ]
 }

@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-15",
-  "currentPrice": 10355,
-  "forecastPrice": 10326,
-  "expectedChangePct": -0.3,
-  "rangeMin": 10326,
-  "rangeMax": 10351,
+  "asOf": "2026-12-16",
+  "currentPrice": 10342,
+  "forecastPrice": 10348,
+  "expectedChangePct": 0.1,
+  "rangeMin": 10342,
+  "rangeMax": 10348,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-16",
-      "forecast": 10351,
-      "lower": 10169,
-      "upper": 10533
+      "date": "2026-12-17",
+      "forecast": 10342,
+      "lower": 10161,
+      "upper": 10524
     },
     {
       "day": 2,
-      "date": "2026-12-17",
-      "forecast": 10347,
-      "lower": 10090,
-      "upper": 10604
+      "date": "2026-12-18",
+      "forecast": 10343,
+      "lower": 10086,
+      "upper": 10600
     },
     {
       "day": 3,
-      "date": "2026-12-18",
-      "forecast": 10343,
-      "lower": 10028,
-      "upper": 10658
+      "date": "2026-12-19",
+      "forecast": 10344,
+      "lower": 10029,
+      "upper": 10659
     },
     {
       "day": 4,
-      "date": "2026-12-19",
-      "forecast": 10339,
-      "lower": 9975,
-      "upper": 10702
+      "date": "2026-12-20",
+      "forecast": 10345,
+      "lower": 9981,
+      "upper": 10709
     },
     {
       "day": 5,
-      "date": "2026-12-20",
-      "forecast": 10335,
-      "lower": 9928,
-      "upper": 10741
+      "date": "2026-12-21",
+      "forecast": 10346,
+      "lower": 9939,
+      "upper": 10752
     },
     {
       "day": 6,
-      "date": "2026-12-21",
-      "forecast": 10330,
-      "lower": 9885,
-      "upper": 10776
+      "date": "2026-12-22",
+      "forecast": 10347,
+      "lower": 9901,
+      "upper": 10792
     },
     {
       "day": 7,
-      "date": "2026-12-22",
-      "forecast": 10326,
-      "lower": 9845,
-      "upper": 10807
+      "date": "2026-12-23",
+      "forecast": 10348,
+      "lower": 9866,
+      "upper": 10829
     }
   ]
 }

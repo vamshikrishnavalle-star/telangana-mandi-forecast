@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-15",
-  "currentPrice": 9968,
-  "forecastPrice": 9998,
-  "expectedChangePct": 0.3,
-  "rangeMin": 9972,
-  "rangeMax": 9998,
+  "asOf": "2026-12-16",
+  "currentPrice": 10349,
+  "forecastPrice": 10345,
+  "expectedChangePct": -0.0,
+  "rangeMin": 10345,
+  "rangeMax": 10348,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-16",
-      "forecast": 9972,
-      "lower": 9790,
-      "upper": 10154
+      "date": "2026-12-17",
+      "forecast": 10348,
+      "lower": 10166,
+      "upper": 10530
     },
     {
       "day": 2,
-      "date": "2026-12-17",
-      "forecast": 9976,
-      "lower": 9719,
-      "upper": 10234
+      "date": "2026-12-18",
+      "forecast": 10347,
+      "lower": 10090,
+      "upper": 10605
     },
     {
       "day": 3,
-      "date": "2026-12-18",
-      "forecast": 9981,
-      "lower": 9666,
-      "upper": 10296
+      "date": "2026-12-19",
+      "forecast": 10347,
+      "lower": 10032,
+      "upper": 10662
     },
     {
       "day": 4,
-      "date": "2026-12-19",
-      "forecast": 9985,
-      "lower": 9621,
-      "upper": 10349
+      "date": "2026-12-20",
+      "forecast": 10346,
+      "lower": 9983,
+      "upper": 10710
     },
     {
       "day": 5,
-      "date": "2026-12-20",
-      "forecast": 9989,
-      "lower": 9583,
-      "upper": 10396
+      "date": "2026-12-21",
+      "forecast": 10346,
+      "lower": 9939,
+      "upper": 10752
     },
     {
       "day": 6,
-      "date": "2026-12-21",
-      "forecast": 9993,
-      "lower": 9548,
-      "upper": 10439
+      "date": "2026-12-22",
+      "forecast": 10345,
+      "lower": 9900,
+      "upper": 10791
     },
     {
       "day": 7,
-      "date": "2026-12-22",
-      "forecast": 9998,
-      "lower": 9517,
-      "upper": 10479
+      "date": "2026-12-23",
+      "forecast": 10345,
+      "lower": 9864,
+      "upper": 10826
     }
   ]
 }

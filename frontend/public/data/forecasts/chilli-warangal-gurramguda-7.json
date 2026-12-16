@@ -2,63 +2,63 @@
   "crop": "Chilli",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-15",
-  "currentPrice": 14302,
-  "forecastPrice": 14289,
-  "expectedChangePct": -0.1,
-  "rangeMin": 14289,
-  "rangeMax": 14300,
+  "asOf": "2026-12-16",
+  "currentPrice": 14448,
+  "forecastPrice": 14411,
+  "expectedChangePct": -0.3,
+  "rangeMin": 14411,
+  "rangeMax": 14443,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-16",
-      "forecast": 14300,
-      "lower": 14118,
-      "upper": 14482
+      "date": "2026-12-17",
+      "forecast": 14443,
+      "lower": 14261,
+      "upper": 14625
     },
     {
       "day": 2,
-      "date": "2026-12-17",
-      "forecast": 14298,
-      "lower": 14041,
-      "upper": 14555
+      "date": "2026-12-18",
+      "forecast": 14438,
+      "lower": 14181,
+      "upper": 14695
     },
     {
       "day": 3,
-      "date": "2026-12-18",
-      "forecast": 14296,
-      "lower": 13981,
-      "upper": 14611
+      "date": "2026-12-19",
+      "forecast": 14433,
+      "lower": 14118,
+      "upper": 14747
     },
     {
       "day": 4,
-      "date": "2026-12-19",
-      "forecast": 14294,
-      "lower": 13931,
-      "upper": 14658
+      "date": "2026-12-20",
+      "forecast": 14427,
+      "lower": 14064,
+      "upper": 14791
     },
     {
       "day": 5,
-      "date": "2026-12-20",
-      "forecast": 14293,
-      "lower": 13886,
-      "upper": 14699
+      "date": "2026-12-21",
+      "forecast": 14422,
+      "lower": 14015,
+      "upper": 14828
     },
     {
       "day": 6,
-      "date": "2026-12-21",
-      "forecast": 14291,
-      "lower": 13845,
-      "upper": 14736
+      "date": "2026-12-22",
+      "forecast": 14417,
+      "lower": 13971,
+      "upper": 14862
     },
     {
       "day": 7,
-      "date": "2026-12-22",
-      "forecast": 14289,
-      "lower": 13808,
-      "upper": 14770
+      "date": "2026-12-23",
+      "forecast": 14411,
+      "lower": 13930,
+      "upper": 14892
     }
   ]
 }
