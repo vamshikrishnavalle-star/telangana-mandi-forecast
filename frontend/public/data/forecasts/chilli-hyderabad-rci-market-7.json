@@ -2,63 +2,63 @@
   "crop": "Chilli",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-16",
-  "currentPrice": 14363,
-  "forecastPrice": 14266,
-  "expectedChangePct": -0.7,
-  "rangeMin": 14266,
-  "rangeMax": 14349,
+  "asOf": "2026-12-17",
+  "currentPrice": 14105,
+  "forecastPrice": 14114,
+  "expectedChangePct": 0.1,
+  "rangeMin": 14106,
+  "rangeMax": 14114,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-17",
-      "forecast": 14349,
-      "lower": 14168,
-      "upper": 14531
+      "date": "2026-12-18",
+      "forecast": 14106,
+      "lower": 13924,
+      "upper": 14288
     },
     {
       "day": 2,
-      "date": "2026-12-18",
-      "forecast": 14336,
-      "lower": 14078,
-      "upper": 14593
+      "date": "2026-12-19",
+      "forecast": 14107,
+      "lower": 13850,
+      "upper": 14364
     },
     {
       "day": 3,
-      "date": "2026-12-19",
-      "forecast": 14322,
-      "lower": 14007,
-      "upper": 14637
+      "date": "2026-12-20",
+      "forecast": 14109,
+      "lower": 13794,
+      "upper": 14423
     },
     {
       "day": 4,
-      "date": "2026-12-20",
-      "forecast": 14308,
-      "lower": 13944,
-      "upper": 14671
+      "date": "2026-12-21",
+      "forecast": 14110,
+      "lower": 13746,
+      "upper": 14473
     },
     {
       "day": 5,
-      "date": "2026-12-21",
-      "forecast": 14294,
-      "lower": 13887,
-      "upper": 14700
+      "date": "2026-12-22",
+      "forecast": 14111,
+      "lower": 13705,
+      "upper": 14518
     },
     {
       "day": 6,
-      "date": "2026-12-22",
-      "forecast": 14280,
-      "lower": 13834,
-      "upper": 14725
+      "date": "2026-12-23",
+      "forecast": 14112,
+      "lower": 13667,
+      "upper": 14558
     },
     {
       "day": 7,
-      "date": "2026-12-23",
-      "forecast": 14266,
-      "lower": 13785,
-      "upper": 14747
+      "date": "2026-12-24",
+      "forecast": 14114,
+      "lower": 13633,
+      "upper": 14595
     }
   ]
 }

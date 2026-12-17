@@ -2,63 +2,63 @@
   "crop": "Chilli",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-16",
-  "currentPrice": 13698,
-  "forecastPrice": 13701,
-  "expectedChangePct": 0.0,
-  "rangeMin": 13699,
-  "rangeMax": 13701,
+  "asOf": "2026-12-17",
+  "currentPrice": 14145,
+  "forecastPrice": 14110,
+  "expectedChangePct": -0.2,
+  "rangeMin": 14110,
+  "rangeMax": 14140,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-17",
-      "forecast": 13699,
-      "lower": 13517,
-      "upper": 13881
+      "date": "2026-12-18",
+      "forecast": 14140,
+      "lower": 13958,
+      "upper": 14322
     },
     {
       "day": 2,
-      "date": "2026-12-18",
-      "forecast": 13699,
-      "lower": 13442,
-      "upper": 13956
+      "date": "2026-12-19",
+      "forecast": 14135,
+      "lower": 13878,
+      "upper": 14392
     },
     {
       "day": 3,
-      "date": "2026-12-19",
-      "forecast": 13700,
-      "lower": 13385,
-      "upper": 14014
+      "date": "2026-12-20",
+      "forecast": 14130,
+      "lower": 13815,
+      "upper": 14445
     },
     {
       "day": 4,
-      "date": "2026-12-20",
-      "forecast": 13700,
-      "lower": 13336,
-      "upper": 14064
+      "date": "2026-12-21",
+      "forecast": 14125,
+      "lower": 13762,
+      "upper": 14489
     },
     {
       "day": 5,
-      "date": "2026-12-21",
-      "forecast": 13700,
-      "lower": 13294,
-      "upper": 14107
+      "date": "2026-12-22",
+      "forecast": 14120,
+      "lower": 13714,
+      "upper": 14527
     },
     {
       "day": 6,
-      "date": "2026-12-22",
-      "forecast": 13701,
-      "lower": 13255,
-      "upper": 14146
+      "date": "2026-12-23",
+      "forecast": 14115,
+      "lower": 13670,
+      "upper": 14561
     },
     {
       "day": 7,
-      "date": "2026-12-23",
-      "forecast": 13701,
-      "lower": 13220,
-      "upper": 14182
+      "date": "2026-12-24",
+      "forecast": 14110,
+      "lower": 13629,
+      "upper": 14591
     }
   ]
 }

@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-12-16",
-  "currentPrice": 10077,
-  "forecastPrice": 10097,
-  "expectedChangePct": 0.2,
-  "rangeMin": 10080,
-  "rangeMax": 10097,
+  "asOf": "2026-12-17",
+  "currentPrice": 10389,
+  "forecastPrice": 10327,
+  "expectedChangePct": -0.6,
+  "rangeMin": 10327,
+  "rangeMax": 10380,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-17",
-      "forecast": 10080,
-      "lower": 9898,
-      "upper": 10261
+      "date": "2026-12-18",
+      "forecast": 10380,
+      "lower": 10198,
+      "upper": 10562
     },
     {
       "day": 2,
-      "date": "2026-12-18",
-      "forecast": 10083,
-      "lower": 9825,
-      "upper": 10340
+      "date": "2026-12-19",
+      "forecast": 10371,
+      "lower": 10114,
+      "upper": 10628
     },
     {
       "day": 3,
-      "date": "2026-12-19",
-      "forecast": 10085,
-      "lower": 9770,
-      "upper": 10400
+      "date": "2026-12-20",
+      "forecast": 10362,
+      "lower": 10048,
+      "upper": 10677
     },
     {
       "day": 4,
-      "date": "2026-12-20",
-      "forecast": 10088,
-      "lower": 9725,
-      "upper": 10452
+      "date": "2026-12-21",
+      "forecast": 10354,
+      "lower": 9990,
+      "upper": 10717
     },
     {
       "day": 5,
-      "date": "2026-12-21",
-      "forecast": 10091,
-      "lower": 9685,
-      "upper": 10498
+      "date": "2026-12-22",
+      "forecast": 10345,
+      "lower": 9938,
+      "upper": 10751
     },
     {
       "day": 6,
-      "date": "2026-12-22",
-      "forecast": 10094,
-      "lower": 9649,
-      "upper": 10539
+      "date": "2026-12-23",
+      "forecast": 10336,
+      "lower": 9891,
+      "upper": 10781
     },
     {
       "day": 7,
-      "date": "2026-12-23",
-      "forecast": 10097,
-      "lower": 9616,
-      "upper": 10578
+      "date": "2026-12-24",
+      "forecast": 10327,
+      "lower": 9846,
+      "upper": 10808
     }
   ]
 }
