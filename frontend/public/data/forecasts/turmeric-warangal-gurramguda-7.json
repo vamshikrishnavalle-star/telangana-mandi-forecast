@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-17",
-  "currentPrice": 10372,
-  "forecastPrice": 10362,
+  "asOf": "2026-12-18",
+  "currentPrice": 10419,
+  "forecastPrice": 10410,
   "expectedChangePct": -0.1,
-  "rangeMin": 10362,
-  "rangeMax": 10370,
+  "rangeMin": 10410,
+  "rangeMax": 10418,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-18",
-      "forecast": 10370,
-      "lower": 10188,
-      "upper": 10552
+      "date": "2026-12-19",
+      "forecast": 10418,
+      "lower": 10236,
+      "upper": 10600
     },
     {
       "day": 2,
-      "date": "2026-12-19",
-      "forecast": 10369,
-      "lower": 10112,
-      "upper": 10626
+      "date": "2026-12-20",
+      "forecast": 10417,
+      "lower": 10160,
+      "upper": 10674
     },
     {
       "day": 3,
-      "date": "2026-12-20",
-      "forecast": 10367,
-      "lower": 10053,
-      "upper": 10682
-    },
-    {
-      "day": 4,
       "date": "2026-12-21",
-      "forecast": 10366,
-      "lower": 10002,
+      "forecast": 10415,
+      "lower": 10100,
       "upper": 10730
     },
     {
-      "day": 5,
+      "day": 4,
       "date": "2026-12-22",
-      "forecast": 10365,
-      "lower": 9958,
-      "upper": 10771
+      "forecast": 10414,
+      "lower": 10050,
+      "upper": 10778
+    },
+    {
+      "day": 5,
+      "date": "2026-12-23",
+      "forecast": 10413,
+      "lower": 10006,
+      "upper": 10819
     },
     {
       "day": 6,
-      "date": "2026-12-23",
-      "forecast": 10363,
-      "lower": 9918,
-      "upper": 10809
+      "date": "2026-12-24",
+      "forecast": 10411,
+      "lower": 9966,
+      "upper": 10857
     },
     {
       "day": 7,
-      "date": "2026-12-24",
-      "forecast": 10362,
-      "lower": 9881,
-      "upper": 10843
+      "date": "2026-12-25",
+      "forecast": 10410,
+      "lower": 9929,
+      "upper": 10891
     }
   ]
 }

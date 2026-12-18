@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-17",
-  "currentPrice": 10287,
-  "forecastPrice": 10251,
-  "expectedChangePct": -0.3,
-  "rangeMin": 10251,
-  "rangeMax": 10282,
+  "asOf": "2026-12-18",
+  "currentPrice": 10307,
+  "forecastPrice": 10308,
+  "expectedChangePct": 0.0,
+  "rangeMin": 10308,
+  "rangeMax": 10308,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-18",
-      "forecast": 10282,
-      "lower": 10100,
-      "upper": 10463
+      "date": "2026-12-19",
+      "forecast": 10308,
+      "lower": 10126,
+      "upper": 10489
     },
     {
       "day": 2,
-      "date": "2026-12-19",
-      "forecast": 10276,
-      "lower": 10019,
-      "upper": 10534
+      "date": "2026-12-20",
+      "forecast": 10308,
+      "lower": 10050,
+      "upper": 10565
     },
     {
       "day": 3,
-      "date": "2026-12-20",
-      "forecast": 10271,
-      "lower": 9956,
-      "upper": 10586
+      "date": "2026-12-21",
+      "forecast": 10308,
+      "lower": 9993,
+      "upper": 10623
     },
     {
       "day": 4,
-      "date": "2026-12-21",
-      "forecast": 10266,
-      "lower": 9903,
-      "upper": 10630
+      "date": "2026-12-22",
+      "forecast": 10308,
+      "lower": 9944,
+      "upper": 10671
     },
     {
       "day": 5,
-      "date": "2026-12-22",
-      "forecast": 10261,
-      "lower": 9854,
-      "upper": 10668
+      "date": "2026-12-23",
+      "forecast": 10308,
+      "lower": 9901,
+      "upper": 10714
     },
     {
       "day": 6,
-      "date": "2026-12-23",
-      "forecast": 10256,
-      "lower": 9811,
-      "upper": 10701
+      "date": "2026-12-24",
+      "forecast": 10308,
+      "lower": 9862,
+      "upper": 10753
     },
     {
       "day": 7,
-      "date": "2026-12-24",
-      "forecast": 10251,
-      "lower": 9770,
-      "upper": 10732
+      "date": "2026-12-25",
+      "forecast": 10308,
+      "lower": 9827,
+      "upper": 10789
     }
   ]
 }

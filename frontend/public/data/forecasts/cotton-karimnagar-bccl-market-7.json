@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-17",
-  "currentPrice": 10028,
-  "forecastPrice": 9904,
-  "expectedChangePct": -1.2,
-  "rangeMin": 9904,
-  "rangeMax": 10010,
+  "asOf": "2026-12-18",
+  "currentPrice": 9560,
+  "forecastPrice": 9515,
+  "expectedChangePct": -0.5,
+  "rangeMin": 9515,
+  "rangeMax": 9554,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-18",
-      "forecast": 10010,
-      "lower": 9828,
-      "upper": 10192
+      "date": "2026-12-19",
+      "forecast": 9554,
+      "lower": 9372,
+      "upper": 9736
     },
     {
       "day": 2,
-      "date": "2026-12-19",
-      "forecast": 9992,
-      "lower": 9735,
-      "upper": 10250
+      "date": "2026-12-20",
+      "forecast": 9547,
+      "lower": 9290,
+      "upper": 9804
     },
     {
       "day": 3,
-      "date": "2026-12-20",
-      "forecast": 9975,
-      "lower": 9660,
-      "upper": 10290
+      "date": "2026-12-21",
+      "forecast": 9541,
+      "lower": 9226,
+      "upper": 9856
     },
     {
       "day": 4,
-      "date": "2026-12-21",
-      "forecast": 9957,
-      "lower": 9593,
-      "upper": 10321
+      "date": "2026-12-22",
+      "forecast": 9534,
+      "lower": 9171,
+      "upper": 9898
     },
     {
       "day": 5,
-      "date": "2026-12-22",
-      "forecast": 9939,
-      "lower": 9533,
-      "upper": 10346
+      "date": "2026-12-23",
+      "forecast": 9528,
+      "lower": 9121,
+      "upper": 9934
     },
     {
       "day": 6,
-      "date": "2026-12-23",
-      "forecast": 9921,
-      "lower": 9476,
-      "upper": 10367
+      "date": "2026-12-24",
+      "forecast": 9521,
+      "lower": 9076,
+      "upper": 9967
     },
     {
       "day": 7,
-      "date": "2026-12-24",
-      "forecast": 9904,
-      "lower": 9423,
-      "upper": 10385
+      "date": "2026-12-25",
+      "forecast": 9515,
+      "lower": 9034,
+      "upper": 9996
     }
   ]
 }
