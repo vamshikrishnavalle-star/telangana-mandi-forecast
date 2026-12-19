@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-18",
-  "currentPrice": 9970,
-  "forecastPrice": 9972,
-  "expectedChangePct": 0.0,
-  "rangeMin": 9970,
-  "rangeMax": 9972,
+  "asOf": "2026-12-19",
+  "currentPrice": 10453,
+  "forecastPrice": 10438,
+  "expectedChangePct": -0.1,
+  "rangeMin": 10438,
+  "rangeMax": 10451,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-19",
-      "forecast": 9970,
-      "lower": 9788,
-      "upper": 10152
+      "date": "2026-12-20",
+      "forecast": 10451,
+      "lower": 10269,
+      "upper": 10633
     },
     {
       "day": 2,
-      "date": "2026-12-20",
-      "forecast": 9971,
-      "lower": 9713,
-      "upper": 10228
+      "date": "2026-12-21",
+      "forecast": 10449,
+      "lower": 10192,
+      "upper": 10706
     },
     {
       "day": 3,
-      "date": "2026-12-21",
-      "forecast": 9971,
-      "lower": 9656,
-      "upper": 10286
+      "date": "2026-12-22",
+      "forecast": 10447,
+      "lower": 10132,
+      "upper": 10762
     },
     {
       "day": 4,
-      "date": "2026-12-22",
-      "forecast": 9971,
-      "lower": 9607,
-      "upper": 10335
+      "date": "2026-12-23",
+      "forecast": 10445,
+      "lower": 10081,
+      "upper": 10808
     },
     {
       "day": 5,
-      "date": "2026-12-23",
-      "forecast": 9971,
-      "lower": 9565,
-      "upper": 10378
+      "date": "2026-12-24",
+      "forecast": 10442,
+      "lower": 10036,
+      "upper": 10849
     },
     {
       "day": 6,
-      "date": "2026-12-24",
-      "forecast": 9972,
-      "lower": 9526,
-      "upper": 10417
+      "date": "2026-12-25",
+      "forecast": 10440,
+      "lower": 9995,
+      "upper": 10886
     },
     {
       "day": 7,
-      "date": "2026-12-25",
-      "forecast": 9972,
-      "lower": 9491,
-      "upper": 10453
+      "date": "2026-12-26",
+      "forecast": 10438,
+      "lower": 9957,
+      "upper": 10919
     }
   ]
 }
