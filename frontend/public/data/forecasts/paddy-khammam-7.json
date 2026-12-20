@@ -2,63 +2,63 @@
   "crop": "Paddy",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-19",
-  "currentPrice": 2284,
-  "forecastPrice": 2288,
-  "expectedChangePct": 0.2,
-  "rangeMin": 2284,
-  "rangeMax": 2288,
+  "asOf": "2026-12-20",
+  "currentPrice": 2277,
+  "forecastPrice": 2279,
+  "expectedChangePct": 0.1,
+  "rangeMin": 2277,
+  "rangeMax": 2279,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-20",
-      "forecast": 2284,
-      "lower": 2103,
-      "upper": 2466
+      "date": "2026-12-21",
+      "forecast": 2277,
+      "lower": 2095,
+      "upper": 2459
     },
     {
       "day": 2,
-      "date": "2026-12-21",
-      "forecast": 2285,
-      "lower": 2028,
-      "upper": 2542
+      "date": "2026-12-22",
+      "forecast": 2277,
+      "lower": 2020,
+      "upper": 2534
     },
     {
       "day": 3,
-      "date": "2026-12-22",
-      "forecast": 2286,
-      "lower": 1971,
-      "upper": 2601
+      "date": "2026-12-23",
+      "forecast": 2277,
+      "lower": 1963,
+      "upper": 2592
     },
     {
       "day": 4,
-      "date": "2026-12-23",
-      "forecast": 2286,
-      "lower": 1923,
-      "upper": 2650
+      "date": "2026-12-24",
+      "forecast": 2278,
+      "lower": 1914,
+      "upper": 2641
     },
     {
       "day": 5,
-      "date": "2026-12-24",
-      "forecast": 2287,
-      "lower": 1881,
-      "upper": 2694
+      "date": "2026-12-25",
+      "forecast": 2278,
+      "lower": 1871,
+      "upper": 2685
     },
     {
       "day": 6,
-      "date": "2026-12-25",
-      "forecast": 2288,
-      "lower": 1842,
-      "upper": 2733
+      "date": "2026-12-26",
+      "forecast": 2278,
+      "lower": 1833,
+      "upper": 2724
     },
     {
       "day": 7,
-      "date": "2026-12-26",
-      "forecast": 2288,
-      "lower": 1807,
-      "upper": 2769
+      "date": "2026-12-27",
+      "forecast": 2279,
+      "lower": 1798,
+      "upper": 2760
     }
   ]
 }
