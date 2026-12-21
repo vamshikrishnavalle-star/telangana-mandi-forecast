@@ -2,63 +2,63 @@
   "crop": "Paddy",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-12-20",
-  "currentPrice": 2522,
-  "forecastPrice": 2513,
-  "expectedChangePct": -0.3,
-  "rangeMin": 2513,
-  "rangeMax": 2520,
+  "asOf": "2026-12-21",
+  "currentPrice": 2416,
+  "forecastPrice": 2414,
+  "expectedChangePct": -0.1,
+  "rangeMin": 2414,
+  "rangeMax": 2415,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-21",
-      "forecast": 2520,
-      "lower": 2339,
-      "upper": 2702
+      "date": "2026-12-22",
+      "forecast": 2415,
+      "lower": 2233,
+      "upper": 2597
     },
     {
       "day": 2,
-      "date": "2026-12-22",
-      "forecast": 2519,
-      "lower": 2262,
-      "upper": 2776
+      "date": "2026-12-23",
+      "forecast": 2415,
+      "lower": 2158,
+      "upper": 2672
     },
     {
       "day": 3,
-      "date": "2026-12-23",
-      "forecast": 2518,
-      "lower": 2203,
-      "upper": 2833
+      "date": "2026-12-24",
+      "forecast": 2415,
+      "lower": 2100,
+      "upper": 2730
     },
     {
       "day": 4,
-      "date": "2026-12-24",
-      "forecast": 2517,
-      "lower": 2153,
-      "upper": 2880
+      "date": "2026-12-25",
+      "forecast": 2414,
+      "lower": 2051,
+      "upper": 2778
     },
     {
       "day": 5,
-      "date": "2026-12-25",
-      "forecast": 2515,
-      "lower": 2109,
-      "upper": 2922
+      "date": "2026-12-26",
+      "forecast": 2414,
+      "lower": 2008,
+      "upper": 2821
     },
     {
       "day": 6,
-      "date": "2026-12-26",
-      "forecast": 2514,
-      "lower": 2069,
-      "upper": 2959
+      "date": "2026-12-27",
+      "forecast": 2414,
+      "lower": 1969,
+      "upper": 2859
     },
     {
       "day": 7,
-      "date": "2026-12-27",
-      "forecast": 2513,
-      "lower": 2032,
-      "upper": 2994
+      "date": "2026-12-28",
+      "forecast": 2414,
+      "lower": 1933,
+      "upper": 2895
     }
   ]
 }

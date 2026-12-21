@@ -2,112 +2,112 @@
   "crop": "Maize",
   "yard": "Nizamabad",
   "horizon": 14,
-  "asOf": "2026-12-20",
-  "currentPrice": 2582,
-  "forecastPrice": 2614,
-  "expectedChangePct": 1.2,
-  "rangeMin": 2584,
-  "rangeMax": 2614,
+  "asOf": "2026-12-21",
+  "currentPrice": 2662,
+  "forecastPrice": 2642,
+  "expectedChangePct": -0.7,
+  "rangeMin": 2642,
+  "rangeMax": 2660,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-21",
-      "forecast": 2584,
-      "lower": 2402,
-      "upper": 2766
+      "date": "2026-12-22",
+      "forecast": 2660,
+      "lower": 2479,
+      "upper": 2842
     },
     {
       "day": 2,
-      "date": "2026-12-22",
-      "forecast": 2586,
-      "lower": 2329,
-      "upper": 2844
+      "date": "2026-12-23",
+      "forecast": 2659,
+      "lower": 2402,
+      "upper": 2916
     },
     {
       "day": 3,
-      "date": "2026-12-23",
-      "forecast": 2589,
-      "lower": 2274,
-      "upper": 2904
+      "date": "2026-12-24",
+      "forecast": 2658,
+      "lower": 2343,
+      "upper": 2973
     },
     {
       "day": 4,
-      "date": "2026-12-24",
-      "forecast": 2591,
-      "lower": 2227,
-      "upper": 2955
+      "date": "2026-12-25",
+      "forecast": 2656,
+      "lower": 2293,
+      "upper": 3020
     },
     {
       "day": 5,
-      "date": "2026-12-25",
-      "forecast": 2593,
-      "lower": 2187,
-      "upper": 3000
+      "date": "2026-12-26",
+      "forecast": 2655,
+      "lower": 2248,
+      "upper": 3061
     },
     {
       "day": 6,
-      "date": "2026-12-26",
-      "forecast": 2596,
-      "lower": 2150,
-      "upper": 3041
+      "date": "2026-12-27",
+      "forecast": 2653,
+      "lower": 2208,
+      "upper": 3099
     },
     {
       "day": 7,
-      "date": "2026-12-27",
-      "forecast": 2598,
-      "lower": 2117,
-      "upper": 3079
+      "date": "2026-12-28",
+      "forecast": 2652,
+      "lower": 2171,
+      "upper": 3133
     },
     {
       "day": 8,
-      "date": "2026-12-28",
-      "forecast": 2600,
-      "lower": 2086,
-      "upper": 3114
+      "date": "2026-12-29",
+      "forecast": 2651,
+      "lower": 2136,
+      "upper": 3165
     },
     {
       "day": 9,
-      "date": "2026-12-29",
-      "forecast": 2603,
-      "lower": 2057,
-      "upper": 3148
+      "date": "2026-12-30",
+      "forecast": 2649,
+      "lower": 2104,
+      "upper": 3195
     },
     {
       "day": 10,
-      "date": "2026-12-30",
-      "forecast": 2605,
-      "lower": 2030,
-      "upper": 3180
+      "date": "2026-12-31",
+      "forecast": 2648,
+      "lower": 2073,
+      "upper": 3223
     },
     {
       "day": 11,
-      "date": "2026-12-31",
-      "forecast": 2607,
-      "lower": 2004,
-      "upper": 3210
+      "date": "2027-01-01",
+      "forecast": 2646,
+      "lower": 2043,
+      "upper": 3249
     },
     {
       "day": 12,
-      "date": "2027-01-01",
-      "forecast": 2609,
-      "lower": 1980,
-      "upper": 3239
+      "date": "2027-01-02",
+      "forecast": 2645,
+      "lower": 2015,
+      "upper": 3275
     },
     {
       "day": 13,
-      "date": "2027-01-02",
-      "forecast": 2612,
-      "lower": 1956,
-      "upper": 3267
+      "date": "2027-01-03",
+      "forecast": 2644,
+      "lower": 1988,
+      "upper": 3299
     },
     {
       "day": 14,
-      "date": "2027-01-03",
-      "forecast": 2614,
-      "lower": 1934,
-      "upper": 3294
+      "date": "2027-01-04",
+      "forecast": 2642,
+      "lower": 1962,
+      "upper": 3322
     }
   ]
 }
