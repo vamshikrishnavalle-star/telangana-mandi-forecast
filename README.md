@@ -36,7 +36,18 @@ Base URL: `https://telangana-mandi-forecast.onrender.com`
 | `GET` | `/docs` | Interactive Swagger UI |
 
 **Supported Commodities:** Cotton · Chilli · Maize · Paddy · Turmeric  
-**Supported Market Yards:** Hyderabad RCI Market · Warangal Gurramguda · Karimnagar BCCL Market · Nizamabad · Khammam · Adilabad
+**Supported Market Yards (10):** Hyderabad RCI Market · Warangal Gurramguda · Karimnagar BCCL Market · Nizamabad · Khammam · Adilabad · Medak · Suryapet · Mahbubnagar · Nalgonda
+
+---
+
+## ✨ Key Features
+
+- **🤖 Bilingual Smart Mandi AI Chatbot (EN / తెలుగు):** Floating assistant widget on every page powered by a 100% client-side, zero-API-key engine (`chatbotEngine.ts` + `chatbotKnowledge.ts`) grounded in both live daily market JSONs and full project/Viva documentation.
+- **📈 7-Day & 14-Day Price Forecasting:** Random Forest, XGBoost, ARIMA(1,1,1), Moving Average, and Naive models with 95% confidence bounds.
+- **🗺️ Geospatial Telangana Market Map:** Interactive Leaflet map with a highlighted Telangana state boundary polygon (`telanganaBoundary.ts`), per-crop live price filter, and Haversine distance lines.
+- **⚖️ Sell/Wait & Arbitrage Engine:** Factors `0.1%/day` storage cost, `2.0%` forecast risk discount, and inter-district freight to recommend optimal selling timing and yards.
+- **🌐 Native Telugu Experience:** Instant `EN / తెలుగు` switcher styled with custom **Potti Sreeramulu** Telugu typography.
+- **🔄 Automated Daily ML Pipeline:** GitHub Actions (`.github/workflows/daily_pipeline.yml`) fetches daily Agmarknet/Telangana portal data + Open-Meteo rainfall, retrains models, and updates `frontend/public/data/*.json` for zero-cold-start Vercel serving.
 
 ---
 
@@ -52,16 +63,26 @@ telangana-mandi-forecast/
 │   ├── models.py                  # Phase 5 – Baseline models
 │   ├── advanced_models.py         # Phase 6 – ARIMA, RF, XGBoost
 │   ├── evaluation.py              # Phase 7 – Model evaluation
+│   ├── daily_pipeline.py          # Automated daily ingestion, retrain & JSON export
 │   └── recommendation.py          # Phase 8 – Sell-time recommendation engine
+│
+├── 📁 .github/workflows/
+│   └── daily_pipeline.yml         # Daily cron ML + JSON sync workflow
 │
 ├── 📁 backend/                    # FastAPI Realtime API
 │   └── app.py                     # All API endpoints
 │
 ├── 📁 frontend/                   # React + TypeScript + Leaflet Dashboard
+│   ├── public/
+│   │   ├── data/                  # Daily-synced JSON snapshots, forecasts & metrics
+│   │   └── fonts/                 # Potti Sreeramulu Regular Telugu font
 │   ├── src/
 │   │   ├── api/client.ts          # API client for backend
-│   │   ├── components/            # TelanganaMap, RecommendationCard, GlassyDashboard
-│   │   ├── pages/Dashboard.tsx    # Main dashboard page
+│   │   ├── components/            # Navbar, MandiTicker, ProjectChatbot, TelanganaMap
+│   │   ├── context/               # Bilingual EN / తెలుగు LanguageContext
+│   │   ├── data/                  # chatbotKnowledge.ts, telanganaBoundary.ts
+│   │   ├── pages/                 # Home, Forecast, MarketComparison, Models, Seasonal, Recommendation
+│   │   ├── services/              # dataLoader.ts, chatbotEngine.ts
 │   │   └── App.tsx
 │   ├── package.json
 │   └── vercel.json                # SPA routing config for Vercel
@@ -102,6 +123,8 @@ telangana-mandi-forecast/
 | **Phase 10** | Tests & documentation | 14/14 tests passing, final report |
 | **Phase 11** | React frontend | Vite + TypeScript + Leaflet interactive map |
 | **Phase 12** | FastAPI backend | Real-time price, forecast, arbitrage & weather APIs |
+| **Phase 13** | Daily ML CI/CD | GitHub Actions `daily_pipeline.yml` syncing daily JSONs to Vercel |
+| **Phase 14** | AI Chatbot & Map Polish | Bilingual Smart Mandi AI Chatbot, Potti Sreeramulu Telugu UI, state boundary & live crop map filter |
 
 ---
 
@@ -182,15 +205,15 @@ python run_tests.py
 
 ---
 
-## 📈 Model Performance
+## 📈 Model Performance (30-Day Chronological Holdout)
 
-| Commodity | Best Model | MAE (₹/quintal) | MAPE (%) |
-|:----------|:-----------|:----------------|:---------|
-| Cotton | XGBoost | ~₹180 | ~2.1% |
-| Chilli | Random Forest | ~₹420 | ~2.4% |
-| Maize | ARIMA | ~₹65 | ~2.9% |
-| Paddy | Random Forest | ~₹58 | ~2.5% |
-| Turmeric | XGBoost | ~₹310 | ~2.3% |
+| Model | MAE (₹/q) | RMSE (₹/q) | MAPE (%) | MASE | Directional Accuracy |
+|:------|----------:|-----------:|---------:|-----:|---------------------:|
+| **Random Forest (Selected)** | **₹159.88** | ₹245.43 | **1.87%** | **0.684** | **81.20%** |
+| **XGBoost** | ₹164.62 | **₹239.04** | 1.97% | 0.704 | 78.31% |
+| **Moving Average (7d)** | ₹182.36 | ₹269.73 | 2.34% | 0.780 | 49.94% |
+| **ARIMA(1,1,1)** | ₹196.42 | ₹248.58 | 2.10% | 0.797 | 77.78% |
+| **Naive Baseline** | ₹220.45 | ₹326.01 | 2.84% | 0.943 | 48.39% |
 
 ---
 
