@@ -2,63 +2,63 @@
   "crop": "Paddy",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-21",
-  "currentPrice": 2394,
-  "forecastPrice": 2387,
-  "expectedChangePct": -0.3,
-  "rangeMin": 2387,
-  "rangeMax": 2393,
+  "asOf": "2026-12-22",
+  "currentPrice": 2473,
+  "forecastPrice": 2446,
+  "expectedChangePct": -1.1,
+  "rangeMin": 2446,
+  "rangeMax": 2469,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-22",
-      "forecast": 2393,
-      "lower": 2211,
-      "upper": 2575
+      "date": "2026-12-23",
+      "forecast": 2469,
+      "lower": 2288,
+      "upper": 2651
     },
     {
       "day": 2,
-      "date": "2026-12-23",
-      "forecast": 2392,
-      "lower": 2135,
-      "upper": 2649
+      "date": "2026-12-24",
+      "forecast": 2465,
+      "lower": 2208,
+      "upper": 2723
     },
     {
       "day": 3,
-      "date": "2026-12-24",
-      "forecast": 2391,
-      "lower": 2076,
-      "upper": 2706
+      "date": "2026-12-25",
+      "forecast": 2462,
+      "lower": 2147,
+      "upper": 2777
     },
     {
       "day": 4,
-      "date": "2026-12-25",
-      "forecast": 2390,
-      "lower": 2026,
-      "upper": 2753
+      "date": "2026-12-26",
+      "forecast": 2458,
+      "lower": 2094,
+      "upper": 2821
     },
     {
       "day": 5,
-      "date": "2026-12-26",
-      "forecast": 2389,
-      "lower": 1982,
-      "upper": 2795
+      "date": "2026-12-27",
+      "forecast": 2454,
+      "lower": 2047,
+      "upper": 2860
     },
     {
       "day": 6,
-      "date": "2026-12-27",
-      "forecast": 2388,
-      "lower": 1942,
-      "upper": 2833
+      "date": "2026-12-28",
+      "forecast": 2450,
+      "lower": 2005,
+      "upper": 2895
     },
     {
       "day": 7,
-      "date": "2026-12-28",
-      "forecast": 2387,
-      "lower": 1906,
-      "upper": 2868
+      "date": "2026-12-29",
+      "forecast": 2446,
+      "lower": 1965,
+      "upper": 2927
     }
   ]
 }

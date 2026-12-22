@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-21",
-  "currentPrice": 9843,
-  "forecastPrice": 9711,
-  "expectedChangePct": -1.3,
-  "rangeMin": 9711,
-  "rangeMax": 9824,
+  "asOf": "2026-12-22",
+  "currentPrice": 10296,
+  "forecastPrice": 10133,
+  "expectedChangePct": -1.6,
+  "rangeMin": 10133,
+  "rangeMax": 10273,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-22",
-      "forecast": 9824,
-      "lower": 9642,
-      "upper": 10006
+      "date": "2026-12-23",
+      "forecast": 10273,
+      "lower": 10091,
+      "upper": 10454
     },
     {
       "day": 2,
-      "date": "2026-12-23",
-      "forecast": 9805,
-      "lower": 9548,
-      "upper": 10062
+      "date": "2026-12-24",
+      "forecast": 10249,
+      "lower": 9992,
+      "upper": 10506
     },
     {
       "day": 3,
-      "date": "2026-12-24",
-      "forecast": 9786,
-      "lower": 9471,
-      "upper": 10101
+      "date": "2026-12-25",
+      "forecast": 10226,
+      "lower": 9911,
+      "upper": 10541
     },
     {
       "day": 4,
-      "date": "2026-12-25",
-      "forecast": 9767,
-      "lower": 9404,
-      "upper": 10131
+      "date": "2026-12-26",
+      "forecast": 10203,
+      "lower": 9839,
+      "upper": 10566
     },
     {
       "day": 5,
-      "date": "2026-12-26",
-      "forecast": 9749,
-      "lower": 9342,
-      "upper": 10155
+      "date": "2026-12-27",
+      "forecast": 10180,
+      "lower": 9773,
+      "upper": 10586
     },
     {
       "day": 6,
-      "date": "2026-12-27",
-      "forecast": 9730,
-      "lower": 9284,
-      "upper": 10175
+      "date": "2026-12-28",
+      "forecast": 10156,
+      "lower": 9711,
+      "upper": 10602
     },
     {
       "day": 7,
-      "date": "2026-12-28",
-      "forecast": 9711,
-      "lower": 9230,
-      "upper": 10192
+      "date": "2026-12-29",
+      "forecast": 10133,
+      "lower": 9652,
+      "upper": 10614
     }
   ]
 }

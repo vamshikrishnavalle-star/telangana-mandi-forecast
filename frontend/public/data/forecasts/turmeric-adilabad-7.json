@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-21",
-  "currentPrice": 10305,
-  "forecastPrice": 10314,
-  "expectedChangePct": 0.1,
-  "rangeMin": 10307,
-  "rangeMax": 10314,
+  "asOf": "2026-12-22",
+  "currentPrice": 10366,
+  "forecastPrice": 10361,
+  "expectedChangePct": -0.0,
+  "rangeMin": 10361,
+  "rangeMax": 10365,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-22",
-      "forecast": 10307,
-      "lower": 10125,
-      "upper": 10488
+      "date": "2026-12-23",
+      "forecast": 10365,
+      "lower": 10183,
+      "upper": 10547
     },
     {
       "day": 2,
-      "date": "2026-12-23",
-      "forecast": 10308,
-      "lower": 10051,
-      "upper": 10565
+      "date": "2026-12-24",
+      "forecast": 10364,
+      "lower": 10107,
+      "upper": 10621
     },
     {
       "day": 3,
-      "date": "2026-12-24",
-      "forecast": 10309,
-      "lower": 9994,
-      "upper": 10624
+      "date": "2026-12-25",
+      "forecast": 10364,
+      "lower": 10049,
+      "upper": 10679
     },
     {
       "day": 4,
-      "date": "2026-12-25",
-      "forecast": 10310,
-      "lower": 9947,
-      "upper": 10674
+      "date": "2026-12-26",
+      "forecast": 10363,
+      "lower": 9999,
+      "upper": 10727
     },
     {
       "day": 5,
-      "date": "2026-12-26",
-      "forecast": 10312,
-      "lower": 9905,
-      "upper": 10718
+      "date": "2026-12-27",
+      "forecast": 10362,
+      "lower": 9956,
+      "upper": 10769
     },
     {
       "day": 6,
-      "date": "2026-12-27",
-      "forecast": 10313,
-      "lower": 9867,
-      "upper": 10758
+      "date": "2026-12-28",
+      "forecast": 10362,
+      "lower": 9916,
+      "upper": 10807
     },
     {
       "day": 7,
-      "date": "2026-12-28",
-      "forecast": 10314,
-      "lower": 9833,
-      "upper": 10795
+      "date": "2026-12-29",
+      "forecast": 10361,
+      "lower": 9880,
+      "upper": 10842
     }
   ]
 }
