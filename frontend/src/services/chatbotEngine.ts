@@ -59,9 +59,17 @@ const YARD_ALIASES: { canonical: string; aliases: string[] }[] = [
   { canonical: 'Nalgonda', aliases: ['nalgonda', 'నల్గొండ'] },
 ];
 
+function escapeRegex(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
 function detectCrop(q: string): Crop | null {
   for (const [crop, aliases] of Object.entries(CROP_ALIASES) as [Crop, string[]][]) {
-    if (aliases.some((a) => q.includes(a))) return crop;
+    const hasWholeWordMatch = aliases.some((alias) => {
+      const re = new RegExp(`(?:^|[^\\p{L}\\p{M}\\p{N}])${escapeRegex(alias)}(?:$|[^\\p{L}\\p{M}\\p{N}])`, 'u');
+      return re.test(q);
+    });
+    if (hasWholeWordMatch) return crop;
   }
   return null;
 }
@@ -83,7 +91,7 @@ function detectHorizon(q: string): 7 | 14 {
 function tokenize(text: string): string[] {
   return text
     .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, ' ')
     .split(/\s+/)
     .filter((t) => t.length >= 2);
 }
@@ -179,10 +187,17 @@ export async function answerProjectQuestion(
     try {
       const fc = await provider.loadForecast(targetCrop, targetYard, horizon);
       const sign = fc.expectedChangePct >= 0 ? '+' : '';
+      const hasIntervalPoints = Array.isArray(fc.points) && fc.points.length > 0;
+      const intervalMin = hasIntervalPoints
+        ? Math.min(...fc.points.map((p) => p.lower))
+        : fc.rangeMin;
+      const intervalMax = hasIntervalPoints
+        ? Math.max(...fc.points.map((p) => p.upper))
+        : fc.rangeMax;
       return {
         text: isTe
-          ? `**${targetCrop} — ${targetYard} (${horizon}-రోజుల అంచనా):**\n• **ప్రస్తుత ధర:** ${formatInr(fc.currentPrice)}/q\n• **${horizon} రోజుల అంచనా ధర:** ${formatInr(fc.forecastPrice)}/q (${sign}${fc.expectedChangePct.toFixed(2)}%)\n• **95% అంచనా పరిధి:** ${formatInr(fc.rangeMin)} – ${formatInr(fc.rangeMax)}/q\n• **మోడల్ & విశ్వాసం:** ${fc.model} (${Math.round(fc.confidence * 100)}% confidence, ${fc.asOf} నాటికి)`
-          : `**${targetCrop} — ${targetYard} (${horizon}-Day Forecast):**\n• **Current Price:** ${formatInr(fc.currentPrice)}/q\n• **Day-${horizon} Forecast:** ${formatInr(fc.forecastPrice)}/q (${sign}${fc.expectedChangePct.toFixed(2)}%)\n• **95% Range:** ${formatInr(fc.rangeMin)} – ${formatInr(fc.rangeMax)}/q\n• **Model & Confidence:** ${fc.model} (${Math.round(fc.confidence * 100)}% confidence, as of ${fc.asOf})`,
+          ? `**${targetCrop} — ${targetYard} (${horizon}-రోజుల అంచనా):**\n• **ప్రస్తుత ధర:** ${formatInr(fc.currentPrice)}/q\n• **${horizon} రోజుల అంచనా ధర:** ${formatInr(fc.forecastPrice)}/q (${sign}${fc.expectedChangePct.toFixed(2)}%)\n• **95% అంచనా పరిధి:** ${formatInr(intervalMin)} – ${formatInr(intervalMax)}/q\n• **మోడల్ & విశ్వాసం:** ${fc.model} (${Math.round(fc.confidence * 100)}% confidence, ${fc.asOf} నాటికి)`
+          : `**${targetCrop} — ${targetYard} (${horizon}-Day Forecast):**\n• **Current Price:** ${formatInr(fc.currentPrice)}/q\n• **Day-${horizon} Forecast:** ${formatInr(fc.forecastPrice)}/q (${sign}${fc.expectedChangePct.toFixed(2)}%)\n• **95% Range:** ${formatInr(intervalMin)} – ${formatInr(intervalMax)}/q\n• **Model & Confidence:** ${fc.model} (${Math.round(fc.confidence * 100)}% confidence, as of ${fc.asOf})`,
         sourceLabel: isTe ? 'లైవ్ ఫోర్‌కాస్ట్ JSON' : 'Live Forecast JSON',
         route: '/forecast',
         routeLabel: isTe ? 'పూర్తి ఫోర్‌కాస్ట్ చార్ట్ చూడండి' : 'Open Price Forecast Chart',
@@ -222,7 +237,12 @@ export async function answerProjectQuestion(
   }
 
   // 4. Live Model Metrics Table Query (skip if user asks for metric definitions)
-  const asksMetricDef = /\b(what is|explain|meaning|definition)\b/.test(q);
+  const asksMetricDef =
+    /\b(what is|explain|meaning|definition)\b/.test(q) ||
+    q.includes('అర్థం') ||
+    q.includes('వివరణ') ||
+    q.includes('అంటే ఏమిటి') ||
+    q.includes('ఏమిటి');
   const asksLiveMetrics =
     !asksMetricDef &&
     (/\b(mae|rmse|mape|mase|directional|metrics|scores|leaderboard|table|benchmark)\b/.test(q) ||

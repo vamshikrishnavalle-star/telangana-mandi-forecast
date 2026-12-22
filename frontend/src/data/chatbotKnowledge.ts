@@ -283,15 +283,15 @@ export const PROJECT_KNOWLEDGE: KnowledgeChunk[] = [
     ],
     answerEn:
       '**Decision & Arbitrage Logic (`src/recommendation.py`):**\n' +
-      '• **Net Gain Formula:** `G_net = P̂_(t+h) − P_t − (0.001 · h · P_t) − (0.02 · P_t)`\n' +
-      '  – `0.1%/day` (`0.001`) deducts godown storage cost over `h` days.\n' +
-      '  – `2.0%` (`0.02`) deducts a downside volatility risk buffer.\n' +
+      '• **Net Gain Formula:** `G_net = P̂_(t+h) − P_t − (0.001 · h · P_t) − (0.02 · P̂_(t+h))`\n' +
+      '  – `0.1%/day` (`0.001 · P_t`) deducts godown storage cost over `h` days.\n' +
+      '  – `2.0%` (`0.02 · P̂_(t+h)`) deducts a downside volatility risk buffer.\n' +
       '• **Decision Rule:** Advises **Wait** only when `G_net / P_t > 3.0%` **and** model confidence `≥ 0.60`; otherwise advises **Sell Now**.\n' +
       '• **Cross-Yard Arbitrage:** Uses the **Haversine** formula (`R = 6,371 km`) to compute distance between yards and deducts road freight (`₹0.50/km/quintal` in FastAPI; `₹50/quintal` quick estimate in the UI) to rank net returns.',
     answerTe:
       '**Sell/Wait & మార్కెట్ పోలిక సూత్రాలు (`src/recommendation.py`):**\n' +
-      '• **నికర లాభం సూత్రం:** `G_net = P̂_(t+h) − P_t − (0.001 · h · P_t) − (0.02 · P_t)`\n' +
-      '  – రోజుకు `0.1%` గోదాము నిల్వ ఖర్చు, మరియు `2.0%` ధర తగ్గుదల రిస్క్ తగ్గించబడతాయి.\n' +
+      '• **నికర లాభం సూత్రం:** `G_net = P̂_(t+h) − P_t − (0.001 · h · P_t) − (0.02 · P̂_(t+h))`\n' +
+      '  – రోజుకు `0.1%` గోదాము నిల్వ ఖర్చు (`0.001 · P_t`), మరియు అంచనా ధరపై `2.0%` రిస్క్ తగ్గింపు (`0.02 · P̂_(t+h)`) తీసివేయబడతాయి.\n' +
       '• **నిర్ణయ నియమం:** నికర లాభం `3.0%` కంటే ఎక్కువ ఉండి, విశ్వాసం (confidence) `≥ 0.60` ఉన్నప్పుడే **Wait** అని సలహా ఇస్తుంది; లేదంటే **Sell Now** అని చెబుతుంది.\n' +
       '• **Haversine రవాణా లెక్క:** భూమి వ్యాసార్థం `6,371 km` తో యార్డుల మధ్య దూరాన్ని లెక్కించి, రవాణా ఖర్చు (`₹0.50/km/క్వింటాల్`) తీసివేసి అత్యధిక నికర ధర ఇచ్చే యార్డ్‌ను చూపిస్తుంది.',
     route: '/recommendation',
@@ -387,6 +387,9 @@ export const PROJECT_KNOWLEDGE: KnowledgeChunk[] = [
       'how is it built',
       'deployment',
       'టెక్నాలజీ',
+      'టెక్ స్టాక్',
+      'టెక్నాలజీ స్టాక్',
+      'పైప్‌లైన్',
       'ఆర్కిటెక్చర్',
     ],
     answerEn:

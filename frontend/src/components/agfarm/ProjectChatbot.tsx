@@ -66,10 +66,13 @@ export const ProjectChatbot: React.FC = () => {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const sessionIdRef = useRef<number>(0);
 
   const starterChips = [t('chatbot.q1'), t('chatbot.q2'), t('chatbot.q3'), t('chatbot.q4')];
 
   useEffect(() => {
+    sessionIdRef.current += 1;
+    setIsThinking(false);
     setMessages([
       {
         id: 'welcome',
@@ -107,6 +110,7 @@ export const ProjectChatbot: React.FC = () => {
     const query = (textOverride ?? input).trim();
     if (!query || isThinking) return;
 
+    const requestSession = sessionIdRef.current;
     const userMsg: ChatMessage = {
       id: `u-${Date.now()}`,
       role: 'user',
@@ -119,6 +123,7 @@ export const ProjectChatbot: React.FC = () => {
 
     try {
       const reply = await answerProjectQuestion(query, language);
+      if (requestSession !== sessionIdRef.current) return;
       const botMsg: ChatMessage = {
         id: `b-${Date.now()}`,
         role: 'bot',
@@ -130,11 +135,15 @@ export const ProjectChatbot: React.FC = () => {
       };
       setMessages((prev) => [...prev, botMsg]);
     } finally {
-      setIsThinking(false);
+      if (requestSession === sessionIdRef.current) {
+        setIsThinking(false);
+      }
     }
   };
 
   const handleReset = () => {
+    sessionIdRef.current += 1;
+    setIsThinking(false);
     setMessages([
       {
         id: `welcome-${Date.now()}`,

@@ -44,7 +44,7 @@ export type MarketYard = {
   district: string;
   type: 'Primary' | 'Secondary';
   commodities: string[];
-  currentPrice: number;
+  currentPrice: number | null;
 };
 
 export const defaultMarketYards: MarketYard[] = [
@@ -271,7 +271,10 @@ export const TelanganaMap: React.FC<Props> = ({
                         <strong>{t('map.crops')}</strong> {yard.commodities.map((c) => cropName(c)).join(', ')}
                       </p>
                       <p className="text-sm font-semibold text-emerald-700 mb-2">
-                        {t('map.benchmark')} ₹{yard.currentPrice.toLocaleString()}/q
+                        {t('map.benchmark')}{' '}
+                        {yard.currentPrice !== null
+                          ? `₹${yard.currentPrice.toLocaleString()}/q`
+                          : '—'}
                       </p>
                       <button
                         onClick={() => onSelectYard(yard.name)}
@@ -319,7 +322,10 @@ export const TelanganaMap: React.FC<Props> = ({
                   <div className="truncate mr-2">
                     <p className="text-xs font-semibold text-slate-800 truncate">{yardName(item.name)}</p>
                     <p className="text-[10px] text-slate-500">
-                      {item.district} • ₹{item.currentPrice.toLocaleString()}/q
+                      {item.district} •{' '}
+                      {item.currentPrice !== null
+                        ? `₹${item.currentPrice.toLocaleString()}/q`
+                        : '—'}
                     </p>
                   </div>
                   <span className="text-xs font-bold text-emerald-700 whitespace-nowrap bg-emerald-100/70 px-2 py-1 rounded">

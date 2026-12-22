@@ -459,7 +459,7 @@ const translations: Record<Language, Record<string, string>> = {
     'chatbot.q1': 'ఈరోజు పత్తి ధర ఎంత?',
     'chatbot.q2': 'Random Forest ఎందుకు గెలిచింది?',
     'chatbot.q3': 'Sell/Wait ఎలా పనిచేస్తుంది?',
-    'chatbot.q4': 'ప్రాజెక్ట్ టెక్ స్టాక్ ఏమిటి?',
+    'chatbot.q4': 'ఈ ప్రాజెక్ట్ టెక్నాలజీ స్టాక్ & పైప్‌లైన్ వివరించండి',
   },
 };
 

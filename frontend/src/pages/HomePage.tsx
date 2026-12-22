@@ -14,7 +14,7 @@ export const HomePage: React.FC = () => {
   const [selectedCrop, setSelectedCrop] = useState<Crop>('Cotton');
   const [activeSnapshots, setActiveSnapshots] = useState<YardSnapshot[]>([]);
   const [mapCrop, setMapCrop] = useState<Crop>('Cotton');
-  const [mapSnapshots, setMapSnapshots] = useState<YardSnapshot[]>([]);
+  const [mapState, setMapState] = useState<{ crop: Crop; snapshots: YardSnapshot[] } | null>(null);
   const [selectedYard, setSelectedYard] = useState<string>('Hyderabad RCI Market');
   const [showDistances, setShowDistances] = useState<boolean>(true);
   const { language, t, cropName, yardName } = useLanguage();
@@ -25,31 +25,38 @@ export const HomePage: React.FC = () => {
   }, []);
 
   useEffect(() => {
-    loadSnapshot(selectedCrop).then(setActiveSnapshots);
+    let cancelled = false;
+    loadSnapshot(selectedCrop).then((data) => {
+      if (!cancelled) setActiveSnapshots(data);
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [selectedCrop]);
 
   useEffect(() => {
-    loadSnapshot(mapCrop).then(setMapSnapshots);
+    let cancelled = false;
+    loadSnapshot(mapCrop).then((data) => {
+      if (!cancelled) setMapState({ crop: mapCrop, snapshots: data });
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [mapCrop]);
 
   const liveMapYards = useMemo(() => {
-    if (mapSnapshots.length === 0) return defaultMarketYards;
+    const activeMapSnaps = mapState?.crop === mapCrop ? mapState.snapshots : [];
     return defaultMarketYards.map((yard) => {
-      const match = mapSnapshots.find(
+      const match = activeMapSnaps.find(
         (snap) =>
           snap.yard.toLowerCase() === yard.name.toLowerCase() ||
           yard.name.toLowerCase().startsWith(snap.yard.toLowerCase())
       );
-      return match ? { ...yard, currentPrice: match.price } : yard;
+      return { ...yard, currentPrice: match ? match.price : null };
     });
-  }, [mapSnapshots]);
+  }, [mapState, mapCrop]);
 
-  const bestYard = cottonSnapshots[0] || {
-    yard: 'Hyderabad RCI Market',
-    price: 8903,
-    advice: 'Sell Now',
-    change7d: -1.1,
-  };
+  const bestYard: YardSnapshot | null = cottonSnapshots[0] || null;
 
   return (
     <div className="space-y-8 sm:space-y-10">
@@ -104,12 +111,21 @@ export const HomePage: React.FC = () => {
           {/* Mobile-only compact benchmark pill */}
           <div className="flex md:hidden items-center justify-between bg-white/10 backdrop-blur-md rounded-2xl p-3.5 border border-white/15">
             <div>
-              <span className="text-[11px] uppercase tracking-wider text-emerald-200 font-bold block">{t('hero.best_benchmark')} ({yardName(bestYard.yard)})</span>
+              <span className="text-[11px] uppercase tracking-wider text-emerald-200 font-bold block">
+                {t('hero.best_benchmark')} ({yardName(bestYard?.yard ?? 'Hyderabad RCI Market')})
+              </span>
               <div className="text-xl font-black text-white mt-0.5">
-                ₹{bestYard.price.toLocaleString()}<span className="text-xs font-normal text-emerald-200 ml-1">/q</span>
+                {bestYard ? (
+                  <>
+                    ₹{bestYard.price.toLocaleString()}
+                    <span className="text-xs font-normal text-emerald-200 ml-1">/q</span>
+                  </>
+                ) : (
+                  <span className="text-sm font-medium text-emerald-100">Loading...</span>
+                )}
               </div>
             </div>
-            <AgBadge advice={bestYard.advice} className="!text-xs !py-0.5" />
+            {bestYard && <AgBadge advice={bestYard.advice} className="!text-xs !py-0.5" />}
           </div>
         </div>
 
@@ -117,13 +133,21 @@ export const HomePage: React.FC = () => {
         <div className="hidden md:flex absolute bottom-8 right-8 z-20 glass-badge rounded-[24px] p-5 max-w-xs text-ink-900 flex-col gap-2">
           <div className="flex items-center justify-between gap-3">
             <span className="text-xs font-bold text-ink-600 uppercase tracking-wider">{t('hero.best_benchmark')}</span>
-            <AgBadge advice={bestYard.advice} />
+            {bestYard && <AgBadge advice={bestYard.advice} />}
           </div>
           <div>
-            <span className="text-sm font-semibold text-ink-700 block">{yardName(bestYard.yard)}</span>
+            <span className="text-sm font-semibold text-ink-700 block">
+              {yardName(bestYard?.yard ?? 'Hyderabad RCI Market')}
+            </span>
             <div className="text-3xl font-black text-brand-900 tracking-tight mt-0.5">
-              ₹{bestYard.price.toLocaleString()}
-              <span className="text-sm font-medium text-ink-600 ml-1">/q</span>
+              {bestYard ? (
+                <>
+                  ₹{bestYard.price.toLocaleString()}
+                  <span className="text-sm font-medium text-ink-600 ml-1">/q</span>
+                </>
+              ) : (
+                <span className="text-base font-medium text-ink-400">Loading...</span>
+              )}
             </div>
           </div>
           <p className="text-xs text-ink-600 pt-1.5 border-t border-black/5 font-medium">
