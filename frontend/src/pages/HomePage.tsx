@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { loadSnapshot, loadMeta, YardSnapshot, MetaData, Crop } from '../services/dataLoader';
 import { AgBadge, AgCard } from '../components/agfarm/Common';
@@ -13,6 +13,8 @@ export const HomePage: React.FC = () => {
   const [cottonSnapshots, setCottonSnapshots] = useState<YardSnapshot[]>([]);
   const [selectedCrop, setSelectedCrop] = useState<Crop>('Cotton');
   const [activeSnapshots, setActiveSnapshots] = useState<YardSnapshot[]>([]);
+  const [mapCrop, setMapCrop] = useState<Crop>('Cotton');
+  const [mapSnapshots, setMapSnapshots] = useState<YardSnapshot[]>([]);
   const [selectedYard, setSelectedYard] = useState<string>('Hyderabad RCI Market');
   const [showDistances, setShowDistances] = useState<boolean>(true);
   const { language, t, cropName, yardName } = useLanguage();
@@ -25,6 +27,22 @@ export const HomePage: React.FC = () => {
   useEffect(() => {
     loadSnapshot(selectedCrop).then(setActiveSnapshots);
   }, [selectedCrop]);
+
+  useEffect(() => {
+    loadSnapshot(mapCrop).then(setMapSnapshots);
+  }, [mapCrop]);
+
+  const liveMapYards = useMemo(() => {
+    if (mapSnapshots.length === 0) return defaultMarketYards;
+    return defaultMarketYards.map((yard) => {
+      const match = mapSnapshots.find(
+        (snap) =>
+          snap.yard.toLowerCase() === yard.name.toLowerCase() ||
+          yard.name.toLowerCase().startsWith(snap.yard.toLowerCase())
+      );
+      return match ? { ...yard, currentPrice: match.price } : yard;
+    });
+  }, [mapSnapshots]);
 
   const bestYard = cottonSnapshots[0] || {
     yard: 'Hyderabad RCI Market',
@@ -254,11 +272,24 @@ export const HomePage: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full sm:w-auto">
             <select
+              aria-label="Filter map prices by crop"
+              value={mapCrop}
+              onChange={(e) => setMapCrop(e.target.value as Crop)}
+              className="bg-surface border border-black/10 text-ink-900 text-sm font-semibold rounded-full px-4 py-2 sm:py-2.5 focus:ring-2 focus:ring-brand-900 w-full sm:w-auto"
+            >
+              {(['Cotton', 'Chilli', 'Maize', 'Paddy', 'Turmeric'] as Crop[]).map((crop) => (
+                <option key={crop} value={crop}>
+                  {cropName(crop)}
+                </option>
+              ))}
+            </select>
+
+            <select
               value={selectedYard}
               onChange={(e) => setSelectedYard(e.target.value)}
               className="bg-surface border border-black/10 text-ink-900 text-sm font-semibold rounded-full px-4 py-2 sm:py-2.5 focus:ring-2 focus:ring-brand-900 w-full sm:w-auto"
             >
-              {defaultMarketYards.map((y) => (
+              {liveMapYards.map((y) => (
                 <option key={y.name} value={y.name}>
                   {yardName(y.name)}
                 </option>
@@ -284,7 +315,8 @@ export const HomePage: React.FC = () => {
             selectedYard={selectedYard}
             showDistances={showDistances}
             onSelectYard={(yard) => setSelectedYard(yard)}
-            yards={defaultMarketYards}
+            yards={liveMapYards}
+            activeCropLabel={cropName(mapCrop)}
           />
         </div>
       </AgCard>

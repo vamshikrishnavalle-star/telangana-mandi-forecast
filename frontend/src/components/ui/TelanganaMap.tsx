@@ -1,9 +1,10 @@
 import React, { useMemo } from 'react';
-import { MapContainer, TileLayer, Marker, Popup, Polyline } from 'react-leaflet';
+import { MapContainer, TileLayer, Marker, Popup, Polyline, Polygon } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './TelanganaMap.css';
 import { useLanguage } from '../../context/LanguageContext';
+import { TELANGANA_BOUNDARY } from '../../data/telanganaBoundary';
 
 // Fix for default Leaflet marker icons in React
 const createCustomIcon = (color: string, label: string) => {
@@ -123,6 +124,7 @@ type Props = {
   showDistances: boolean;
   onSelectYard: (yard: string) => void;
   yards?: MarketYard[];
+  activeCropLabel?: string;
 };
 
 export const TelanganaMap: React.FC<Props> = ({
@@ -130,6 +132,7 @@ export const TelanganaMap: React.FC<Props> = ({
   showDistances,
   onSelectYard,
   yards = defaultMarketYards,
+  activeCropLabel,
 }) => {
   const { t, yardName, cropName } = useLanguage();
 
@@ -196,6 +199,19 @@ export const TelanganaMap: React.FC<Props> = ({
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
               url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+            />
+
+            {/* Highlighted Telangana State Border */}
+            <Polygon
+              positions={TELANGANA_BOUNDARY}
+              pathOptions={{
+                color: '#0A4D2E',
+                weight: 3,
+                opacity: 0.9,
+                fillColor: '#10b981',
+                fillOpacity: 0.08,
+              }}
+              interactive={false}
             />
 
             {/* Distance polylines from selected yard */}
@@ -282,6 +298,11 @@ export const TelanganaMap: React.FC<Props> = ({
                 <h4 className="text-xs font-bold text-slate-800 leading-tight">
                   {yardName(currentSelected.name)}
                 </h4>
+                {activeCropLabel && (
+                  <span className="inline-block mt-1 text-[10px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
+                    {activeCropLabel}
+                  </span>
+                )}
               </div>
               <span className="text-xs bg-red-100 text-red-700 font-bold px-2 py-0.5 rounded-full">
                 {distances.length} {t('map.yards_count')}

@@ -222,6 +222,20 @@ const translations: Record<Language, Record<string, string>> = {
     'footer.dept': 'Telangana State Agricultural Marketing Department',
     'footer.disclaimer': 'Prices and forecasts are algorithmic estimates based on historical mandi arrivals, minimum support prices (MSP), and machine learning time-series models. Market conditions may change rapidly due to weather and regional arrivals.',
     'footer.validation': 'Validated against {count} records across Telangana market yards ({period}). Data updated as of {date}.',
+
+    // Chatbot
+    'chatbot.launcher': 'Ask Smart Mandi AI',
+    'chatbot.title': 'Smart Mandi AI Assistant',
+    'chatbot.subtitle': 'Project & Live Market Q&A',
+    'chatbot.placeholder': 'Ask about prices, ML models, Sell/Wait, or architecture...',
+    'chatbot.welcome': 'Hello! Ask me anything about the **Smart Mandi** project — live Telangana mandi prices, 7/14-day forecasts, why Random Forest won, Sell/Wait math, or our tech stack.',
+    'chatbot.clear': 'Clear chat',
+    'chatbot.close': 'Close assistant',
+    'chatbot.send': 'Send message',
+    'chatbot.q1': "What is today's Cotton price?",
+    'chatbot.q2': 'Why did Random Forest win?',
+    'chatbot.q3': 'How does Sell/Wait work?',
+    'chatbot.q4': 'Explain the tech stack & pipeline',
   },
   te: {
     // Brand & Nav
@@ -432,6 +446,20 @@ const translations: Record<Language, Record<string, string>> = {
     'footer.dept': 'తెలంగాణ రాష్ట్ర వ్యవసాయ మార్కెటింగ్ శాఖ',
     'footer.disclaimer': 'ముఖ్య గమనిక: ధరలు మరియు అంచనాలు చారిత్రక మార్కెట్ రాకలు, కనీస మద్దతు ధరలు (MSP), మరియు మెషిన్ లెర్నింగ్ మోడల్స్ ఆధారంగా రూపొందించిన అంచనాలు మాత్రమే. వాతావరణం మరియు మార్కెట్ రాకలను బట్టి ధరలు మారవచ్చు.',
     'footer.validation': 'తెలంగాణ మార్కెట్ యార్డులలోని {count} రికార్డుల ఆధారంగా ప్రామాణీకరించబడింది ({period}). డేటా తాజాకరణ: {date}.',
+
+    // Chatbot
+    'chatbot.launcher': 'స్మార్ట్ మండి AI అడగండి',
+    'chatbot.title': 'స్మార్ట్ మండి AI సహాయకుడు',
+    'chatbot.subtitle': 'ప్రాజెక్ట్ & లైవ్ మార్కెట్ Q&A',
+    'chatbot.placeholder': 'ధరలు, ML మోడల్స్, Sell/Wait లేదా ప్రాజెక్ట్ గురించి అడగండి...',
+    'chatbot.welcome': 'నమస్కారం! **స్మార్ట్ మండి** ప్రాజెక్ట్ గురించి ఏదైనా అడగండి — నేటి తెలంగాణ మండి ధరలు, 7/14-రోజుల అంచనాలు, Random Forest వివరాలూ, Sell/Wait సూత్రం లేదా టెక్ స్టాక్.',
+    'chatbot.clear': 'చాట్ క్లియర్ చేయండి',
+    'chatbot.close': 'మూసివేయండి',
+    'chatbot.send': 'పంపండి',
+    'chatbot.q1': 'ఈరోజు పత్తి ధర ఎంత?',
+    'chatbot.q2': 'Random Forest ఎందుకు గెలిచింది?',
+    'chatbot.q3': 'Sell/Wait ఎలా పనిచేస్తుంది?',
+    'chatbot.q4': 'ప్రాజెక్ట్ టెక్ స్టాక్ ఏమిటి?',
   },
 };
 
