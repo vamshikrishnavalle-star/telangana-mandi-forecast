@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-22",
-  "currentPrice": 10268,
-  "forecastPrice": 10256,
-  "expectedChangePct": -0.1,
-  "rangeMin": 10256,
-  "rangeMax": 10266,
+  "asOf": "2026-12-23",
+  "currentPrice": 10110,
+  "forecastPrice": 10106,
+  "expectedChangePct": -0.0,
+  "rangeMin": 10106,
+  "rangeMax": 10109,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-23",
-      "forecast": 10266,
-      "lower": 10084,
-      "upper": 10448
+      "date": "2026-12-24",
+      "forecast": 10109,
+      "lower": 9928,
+      "upper": 10291
     },
     {
       "day": 2,
-      "date": "2026-12-24",
-      "forecast": 10264,
-      "lower": 10007,
-      "upper": 10522
+      "date": "2026-12-25",
+      "forecast": 10109,
+      "lower": 9852,
+      "upper": 10366
     },
     {
       "day": 3,
-      "date": "2026-12-25",
-      "forecast": 10263,
-      "lower": 9948,
-      "upper": 10578
+      "date": "2026-12-26",
+      "forecast": 10108,
+      "lower": 9793,
+      "upper": 10423
     },
     {
       "day": 4,
-      "date": "2026-12-26",
-      "forecast": 10261,
-      "lower": 9897,
-      "upper": 10625
+      "date": "2026-12-27",
+      "forecast": 10108,
+      "lower": 9744,
+      "upper": 10472
     },
     {
       "day": 5,
-      "date": "2026-12-27",
-      "forecast": 10259,
-      "lower": 9853,
-      "upper": 10666
+      "date": "2026-12-28",
+      "forecast": 10107,
+      "lower": 9701,
+      "upper": 10514
     },
     {
       "day": 6,
-      "date": "2026-12-28",
-      "forecast": 10257,
-      "lower": 9812,
-      "upper": 10703
+      "date": "2026-12-29",
+      "forecast": 10107,
+      "lower": 9662,
+      "upper": 10552
     },
     {
       "day": 7,
-      "date": "2026-12-29",
-      "forecast": 10256,
-      "lower": 9775,
-      "upper": 10737
+      "date": "2026-12-30",
+      "forecast": 10106,
+      "lower": 9625,
+      "upper": 10587
     }
   ]
 }

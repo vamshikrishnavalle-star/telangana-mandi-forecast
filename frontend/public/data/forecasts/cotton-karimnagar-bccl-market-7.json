@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-22",
-  "currentPrice": 10296,
-  "forecastPrice": 10133,
-  "expectedChangePct": -1.6,
-  "rangeMin": 10133,
-  "rangeMax": 10273,
+  "asOf": "2026-12-23",
+  "currentPrice": 9595,
+  "forecastPrice": 9592,
+  "expectedChangePct": -0.0,
+  "rangeMin": 9592,
+  "rangeMax": 9595,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-23",
-      "forecast": 10273,
-      "lower": 10091,
-      "upper": 10454
+      "date": "2026-12-24",
+      "forecast": 9595,
+      "lower": 9413,
+      "upper": 9777
     },
     {
       "day": 2,
-      "date": "2026-12-24",
-      "forecast": 10249,
-      "lower": 9992,
-      "upper": 10506
+      "date": "2026-12-25",
+      "forecast": 9595,
+      "lower": 9337,
+      "upper": 9852
     },
     {
       "day": 3,
-      "date": "2026-12-25",
-      "forecast": 10226,
-      "lower": 9911,
-      "upper": 10541
+      "date": "2026-12-26",
+      "forecast": 9594,
+      "lower": 9279,
+      "upper": 9909
     },
     {
       "day": 4,
-      "date": "2026-12-26",
-      "forecast": 10203,
-      "lower": 9839,
-      "upper": 10566
+      "date": "2026-12-27",
+      "forecast": 9594,
+      "lower": 9230,
+      "upper": 9957
     },
     {
       "day": 5,
-      "date": "2026-12-27",
-      "forecast": 10180,
-      "lower": 9773,
-      "upper": 10586
+      "date": "2026-12-28",
+      "forecast": 9593,
+      "lower": 9187,
+      "upper": 10000
     },
     {
       "day": 6,
-      "date": "2026-12-28",
-      "forecast": 10156,
-      "lower": 9711,
-      "upper": 10602
+      "date": "2026-12-29",
+      "forecast": 9593,
+      "lower": 9148,
+      "upper": 10038
     },
     {
       "day": 7,
-      "date": "2026-12-29",
-      "forecast": 10133,
-      "lower": 9652,
-      "upper": 10614
+      "date": "2026-12-30",
+      "forecast": 9592,
+      "lower": 9111,
+      "upper": 10074
     }
   ]
 }
