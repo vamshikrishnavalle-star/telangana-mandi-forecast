@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-12-23",
-  "currentPrice": 9837,
-  "forecastPrice": 9794,
-  "expectedChangePct": -0.4,
-  "rangeMin": 9794,
-  "rangeMax": 9831,
+  "asOf": "2026-12-24",
+  "currentPrice": 9741,
+  "forecastPrice": 9710,
+  "expectedChangePct": -0.3,
+  "rangeMin": 9710,
+  "rangeMax": 9736,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-24",
-      "forecast": 9831,
-      "lower": 9649,
-      "upper": 10013
+      "date": "2026-12-25",
+      "forecast": 9736,
+      "lower": 9555,
+      "upper": 9918
     },
     {
       "day": 2,
-      "date": "2026-12-25",
-      "forecast": 9825,
-      "lower": 9568,
-      "upper": 10082
+      "date": "2026-12-26",
+      "forecast": 9732,
+      "lower": 9475,
+      "upper": 9989
     },
     {
       "day": 3,
-      "date": "2026-12-26",
-      "forecast": 9819,
-      "lower": 9504,
-      "upper": 10134
+      "date": "2026-12-27",
+      "forecast": 9728,
+      "lower": 9413,
+      "upper": 10043
     },
     {
       "day": 4,
-      "date": "2026-12-27",
-      "forecast": 9813,
-      "lower": 9449,
-      "upper": 10176
+      "date": "2026-12-28",
+      "forecast": 9723,
+      "lower": 9360,
+      "upper": 10087
     },
     {
       "day": 5,
-      "date": "2026-12-28",
-      "forecast": 9806,
-      "lower": 9400,
-      "upper": 10213
+      "date": "2026-12-29",
+      "forecast": 9719,
+      "lower": 9312,
+      "upper": 10125
     },
     {
       "day": 6,
-      "date": "2026-12-29",
-      "forecast": 9800,
-      "lower": 9355,
-      "upper": 10246
+      "date": "2026-12-30",
+      "forecast": 9714,
+      "lower": 9269,
+      "upper": 10160
     },
     {
       "day": 7,
-      "date": "2026-12-30",
-      "forecast": 9794,
-      "lower": 9313,
-      "upper": 10275
+      "date": "2026-12-31",
+      "forecast": 9710,
+      "lower": 9229,
+      "upper": 10191
     }
   ]
 }

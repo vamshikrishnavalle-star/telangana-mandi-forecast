@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-23",
-  "currentPrice": 10110,
-  "forecastPrice": 10106,
-  "expectedChangePct": -0.0,
-  "rangeMin": 10106,
-  "rangeMax": 10109,
+  "asOf": "2026-12-24",
+  "currentPrice": 10053,
+  "forecastPrice": 10044,
+  "expectedChangePct": -0.1,
+  "rangeMin": 10044,
+  "rangeMax": 10052,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-24",
-      "forecast": 10109,
-      "lower": 9928,
-      "upper": 10291
+      "date": "2026-12-25",
+      "forecast": 10052,
+      "lower": 9870,
+      "upper": 10234
     },
     {
       "day": 2,
-      "date": "2026-12-25",
-      "forecast": 10109,
-      "lower": 9852,
-      "upper": 10366
+      "date": "2026-12-26",
+      "forecast": 10051,
+      "lower": 9794,
+      "upper": 10308
     },
     {
       "day": 3,
-      "date": "2026-12-26",
-      "forecast": 10108,
-      "lower": 9793,
-      "upper": 10423
+      "date": "2026-12-27",
+      "forecast": 10050,
+      "lower": 9735,
+      "upper": 10364
     },
     {
       "day": 4,
-      "date": "2026-12-27",
-      "forecast": 10108,
-      "lower": 9744,
-      "upper": 10472
+      "date": "2026-12-28",
+      "forecast": 10048,
+      "lower": 9685,
+      "upper": 10412
     },
     {
       "day": 5,
-      "date": "2026-12-28",
-      "forecast": 10107,
-      "lower": 9701,
-      "upper": 10514
+      "date": "2026-12-29",
+      "forecast": 10047,
+      "lower": 9640,
+      "upper": 10454
     },
     {
       "day": 6,
-      "date": "2026-12-29",
-      "forecast": 10107,
-      "lower": 9662,
-      "upper": 10552
+      "date": "2026-12-30",
+      "forecast": 10046,
+      "lower": 9600,
+      "upper": 10491
     },
     {
       "day": 7,
-      "date": "2026-12-30",
-      "forecast": 10106,
-      "lower": 9625,
-      "upper": 10587
+      "date": "2026-12-31",
+      "forecast": 10044,
+      "lower": 9563,
+      "upper": 10525
     }
   ]
 }
