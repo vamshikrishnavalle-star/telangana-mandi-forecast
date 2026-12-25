@@ -2,63 +2,63 @@
   "crop": "Maize",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-24",
-  "currentPrice": 2412,
-  "forecastPrice": 2410,
-  "expectedChangePct": -0.1,
-  "rangeMin": 2410,
-  "rangeMax": 2412,
+  "asOf": "2026-12-25",
+  "currentPrice": 2506,
+  "forecastPrice": 2488,
+  "expectedChangePct": -0.7,
+  "rangeMin": 2488,
+  "rangeMax": 2504,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-25",
-      "forecast": 2412,
-      "lower": 2230,
-      "upper": 2594
+      "date": "2026-12-26",
+      "forecast": 2504,
+      "lower": 2322,
+      "upper": 2685
     },
     {
       "day": 2,
-      "date": "2026-12-26",
-      "forecast": 2412,
-      "lower": 2155,
-      "upper": 2669
+      "date": "2026-12-27",
+      "forecast": 2501,
+      "lower": 2244,
+      "upper": 2758
     },
     {
       "day": 3,
-      "date": "2026-12-27",
-      "forecast": 2411,
-      "lower": 2096,
-      "upper": 2726
+      "date": "2026-12-28",
+      "forecast": 2499,
+      "lower": 2184,
+      "upper": 2814
     },
     {
       "day": 4,
-      "date": "2026-12-28",
-      "forecast": 2411,
-      "lower": 2047,
-      "upper": 2775
+      "date": "2026-12-29",
+      "forecast": 2496,
+      "lower": 2132,
+      "upper": 2860
     },
     {
       "day": 5,
-      "date": "2026-12-29",
-      "forecast": 2411,
-      "lower": 2004,
-      "upper": 2817
+      "date": "2026-12-30",
+      "forecast": 2494,
+      "lower": 2087,
+      "upper": 2900
     },
     {
       "day": 6,
-      "date": "2026-12-30",
-      "forecast": 2410,
-      "lower": 1965,
-      "upper": 2856
+      "date": "2026-12-31",
+      "forecast": 2491,
+      "lower": 2046,
+      "upper": 2936
     },
     {
       "day": 7,
-      "date": "2026-12-31",
-      "forecast": 2410,
-      "lower": 1929,
-      "upper": 2891
+      "date": "2027-01-01",
+      "forecast": 2488,
+      "lower": 2007,
+      "upper": 2970
     }
   ]
 }

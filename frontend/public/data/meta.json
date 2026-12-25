@@ -1,6 +1,6 @@
 {
   "product": "Smart Mandi Advisory | Telangana",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "source": "Government of Telangana Agricultural Market Committee (AMC) & Agmarknet",
   "crops": [
     "Cotton",
@@ -23,6 +23,6 @@
   ],
   "totalRecords": 76710,
   "period": "2020-2026",
-  "lastPipelineRun": "2026-12-24T20:12:21.596015",
+  "lastPipelineRun": "2026-12-25T20:03:59.467626",
   "dataSourceMode": "local_cleaned_archive"
 }

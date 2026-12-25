@@ -2,63 +2,63 @@
   "crop": "Chilli",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-24",
-  "currentPrice": 14326,
-  "forecastPrice": 14326,
-  "expectedChangePct": -0.0,
-  "rangeMin": 14326,
-  "rangeMax": 14326,
+  "asOf": "2026-12-25",
+  "currentPrice": 14336,
+  "forecastPrice": 14304,
+  "expectedChangePct": -0.2,
+  "rangeMin": 14304,
+  "rangeMax": 14331,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-25",
-      "forecast": 14326,
-      "lower": 14144,
-      "upper": 14508
+      "date": "2026-12-26",
+      "forecast": 14331,
+      "lower": 14149,
+      "upper": 14513
     },
     {
       "day": 2,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "forecast": 14326,
       "lower": 14069,
-      "upper": 14583
+      "upper": 14584
     },
     {
       "day": 3,
-      "date": "2026-12-27",
-      "forecast": 14326,
-      "lower": 14011,
-      "upper": 14641
+      "date": "2026-12-28",
+      "forecast": 14322,
+      "lower": 14007,
+      "upper": 14637
     },
     {
       "day": 4,
-      "date": "2026-12-28",
-      "forecast": 14326,
-      "lower": 13963,
-      "upper": 14690
+      "date": "2026-12-29",
+      "forecast": 14317,
+      "lower": 13954,
+      "upper": 14681
     },
     {
       "day": 5,
-      "date": "2026-12-29",
-      "forecast": 14326,
-      "lower": 13920,
-      "upper": 14733
+      "date": "2026-12-30",
+      "forecast": 14313,
+      "lower": 13906,
+      "upper": 14719
     },
     {
       "day": 6,
-      "date": "2026-12-30",
-      "forecast": 14326,
-      "lower": 13881,
-      "upper": 14772
+      "date": "2026-12-31",
+      "forecast": 14308,
+      "lower": 13863,
+      "upper": 14753
     },
     {
       "day": 7,
-      "date": "2026-12-31",
-      "forecast": 14326,
-      "lower": 13845,
-      "upper": 14807
+      "date": "2027-01-01",
+      "forecast": 14304,
+      "lower": 13822,
+      "upper": 14785
     }
   ]
 }

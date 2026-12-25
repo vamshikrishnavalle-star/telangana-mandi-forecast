@@ -2,63 +2,63 @@
   "crop": "Maize",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-24",
-  "currentPrice": 2521,
-  "forecastPrice": 2529,
-  "expectedChangePct": 0.3,
-  "rangeMin": 2522,
-  "rangeMax": 2529,
+  "asOf": "2026-12-25",
+  "currentPrice": 2599,
+  "forecastPrice": 2593,
+  "expectedChangePct": -0.2,
+  "rangeMin": 2593,
+  "rangeMax": 2598,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-25",
-      "forecast": 2522,
-      "lower": 2340,
-      "upper": 2704
+      "date": "2026-12-26",
+      "forecast": 2598,
+      "lower": 2417,
+      "upper": 2780
     },
     {
       "day": 2,
-      "date": "2026-12-26",
-      "forecast": 2523,
-      "lower": 2266,
-      "upper": 2781
+      "date": "2026-12-27",
+      "forecast": 2598,
+      "lower": 2340,
+      "upper": 2855
     },
     {
       "day": 3,
-      "date": "2026-12-27",
-      "forecast": 2525,
-      "lower": 2210,
-      "upper": 2839
+      "date": "2026-12-28",
+      "forecast": 2597,
+      "lower": 2282,
+      "upper": 2912
     },
     {
       "day": 4,
-      "date": "2026-12-28",
-      "forecast": 2526,
-      "lower": 2162,
-      "upper": 2889
+      "date": "2026-12-29",
+      "forecast": 2596,
+      "lower": 2232,
+      "upper": 2959
     },
     {
       "day": 5,
-      "date": "2026-12-29",
-      "forecast": 2527,
-      "lower": 2120,
-      "upper": 2933
+      "date": "2026-12-30",
+      "forecast": 2595,
+      "lower": 2188,
+      "upper": 3001
     },
     {
       "day": 6,
-      "date": "2026-12-30",
-      "forecast": 2528,
-      "lower": 2083,
-      "upper": 2973
+      "date": "2026-12-31",
+      "forecast": 2594,
+      "lower": 2149,
+      "upper": 3039
     },
     {
       "day": 7,
-      "date": "2026-12-31",
-      "forecast": 2529,
-      "lower": 2048,
-      "upper": 3010
+      "date": "2027-01-01",
+      "forecast": 2593,
+      "lower": 2112,
+      "upper": 3074
     }
   ]
 }

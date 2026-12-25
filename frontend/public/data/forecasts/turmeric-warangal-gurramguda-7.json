@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Warangal Gurramguda",
   "horizon": 7,
-  "asOf": "2026-12-24",
-  "currentPrice": 10167,
-  "forecastPrice": 10183,
-  "expectedChangePct": 0.2,
-  "rangeMin": 10169,
-  "rangeMax": 10183,
+  "asOf": "2026-12-25",
+  "currentPrice": 10671,
+  "forecastPrice": 10632,
+  "expectedChangePct": -0.4,
+  "rangeMin": 10632,
+  "rangeMax": 10665,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-25",
-      "forecast": 10169,
-      "lower": 9987,
-      "upper": 10351
+      "date": "2026-12-26",
+      "forecast": 10665,
+      "lower": 10483,
+      "upper": 10847
     },
     {
       "day": 2,
-      "date": "2026-12-26",
-      "forecast": 10171,
-      "lower": 9914,
-      "upper": 10428
+      "date": "2026-12-27",
+      "forecast": 10660,
+      "lower": 10403,
+      "upper": 10917
     },
     {
       "day": 3,
-      "date": "2026-12-27",
-      "forecast": 10174,
-      "lower": 9859,
-      "upper": 10489
+      "date": "2026-12-28",
+      "forecast": 10654,
+      "lower": 10339,
+      "upper": 10969
     },
     {
       "day": 4,
-      "date": "2026-12-28",
-      "forecast": 10176,
-      "lower": 9812,
-      "upper": 10540
+      "date": "2026-12-29",
+      "forecast": 10649,
+      "lower": 10285,
+      "upper": 11012
     },
     {
       "day": 5,
-      "date": "2026-12-29",
-      "forecast": 10178,
-      "lower": 9772,
-      "upper": 10585
+      "date": "2026-12-30",
+      "forecast": 10643,
+      "lower": 10237,
+      "upper": 11050
     },
     {
       "day": 6,
-      "date": "2026-12-30",
-      "forecast": 10181,
-      "lower": 9735,
-      "upper": 10626
+      "date": "2026-12-31",
+      "forecast": 10638,
+      "lower": 10193,
+      "upper": 11083
     },
     {
       "day": 7,
-      "date": "2026-12-31",
-      "forecast": 10183,
-      "lower": 9702,
-      "upper": 10664
+      "date": "2027-01-01",
+      "forecast": 10632,
+      "lower": 10151,
+      "upper": 11113
     }
   ]
 }

@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-24",
-  "currentPrice": 10053,
-  "forecastPrice": 10044,
+  "asOf": "2026-12-25",
+  "currentPrice": 10202,
+  "forecastPrice": 10191,
   "expectedChangePct": -0.1,
-  "rangeMin": 10044,
-  "rangeMax": 10052,
+  "rangeMin": 10191,
+  "rangeMax": 10200,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-25",
-      "forecast": 10052,
-      "lower": 9870,
-      "upper": 10234
+      "date": "2026-12-26",
+      "forecast": 10200,
+      "lower": 10018,
+      "upper": 10382
     },
     {
       "day": 2,
-      "date": "2026-12-26",
-      "forecast": 10051,
-      "lower": 9794,
-      "upper": 10308
+      "date": "2026-12-27",
+      "forecast": 10198,
+      "lower": 9941,
+      "upper": 10456
     },
     {
       "day": 3,
-      "date": "2026-12-27",
-      "forecast": 10050,
-      "lower": 9735,
-      "upper": 10364
+      "date": "2026-12-28",
+      "forecast": 10197,
+      "lower": 9882,
+      "upper": 10512
     },
     {
       "day": 4,
-      "date": "2026-12-28",
-      "forecast": 10048,
-      "lower": 9685,
-      "upper": 10412
+      "date": "2026-12-29",
+      "forecast": 10195,
+      "lower": 9832,
+      "upper": 10559
     },
     {
       "day": 5,
-      "date": "2026-12-29",
-      "forecast": 10047,
-      "lower": 9640,
-      "upper": 10454
+      "date": "2026-12-30",
+      "forecast": 10194,
+      "lower": 9787,
+      "upper": 10600
     },
     {
       "day": 6,
-      "date": "2026-12-30",
-      "forecast": 10046,
-      "lower": 9600,
-      "upper": 10491
+      "date": "2026-12-31",
+      "forecast": 10192,
+      "lower": 9747,
+      "upper": 10638
     },
     {
       "day": 7,
-      "date": "2026-12-31",
-      "forecast": 10044,
-      "lower": 9563,
-      "upper": 10525
+      "date": "2027-01-01",
+      "forecast": 10191,
+      "lower": 9710,
+      "upper": 10672
     }
   ]
 }
