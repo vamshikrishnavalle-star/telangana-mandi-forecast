@@ -2,63 +2,63 @@
   "crop": "Chilli",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-25",
-  "currentPrice": 14103,
-  "forecastPrice": 14068,
+  "asOf": "2026-12-26",
+  "currentPrice": 14131,
+  "forecastPrice": 14105,
   "expectedChangePct": -0.2,
-  "rangeMin": 14068,
-  "rangeMax": 14098,
+  "rangeMin": 14105,
+  "rangeMax": 14127,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-26",
-      "forecast": 14098,
-      "lower": 13916,
-      "upper": 14280
+      "date": "2026-12-27",
+      "forecast": 14127,
+      "lower": 13945,
+      "upper": 14309
     },
     {
       "day": 2,
-      "date": "2026-12-27",
-      "forecast": 14093,
-      "lower": 13836,
-      "upper": 14350
+      "date": "2026-12-28",
+      "forecast": 14123,
+      "lower": 13866,
+      "upper": 14381
     },
     {
       "day": 3,
-      "date": "2026-12-28",
-      "forecast": 14088,
-      "lower": 13773,
-      "upper": 14403
+      "date": "2026-12-29",
+      "forecast": 14120,
+      "lower": 13805,
+      "upper": 14435
     },
     {
       "day": 4,
-      "date": "2026-12-29",
-      "forecast": 14083,
-      "lower": 13719,
-      "upper": 14447
+      "date": "2026-12-30",
+      "forecast": 14116,
+      "lower": 13753,
+      "upper": 14480
     },
     {
       "day": 5,
-      "date": "2026-12-30",
-      "forecast": 14078,
-      "lower": 13672,
-      "upper": 14485
-    },
-    {
-      "day": 6,
       "date": "2026-12-31",
-      "forecast": 14073,
-      "lower": 13628,
+      "forecast": 14113,
+      "lower": 13706,
       "upper": 14519
     },
     {
-      "day": 7,
+      "day": 6,
       "date": "2027-01-01",
-      "forecast": 14068,
-      "lower": 13587,
-      "upper": 14549
+      "forecast": 14109,
+      "lower": 13664,
+      "upper": 14554
+    },
+    {
+      "day": 7,
+      "date": "2027-01-02",
+      "forecast": 14105,
+      "lower": 13624,
+      "upper": 14586
     }
   ]
 }

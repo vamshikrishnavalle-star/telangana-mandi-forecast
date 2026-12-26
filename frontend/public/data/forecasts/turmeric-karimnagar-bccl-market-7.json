@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-25",
-  "currentPrice": 10299,
-  "forecastPrice": 10299,
-  "expectedChangePct": 0.0,
-  "rangeMin": 10299,
-  "rangeMax": 10299,
+  "asOf": "2026-12-26",
+  "currentPrice": 10549,
+  "forecastPrice": 10526,
+  "expectedChangePct": -0.2,
+  "rangeMin": 10526,
+  "rangeMax": 10545,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-26",
-      "forecast": 10299,
-      "lower": 10117,
-      "upper": 10480
+      "date": "2026-12-27",
+      "forecast": 10545,
+      "lower": 10364,
+      "upper": 10727
     },
     {
       "day": 2,
-      "date": "2026-12-27",
-      "forecast": 10299,
-      "lower": 10042,
-      "upper": 10556
+      "date": "2026-12-28",
+      "forecast": 10542,
+      "lower": 10285,
+      "upper": 10799
     },
     {
       "day": 3,
-      "date": "2026-12-28",
-      "forecast": 10299,
-      "lower": 9984,
-      "upper": 10614
+      "date": "2026-12-29",
+      "forecast": 10539,
+      "lower": 10224,
+      "upper": 10854
     },
     {
       "day": 4,
-      "date": "2026-12-29",
-      "forecast": 10299,
-      "lower": 9935,
-      "upper": 10662
+      "date": "2026-12-30",
+      "forecast": 10536,
+      "lower": 10172,
+      "upper": 10899
     },
     {
       "day": 5,
-      "date": "2026-12-30",
-      "forecast": 10299,
-      "lower": 9892,
-      "upper": 10705
+      "date": "2026-12-31",
+      "forecast": 10532,
+      "lower": 10126,
+      "upper": 10939
     },
     {
       "day": 6,
-      "date": "2026-12-31",
-      "forecast": 10299,
-      "lower": 9853,
-      "upper": 10744
+      "date": "2027-01-01",
+      "forecast": 10529,
+      "lower": 10084,
+      "upper": 10974
     },
     {
       "day": 7,
-      "date": "2027-01-01",
-      "forecast": 10299,
-      "lower": 9818,
-      "upper": 10780
+      "date": "2027-01-02",
+      "forecast": 10526,
+      "lower": 10045,
+      "upper": 11007
     }
   ]
 }
