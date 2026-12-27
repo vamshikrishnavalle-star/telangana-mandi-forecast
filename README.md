@@ -20,6 +20,22 @@
 
 ---
 
+## 📊 Key Results & System Architecture
+
+- **Best Model (100-Tree Random Forest, 30-Day Chronological Holdout):** **₹159.88/quintal MAE** (**27.5% error reduction** vs. Naive `₹220.45/q`), **1.87% MAPE**, **0.684 MASE**, and **81.20% directional accuracy** across 76,710 daily records (2020–2026).
+- **Decision Engine:** Combines 7–14 day forecasts with `0.1%/day` storage cost, `2.0%` risk buffer, and Haversine road-freight arbitrage across 10 Telangana AMCs.
+
+```mermaid
+flowchart LR
+    A["Agmarknet + Telangana Open Data + Open-Meteo"] --> B["Leakage-Safe Pipeline (76,710 rows)"]
+    B --> C["Random Forest / XGBoost / ARIMA(1,1,1)"]
+    C --> D["FastAPI Backend (Render) + Daily GitHub Actions"]
+    D --> E["Sell/Wait + Haversine Arbitrage Engine"]
+    E --> F["Bilingual EN/TE React + Leaflet Dashboard (Vercel)"]
+```
+
+---
+
 ## 🔌 Live API Endpoints
 
 Base URL: `https://telangana-mandi-forecast.onrender.com`
