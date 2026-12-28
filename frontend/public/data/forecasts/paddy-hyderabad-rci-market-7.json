@@ -2,7 +2,7 @@
   "crop": "Paddy",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "currentPrice": 2385,
   "forecastPrice": 2378,
   "expectedChangePct": -0.3,
@@ -13,49 +13,49 @@
   "points": [
     {
       "day": 1,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "forecast": 2384,
       "lower": 2202,
       "upper": 2566
     },
     {
       "day": 2,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "forecast": 2383,
       "lower": 2126,
       "upper": 2640
     },
     {
       "day": 3,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "forecast": 2382,
       "lower": 2067,
       "upper": 2697
     },
     {
       "day": 4,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "forecast": 2381,
-      "lower": 2018,
-      "upper": 2745
+      "lower": 2017,
+      "upper": 2744
     },
     {
       "day": 5,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "forecast": 2380,
-      "lower": 1974,
-      "upper": 2787
+      "lower": 1973,
+      "upper": 2786
     },
     {
       "day": 6,
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "forecast": 2379,
-      "lower": 1934,
-      "upper": 2825
+      "lower": 1933,
+      "upper": 2824
     },
     {
       "day": 7,
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "forecast": 2378,
       "lower": 1897,
       "upper": 2859

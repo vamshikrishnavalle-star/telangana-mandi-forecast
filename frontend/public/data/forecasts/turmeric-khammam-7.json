@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-27",
-  "currentPrice": 9959,
-  "forecastPrice": 9969,
-  "expectedChangePct": 0.1,
-  "rangeMin": 9960,
-  "rangeMax": 9969,
+  "asOf": "2026-12-28",
+  "currentPrice": 10284,
+  "forecastPrice": 10252,
+  "expectedChangePct": -0.3,
+  "rangeMin": 10252,
+  "rangeMax": 10280,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-28",
-      "forecast": 9960,
-      "lower": 9778,
-      "upper": 10142
+      "date": "2026-12-29",
+      "forecast": 10280,
+      "lower": 10098,
+      "upper": 10461
     },
     {
       "day": 2,
-      "date": "2026-12-29",
-      "forecast": 9962,
-      "lower": 9705,
-      "upper": 10219
+      "date": "2026-12-30",
+      "forecast": 10275,
+      "lower": 10018,
+      "upper": 10532
     },
     {
       "day": 3,
-      "date": "2026-12-30",
-      "forecast": 9963,
-      "lower": 9648,
-      "upper": 10278
+      "date": "2026-12-31",
+      "forecast": 10270,
+      "lower": 9955,
+      "upper": 10585
     },
     {
       "day": 4,
-      "date": "2026-12-31",
-      "forecast": 9964,
-      "lower": 9601,
-      "upper": 10328
+      "date": "2027-01-01",
+      "forecast": 10266,
+      "lower": 9902,
+      "upper": 10629
     },
     {
       "day": 5,
-      "date": "2027-01-01",
-      "forecast": 9966,
-      "lower": 9559,
-      "upper": 10372
+      "date": "2027-01-02",
+      "forecast": 10261,
+      "lower": 9854,
+      "upper": 10667
     },
     {
       "day": 6,
-      "date": "2027-01-02",
-      "forecast": 9967,
-      "lower": 9522,
-      "upper": 10412
+      "date": "2027-01-03",
+      "forecast": 10256,
+      "lower": 9811,
+      "upper": 10702
     },
     {
       "day": 7,
-      "date": "2027-01-03",
-      "forecast": 9969,
-      "lower": 9487,
-      "upper": 10450
+      "date": "2027-01-04",
+      "forecast": 10252,
+      "lower": 9771,
+      "upper": 10733
     }
   ]
 }

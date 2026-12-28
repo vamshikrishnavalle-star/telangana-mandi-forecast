@@ -2,63 +2,63 @@
   "crop": "Paddy",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-27",
-  "currentPrice": 2470,
-  "forecastPrice": 2436,
-  "expectedChangePct": -1.4,
-  "rangeMin": 2436,
-  "rangeMax": 2466,
+  "asOf": "2026-12-28",
+  "currentPrice": 2455,
+  "forecastPrice": 2441,
+  "expectedChangePct": -0.6,
+  "rangeMin": 2441,
+  "rangeMax": 2453,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-28",
-      "forecast": 2466,
-      "lower": 2284,
-      "upper": 2647
+      "date": "2026-12-29",
+      "forecast": 2453,
+      "lower": 2271,
+      "upper": 2635
     },
     {
       "day": 2,
-      "date": "2026-12-29",
-      "forecast": 2461,
-      "lower": 2204,
-      "upper": 2718
+      "date": "2026-12-30",
+      "forecast": 2451,
+      "lower": 2194,
+      "upper": 2708
     },
     {
       "day": 3,
-      "date": "2026-12-30",
-      "forecast": 2456,
-      "lower": 2141,
-      "upper": 2771
+      "date": "2026-12-31",
+      "forecast": 2449,
+      "lower": 2134,
+      "upper": 2764
     },
     {
       "day": 4,
-      "date": "2026-12-31",
-      "forecast": 2451,
-      "lower": 2087,
-      "upper": 2815
+      "date": "2027-01-01",
+      "forecast": 2447,
+      "lower": 2083,
+      "upper": 2810
     },
     {
       "day": 5,
-      "date": "2027-01-01",
-      "forecast": 2446,
-      "lower": 2039,
-      "upper": 2853
+      "date": "2027-01-02",
+      "forecast": 2445,
+      "lower": 2038,
+      "upper": 2851
     },
     {
       "day": 6,
-      "date": "2027-01-02",
-      "forecast": 2441,
-      "lower": 1996,
-      "upper": 2886
+      "date": "2027-01-03",
+      "forecast": 2443,
+      "lower": 1998,
+      "upper": 2888
     },
     {
       "day": 7,
-      "date": "2027-01-03",
-      "forecast": 2436,
-      "lower": 1955,
-      "upper": 2917
+      "date": "2027-01-04",
+      "forecast": 2441,
+      "lower": 1960,
+      "upper": 2922
     }
   ]
 }
