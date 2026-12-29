@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-28",
-  "currentPrice": 9406,
-  "forecastPrice": 9406,
+  "asOf": "2026-12-29",
+  "currentPrice": 9396,
+  "forecastPrice": 9395,
   "expectedChangePct": -0.0,
-  "rangeMin": 9406,
-  "rangeMax": 9406,
+  "rangeMin": 9395,
+  "rangeMax": 9396,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-29",
-      "forecast": 9406,
-      "lower": 9224,
-      "upper": 9588
+      "date": "2026-12-30",
+      "forecast": 9396,
+      "lower": 9214,
+      "upper": 9578
     },
     {
       "day": 2,
-      "date": "2026-12-30",
-      "forecast": 9406,
-      "lower": 9149,
-      "upper": 9663
+      "date": "2026-12-31",
+      "forecast": 9396,
+      "lower": 9139,
+      "upper": 9653
     },
     {
       "day": 3,
-      "date": "2026-12-31",
-      "forecast": 9406,
-      "lower": 9091,
-      "upper": 9721
+      "date": "2027-01-01",
+      "forecast": 9396,
+      "lower": 9081,
+      "upper": 9711
     },
     {
       "day": 4,
-      "date": "2027-01-01",
-      "forecast": 9406,
-      "lower": 9043,
-      "upper": 9770
+      "date": "2027-01-02",
+      "forecast": 9395,
+      "lower": 9032,
+      "upper": 9759
     },
     {
       "day": 5,
-      "date": "2027-01-02",
-      "forecast": 9406,
-      "lower": 9000,
-      "upper": 9813
+      "date": "2027-01-03",
+      "forecast": 9395,
+      "lower": 8989,
+      "upper": 9802
     },
     {
       "day": 6,
-      "date": "2027-01-03",
-      "forecast": 9406,
-      "lower": 8961,
-      "upper": 9852
+      "date": "2027-01-04",
+      "forecast": 9395,
+      "lower": 8950,
+      "upper": 9840
     },
     {
       "day": 7,
-      "date": "2027-01-04",
-      "forecast": 9406,
-      "lower": 8925,
-      "upper": 9887
+      "date": "2027-01-05",
+      "forecast": 9395,
+      "lower": 8914,
+      "upper": 9876
     }
   ]
 }

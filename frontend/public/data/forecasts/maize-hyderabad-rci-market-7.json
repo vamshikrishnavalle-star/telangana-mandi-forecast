@@ -2,63 +2,63 @@
   "crop": "Maize",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-28",
-  "currentPrice": 2494,
-  "forecastPrice": 2503,
+  "asOf": "2026-12-29",
+  "currentPrice": 2492,
+  "forecastPrice": 2500,
   "expectedChangePct": 0.3,
-  "rangeMin": 2496,
-  "rangeMax": 2503,
+  "rangeMin": 2493,
+  "rangeMax": 2500,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-29",
-      "forecast": 2496,
-      "lower": 2314,
-      "upper": 2677
+      "date": "2026-12-30",
+      "forecast": 2493,
+      "lower": 2311,
+      "upper": 2675
     },
     {
       "day": 2,
-      "date": "2026-12-30",
-      "forecast": 2497,
-      "lower": 2240,
-      "upper": 2754
+      "date": "2026-12-31",
+      "forecast": 2494,
+      "lower": 2237,
+      "upper": 2751
     },
     {
       "day": 3,
-      "date": "2026-12-31",
-      "forecast": 2498,
-      "lower": 2183,
-      "upper": 2813
+      "date": "2027-01-01",
+      "forecast": 2495,
+      "lower": 2180,
+      "upper": 2810
     },
     {
       "day": 4,
-      "date": "2027-01-01",
-      "forecast": 2499,
-      "lower": 2136,
-      "upper": 2863
+      "date": "2027-01-02",
+      "forecast": 2496,
+      "lower": 2133,
+      "upper": 2860
     },
     {
       "day": 5,
-      "date": "2027-01-02",
-      "forecast": 2501,
-      "lower": 2094,
-      "upper": 2907
+      "date": "2027-01-03",
+      "forecast": 2498,
+      "lower": 2091,
+      "upper": 2904
     },
     {
       "day": 6,
-      "date": "2027-01-03",
-      "forecast": 2502,
-      "lower": 2057,
-      "upper": 2947
+      "date": "2027-01-04",
+      "forecast": 2499,
+      "lower": 2053,
+      "upper": 2944
     },
     {
       "day": 7,
-      "date": "2027-01-04",
-      "forecast": 2503,
-      "lower": 2022,
-      "upper": 2984
+      "date": "2027-01-05",
+      "forecast": 2500,
+      "lower": 2019,
+      "upper": 2981
     }
   ]
 }

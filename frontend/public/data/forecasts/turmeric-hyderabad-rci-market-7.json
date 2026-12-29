@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-28",
-  "currentPrice": 10240,
-  "forecastPrice": 10238,
-  "expectedChangePct": -0.0,
-  "rangeMin": 10238,
-  "rangeMax": 10239,
+  "asOf": "2026-12-29",
+  "currentPrice": 10421,
+  "forecastPrice": 10414,
+  "expectedChangePct": -0.1,
+  "rangeMin": 10414,
+  "rangeMax": 10420,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-29",
-      "forecast": 10239,
-      "lower": 10058,
-      "upper": 10421
-    },
-    {
-      "day": 2,
       "date": "2026-12-30",
-      "forecast": 10239,
-      "lower": 9982,
-      "upper": 10496
-    },
-    {
-      "day": 3,
-      "date": "2026-12-31",
-      "forecast": 10239,
-      "lower": 9924,
-      "upper": 10554
-    },
-    {
-      "day": 4,
-      "date": "2027-01-01",
-      "forecast": 10239,
-      "lower": 9875,
+      "forecast": 10420,
+      "lower": 10238,
       "upper": 10602
     },
     {
-      "day": 5,
+      "day": 2,
+      "date": "2026-12-31",
+      "forecast": 10419,
+      "lower": 10162,
+      "upper": 10676
+    },
+    {
+      "day": 3,
+      "date": "2027-01-01",
+      "forecast": 10418,
+      "lower": 10103,
+      "upper": 10733
+    },
+    {
+      "day": 4,
       "date": "2027-01-02",
-      "forecast": 10238,
-      "lower": 9832,
-      "upper": 10645
+      "forecast": 10417,
+      "lower": 10053,
+      "upper": 10781
+    },
+    {
+      "day": 5,
+      "date": "2027-01-03",
+      "forecast": 10416,
+      "lower": 10009,
+      "upper": 10822
     },
     {
       "day": 6,
-      "date": "2027-01-03",
-      "forecast": 10238,
-      "lower": 9793,
-      "upper": 10683
+      "date": "2027-01-04",
+      "forecast": 10415,
+      "lower": 9969,
+      "upper": 10860
     },
     {
       "day": 7,
-      "date": "2027-01-04",
-      "forecast": 10238,
-      "lower": 9757,
-      "upper": 10719
+      "date": "2027-01-05",
+      "forecast": 10414,
+      "lower": 9933,
+      "upper": 10895
     }
   ]
 }

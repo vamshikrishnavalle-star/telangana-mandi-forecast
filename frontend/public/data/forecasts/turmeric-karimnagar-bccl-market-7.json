@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-28",
-  "currentPrice": 10377,
-  "forecastPrice": 10351,
-  "expectedChangePct": -0.2,
-  "rangeMin": 10351,
-  "rangeMax": 10373,
+  "asOf": "2026-12-29",
+  "currentPrice": 10440,
+  "forecastPrice": 10435,
+  "expectedChangePct": -0.0,
+  "rangeMin": 10435,
+  "rangeMax": 10439,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-29",
-      "forecast": 10373,
-      "lower": 10191,
-      "upper": 10555
+      "date": "2026-12-30",
+      "forecast": 10439,
+      "lower": 10257,
+      "upper": 10621
     },
     {
       "day": 2,
-      "date": "2026-12-30",
-      "forecast": 10369,
-      "lower": 10112,
-      "upper": 10626
+      "date": "2026-12-31",
+      "forecast": 10439,
+      "lower": 10181,
+      "upper": 10696
     },
     {
       "day": 3,
-      "date": "2026-12-31",
-      "forecast": 10366,
-      "lower": 10051,
-      "upper": 10680
+      "date": "2027-01-01",
+      "forecast": 10438,
+      "lower": 10123,
+      "upper": 10753
     },
     {
       "day": 4,
-      "date": "2027-01-01",
-      "forecast": 10362,
-      "lower": 9998,
-      "upper": 10725
+      "date": "2027-01-02",
+      "forecast": 10437,
+      "lower": 10073,
+      "upper": 10801
     },
     {
       "day": 5,
-      "date": "2027-01-02",
-      "forecast": 10358,
-      "lower": 9952,
-      "upper": 10765
+      "date": "2027-01-03",
+      "forecast": 10436,
+      "lower": 10030,
+      "upper": 10843
     },
     {
       "day": 6,
-      "date": "2027-01-03",
-      "forecast": 10354,
-      "lower": 9909,
-      "upper": 10800
+      "date": "2027-01-04",
+      "forecast": 10435,
+      "lower": 9990,
+      "upper": 10881
     },
     {
       "day": 7,
-      "date": "2027-01-04",
-      "forecast": 10351,
-      "lower": 9870,
-      "upper": 10832
+      "date": "2027-01-05",
+      "forecast": 10435,
+      "lower": 9954,
+      "upper": 10916
     }
   ]
 }
