@@ -1,44 +1,44 @@
 [
   {
     "yard": "Nizamabad",
-    "price": 2672,
-    "change7d": 3.2,
-    "arrivals": 828,
+    "price": 2659,
+    "change7d": 0.6,
+    "arrivals": 253,
     "advice": "Sell Now"
   },
   {
     "yard": "Warangal Gurramguda",
-    "price": 2598,
-    "change7d": 0.2,
-    "arrivals": 713,
-    "advice": "Sell Now"
-  },
-  {
-    "yard": "Karimnagar BCCL Market",
-    "price": 2496,
+    "price": 2549,
     "change7d": -0.7,
-    "arrivals": 184,
-    "advice": "Sell Now"
-  },
-  {
-    "yard": "Hyderabad RCI Market",
-    "price": 2492,
-    "change7d": -0.4,
-    "arrivals": 826,
+    "arrivals": 255,
     "advice": "Sell Now"
   },
   {
     "yard": "Adilabad",
-    "price": 2483,
-    "change7d": -0.2,
-    "arrivals": 616,
+    "price": 2549,
+    "change7d": 0.4,
+    "arrivals": 410,
+    "advice": "Sell Now"
+  },
+  {
+    "yard": "Karimnagar BCCL Market",
+    "price": 2462,
+    "change7d": -4.6,
+    "arrivals": 607,
+    "advice": "Sell Now"
+  },
+  {
+    "yard": "Hyderabad RCI Market",
+    "price": 2439,
+    "change7d": -1.5,
+    "arrivals": 472,
     "advice": "Sell Now"
   },
   {
     "yard": "Khammam",
-    "price": 2415,
-    "change7d": 2.5,
-    "arrivals": 607,
+    "price": 2435,
+    "change7d": 0.2,
+    "arrivals": 507,
     "advice": "Sell Now"
   },
   {

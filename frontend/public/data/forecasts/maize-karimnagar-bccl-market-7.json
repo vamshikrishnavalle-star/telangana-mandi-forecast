@@ -2,63 +2,63 @@
   "crop": "Maize",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-29",
-  "currentPrice": 2496,
-  "forecastPrice": 2506,
-  "expectedChangePct": 0.4,
-  "rangeMin": 2497,
-  "rangeMax": 2506,
+  "asOf": "2026-12-30",
+  "currentPrice": 2462,
+  "forecastPrice": 2483,
+  "expectedChangePct": 0.9,
+  "rangeMin": 2465,
+  "rangeMax": 2483,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-30",
-      "forecast": 2497,
-      "lower": 2315,
-      "upper": 2679
+      "date": "2026-12-31",
+      "forecast": 2465,
+      "lower": 2283,
+      "upper": 2647
     },
     {
       "day": 2,
-      "date": "2026-12-31",
-      "forecast": 2499,
-      "lower": 2241,
-      "upper": 2756
+      "date": "2027-01-01",
+      "forecast": 2468,
+      "lower": 2211,
+      "upper": 2725
     },
     {
       "day": 3,
-      "date": "2027-01-01",
-      "forecast": 2500,
-      "lower": 2185,
-      "upper": 2815
+      "date": "2027-01-02",
+      "forecast": 2471,
+      "lower": 2156,
+      "upper": 2786
     },
     {
       "day": 4,
-      "date": "2027-01-02",
-      "forecast": 2502,
-      "lower": 2138,
-      "upper": 2865
+      "date": "2027-01-03",
+      "forecast": 2474,
+      "lower": 2110,
+      "upper": 2837
     },
     {
       "day": 5,
-      "date": "2027-01-03",
-      "forecast": 2503,
-      "lower": 2096,
-      "upper": 2910
+      "date": "2027-01-04",
+      "forecast": 2477,
+      "lower": 2070,
+      "upper": 2883
     },
     {
       "day": 6,
-      "date": "2027-01-04",
-      "forecast": 2504,
-      "lower": 2059,
-      "upper": 2950
+      "date": "2027-01-05",
+      "forecast": 2480,
+      "lower": 2034,
+      "upper": 2925
     },
     {
       "day": 7,
-      "date": "2027-01-05",
-      "forecast": 2506,
-      "lower": 2025,
-      "upper": 2987
+      "date": "2027-01-06",
+      "forecast": 2483,
+      "lower": 2002,
+      "upper": 2964
     }
   ]
 }

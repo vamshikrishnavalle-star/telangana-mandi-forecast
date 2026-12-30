@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-29",
-  "currentPrice": 10344,
-  "forecastPrice": 10339,
-  "expectedChangePct": -0.0,
-  "rangeMin": 10339,
-  "rangeMax": 10343,
+  "asOf": "2026-12-30",
+  "currentPrice": 10360,
+  "forecastPrice": 10389,
+  "expectedChangePct": 0.3,
+  "rangeMin": 10364,
+  "rangeMax": 10389,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-30",
-      "forecast": 10343,
-      "lower": 10161,
-      "upper": 10525
+      "date": "2026-12-31",
+      "forecast": 10364,
+      "lower": 10182,
+      "upper": 10546
     },
     {
       "day": 2,
-      "date": "2026-12-31",
-      "forecast": 10342,
-      "lower": 10085,
-      "upper": 10599
+      "date": "2027-01-01",
+      "forecast": 10368,
+      "lower": 10111,
+      "upper": 10625
     },
     {
       "day": 3,
-      "date": "2027-01-01",
-      "forecast": 10342,
-      "lower": 10027,
-      "upper": 10657
+      "date": "2027-01-02",
+      "forecast": 10372,
+      "lower": 10057,
+      "upper": 10687
     },
     {
       "day": 4,
-      "date": "2027-01-02",
-      "forecast": 10341,
-      "lower": 9977,
-      "upper": 10705
+      "date": "2027-01-03",
+      "forecast": 10377,
+      "lower": 10013,
+      "upper": 10740
     },
     {
       "day": 5,
-      "date": "2027-01-03",
-      "forecast": 10340,
-      "lower": 9934,
-      "upper": 10747
+      "date": "2027-01-04",
+      "forecast": 10381,
+      "lower": 9974,
+      "upper": 10787
     },
     {
       "day": 6,
-      "date": "2027-01-04",
-      "forecast": 10340,
-      "lower": 9894,
-      "upper": 10785
+      "date": "2027-01-05",
+      "forecast": 10385,
+      "lower": 9940,
+      "upper": 10831
     },
     {
       "day": 7,
-      "date": "2027-01-05",
-      "forecast": 10339,
-      "lower": 9858,
-      "upper": 10820
+      "date": "2027-01-06",
+      "forecast": 10389,
+      "lower": 9908,
+      "upper": 10871
     }
   ]
 }

@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Karimnagar BCCL Market",
   "horizon": 7,
-  "asOf": "2026-12-29",
-  "currentPrice": 9353,
-  "forecastPrice": 9309,
-  "expectedChangePct": -0.5,
-  "rangeMin": 9309,
-  "rangeMax": 9347,
+  "asOf": "2026-12-30",
+  "currentPrice": 9619,
+  "forecastPrice": 9553,
+  "expectedChangePct": -0.7,
+  "rangeMin": 9553,
+  "rangeMax": 9609,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-30",
-      "forecast": 9347,
-      "lower": 9165,
-      "upper": 9529
+      "date": "2026-12-31",
+      "forecast": 9609,
+      "lower": 9428,
+      "upper": 9791
     },
     {
       "day": 2,
-      "date": "2026-12-31",
-      "forecast": 9341,
-      "lower": 9084,
-      "upper": 9598
+      "date": "2027-01-01",
+      "forecast": 9600,
+      "lower": 9343,
+      "upper": 9857
     },
     {
       "day": 3,
-      "date": "2027-01-01",
-      "forecast": 9335,
-      "lower": 9020,
-      "upper": 9649
+      "date": "2027-01-02",
+      "forecast": 9590,
+      "lower": 9276,
+      "upper": 9905
     },
     {
       "day": 4,
-      "date": "2027-01-02",
-      "forecast": 9328,
-      "lower": 8965,
-      "upper": 9692
+      "date": "2027-01-03",
+      "forecast": 9581,
+      "lower": 9217,
+      "upper": 9945
     },
     {
       "day": 5,
-      "date": "2027-01-03",
-      "forecast": 9322,
-      "lower": 8915,
-      "upper": 9728
+      "date": "2027-01-04",
+      "forecast": 9572,
+      "lower": 9165,
+      "upper": 9978
     },
     {
       "day": 6,
-      "date": "2027-01-04",
-      "forecast": 9316,
-      "lower": 8870,
-      "upper": 9761
+      "date": "2027-01-05",
+      "forecast": 9562,
+      "lower": 9117,
+      "upper": 10007
     },
     {
       "day": 7,
-      "date": "2027-01-05",
-      "forecast": 9309,
-      "lower": 8828,
-      "upper": 9790
+      "date": "2027-01-06",
+      "forecast": 9553,
+      "lower": 9072,
+      "upper": 10034
     }
   ]
 }
