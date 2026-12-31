@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Adilabad",
   "horizon": 7,
-  "asOf": "2026-12-30",
-  "currentPrice": 10360,
-  "forecastPrice": 10389,
+  "asOf": "2026-12-31",
+  "currentPrice": 10345,
+  "forecastPrice": 10372,
   "expectedChangePct": 0.3,
-  "rangeMin": 10364,
-  "rangeMax": 10389,
+  "rangeMin": 10349,
+  "rangeMax": 10372,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-31",
-      "forecast": 10364,
-      "lower": 10182,
-      "upper": 10546
+      "date": "2027-01-01",
+      "forecast": 10349,
+      "lower": 10167,
+      "upper": 10531
     },
     {
       "day": 2,
-      "date": "2027-01-01",
-      "forecast": 10368,
-      "lower": 10111,
-      "upper": 10625
+      "date": "2027-01-02",
+      "forecast": 10353,
+      "lower": 10096,
+      "upper": 10610
     },
     {
       "day": 3,
-      "date": "2027-01-02",
-      "forecast": 10372,
-      "lower": 10057,
-      "upper": 10687
+      "date": "2027-01-03",
+      "forecast": 10357,
+      "lower": 10042,
+      "upper": 10672
     },
     {
       "day": 4,
-      "date": "2027-01-03",
-      "forecast": 10377,
-      "lower": 10013,
-      "upper": 10740
+      "date": "2027-01-04",
+      "forecast": 10361,
+      "lower": 9997,
+      "upper": 10724
     },
     {
       "day": 5,
-      "date": "2027-01-04",
-      "forecast": 10381,
-      "lower": 9974,
-      "upper": 10787
+      "date": "2027-01-05",
+      "forecast": 10365,
+      "lower": 9958,
+      "upper": 10771
     },
     {
       "day": 6,
-      "date": "2027-01-05",
-      "forecast": 10385,
-      "lower": 9940,
-      "upper": 10831
+      "date": "2027-01-06",
+      "forecast": 10369,
+      "lower": 9923,
+      "upper": 10814
     },
     {
       "day": 7,
-      "date": "2027-01-06",
-      "forecast": 10389,
-      "lower": 9908,
-      "upper": 10871
+      "date": "2027-01-07",
+      "forecast": 10372,
+      "lower": 9891,
+      "upper": 10853
     }
   ]
 }

@@ -2,63 +2,63 @@
   "crop": "Paddy",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-30",
-  "currentPrice": 2290,
-  "forecastPrice": 2289,
-  "expectedChangePct": -0.0,
-  "rangeMin": 2289,
-  "rangeMax": 2290,
+  "asOf": "2026-12-31",
+  "currentPrice": 2277,
+  "forecastPrice": 2274,
+  "expectedChangePct": -0.1,
+  "rangeMin": 2274,
+  "rangeMax": 2276,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-31",
-      "forecast": 2290,
-      "lower": 2108,
-      "upper": 2472
+      "date": "2027-01-01",
+      "forecast": 2276,
+      "lower": 2094,
+      "upper": 2458
     },
     {
       "day": 2,
-      "date": "2027-01-01",
-      "forecast": 2290,
-      "lower": 2033,
-      "upper": 2547
+      "date": "2027-01-02",
+      "forecast": 2276,
+      "lower": 2019,
+      "upper": 2533
     },
     {
       "day": 3,
-      "date": "2027-01-02",
-      "forecast": 2290,
-      "lower": 1975,
-      "upper": 2605
+      "date": "2027-01-03",
+      "forecast": 2275,
+      "lower": 1960,
+      "upper": 2590
     },
     {
       "day": 4,
-      "date": "2027-01-03",
-      "forecast": 2290,
-      "lower": 1926,
-      "upper": 2653
+      "date": "2027-01-04",
+      "forecast": 2275,
+      "lower": 1911,
+      "upper": 2638
     },
     {
       "day": 5,
-      "date": "2027-01-04",
-      "forecast": 2290,
-      "lower": 1883,
-      "upper": 2696
+      "date": "2027-01-05",
+      "forecast": 2274,
+      "lower": 1868,
+      "upper": 2681
     },
     {
       "day": 6,
-      "date": "2027-01-05",
-      "forecast": 2289,
-      "lower": 1844,
-      "upper": 2735
+      "date": "2027-01-06",
+      "forecast": 2274,
+      "lower": 1829,
+      "upper": 2719
     },
     {
       "day": 7,
-      "date": "2027-01-06",
-      "forecast": 2289,
-      "lower": 1808,
-      "upper": 2770
+      "date": "2027-01-07",
+      "forecast": 2274,
+      "lower": 1792,
+      "upper": 2755
     }
   ]
 }

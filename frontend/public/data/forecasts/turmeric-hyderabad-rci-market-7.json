@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Hyderabad RCI Market",
   "horizon": 7,
-  "asOf": "2026-12-30",
-  "currentPrice": 10348,
-  "forecastPrice": 10342,
-  "expectedChangePct": -0.1,
-  "rangeMin": 10342,
-  "rangeMax": 10347,
+  "asOf": "2026-12-31",
+  "currentPrice": 10860,
+  "forecastPrice": 10641,
+  "expectedChangePct": -2.0,
+  "rangeMin": 10641,
+  "rangeMax": 10829,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-31",
-      "forecast": 10347,
-      "lower": 10165,
-      "upper": 10529
+      "date": "2027-01-01",
+      "forecast": 10829,
+      "lower": 10647,
+      "upper": 11010
     },
     {
       "day": 2,
-      "date": "2027-01-01",
-      "forecast": 10346,
-      "lower": 10089,
-      "upper": 10603
+      "date": "2027-01-02",
+      "forecast": 10797,
+      "lower": 10540,
+      "upper": 11054
     },
     {
       "day": 3,
-      "date": "2027-01-02",
-      "forecast": 10346,
-      "lower": 10031,
-      "upper": 10660
+      "date": "2027-01-03",
+      "forecast": 10766,
+      "lower": 10451,
+      "upper": 11081
     },
     {
       "day": 4,
-      "date": "2027-01-03",
-      "forecast": 10345,
-      "lower": 9981,
-      "upper": 10708
+      "date": "2027-01-04",
+      "forecast": 10735,
+      "lower": 10371,
+      "upper": 11098
     },
     {
       "day": 5,
-      "date": "2027-01-04",
-      "forecast": 10344,
-      "lower": 9937,
-      "upper": 10750
+      "date": "2027-01-05",
+      "forecast": 10703,
+      "lower": 10297,
+      "upper": 11110
     },
     {
       "day": 6,
-      "date": "2027-01-05",
-      "forecast": 10343,
-      "lower": 9898,
-      "upper": 10788
+      "date": "2027-01-06",
+      "forecast": 10672,
+      "lower": 10227,
+      "upper": 11117
     },
     {
       "day": 7,
-      "date": "2027-01-06",
-      "forecast": 10342,
-      "lower": 9861,
-      "upper": 10823
+      "date": "2027-01-07",
+      "forecast": 10641,
+      "lower": 10160,
+      "upper": 11122
     }
   ]
 }

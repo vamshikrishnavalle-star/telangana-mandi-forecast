@@ -2,63 +2,63 @@
   "crop": "Cotton",
   "yard": "Khammam",
   "horizon": 7,
-  "asOf": "2026-12-30",
-  "currentPrice": 9526,
-  "forecastPrice": 9486,
-  "expectedChangePct": -0.4,
-  "rangeMin": 9486,
-  "rangeMax": 9520,
+  "asOf": "2026-12-31",
+  "currentPrice": 9590,
+  "forecastPrice": 9533,
+  "expectedChangePct": -0.6,
+  "rangeMin": 9533,
+  "rangeMax": 9582,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-31",
-      "forecast": 9520,
-      "lower": 9338,
-      "upper": 9702
+      "date": "2027-01-01",
+      "forecast": 9582,
+      "lower": 9400,
+      "upper": 9764
     },
     {
       "day": 2,
-      "date": "2027-01-01",
-      "forecast": 9514,
-      "lower": 9257,
-      "upper": 9771
+      "date": "2027-01-02",
+      "forecast": 9574,
+      "lower": 9317,
+      "upper": 9831
     },
     {
       "day": 3,
-      "date": "2027-01-02",
-      "forecast": 9509,
-      "lower": 9194,
-      "upper": 9824
+      "date": "2027-01-03",
+      "forecast": 9565,
+      "lower": 9251,
+      "upper": 9880
     },
     {
       "day": 4,
-      "date": "2027-01-03",
-      "forecast": 9503,
-      "lower": 9139,
-      "upper": 9867
+      "date": "2027-01-04",
+      "forecast": 9557,
+      "lower": 9194,
+      "upper": 9921
     },
     {
       "day": 5,
-      "date": "2027-01-04",
-      "forecast": 9497,
-      "lower": 9091,
-      "upper": 9904
+      "date": "2027-01-05",
+      "forecast": 9549,
+      "lower": 9143,
+      "upper": 9956
     },
     {
       "day": 6,
-      "date": "2027-01-05",
-      "forecast": 9492,
-      "lower": 9046,
-      "upper": 9937
+      "date": "2027-01-06",
+      "forecast": 9541,
+      "lower": 9096,
+      "upper": 9986
     },
     {
       "day": 7,
-      "date": "2027-01-06",
-      "forecast": 9486,
-      "lower": 9005,
-      "upper": 9967
+      "date": "2027-01-07",
+      "forecast": 9533,
+      "lower": 9052,
+      "upper": 10014
     }
   ]
 }

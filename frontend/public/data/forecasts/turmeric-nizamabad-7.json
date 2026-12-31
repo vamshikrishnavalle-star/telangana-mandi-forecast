@@ -2,63 +2,63 @@
   "crop": "Turmeric",
   "yard": "Nizamabad",
   "horizon": 7,
-  "asOf": "2026-12-30",
-  "currentPrice": 10322,
-  "forecastPrice": 10324,
+  "asOf": "2026-12-31",
+  "currentPrice": 10301,
+  "forecastPrice": 10302,
   "expectedChangePct": 0.0,
-  "rangeMin": 10322,
-  "rangeMax": 10324,
+  "rangeMin": 10301,
+  "rangeMax": 10302,
   "confidence": 0.95,
   "model": "Random Forest",
   "points": [
     {
       "day": 1,
-      "date": "2026-12-31",
-      "forecast": 10322,
-      "lower": 10140,
-      "upper": 10504
+      "date": "2027-01-01",
+      "forecast": 10301,
+      "lower": 10119,
+      "upper": 10483
     },
     {
       "day": 2,
-      "date": "2027-01-01",
-      "forecast": 10322,
-      "lower": 10065,
-      "upper": 10580
+      "date": "2027-01-02",
+      "forecast": 10301,
+      "lower": 10044,
+      "upper": 10558
     },
     {
       "day": 3,
-      "date": "2027-01-02",
-      "forecast": 10323,
-      "lower": 10008,
-      "upper": 10638
+      "date": "2027-01-03",
+      "forecast": 10301,
+      "lower": 9986,
+      "upper": 10616
     },
     {
       "day": 4,
-      "date": "2027-01-03",
-      "forecast": 10323,
-      "lower": 9959,
-      "upper": 10687
+      "date": "2027-01-04",
+      "forecast": 10301,
+      "lower": 9938,
+      "upper": 10665
     },
     {
       "day": 5,
-      "date": "2027-01-04",
-      "forecast": 10323,
-      "lower": 9917,
-      "upper": 10730
+      "date": "2027-01-05",
+      "forecast": 10302,
+      "lower": 9895,
+      "upper": 10708
     },
     {
       "day": 6,
-      "date": "2027-01-05",
-      "forecast": 10324,
-      "lower": 9878,
-      "upper": 10769
+      "date": "2027-01-06",
+      "forecast": 10302,
+      "lower": 9856,
+      "upper": 10747
     },
     {
       "day": 7,
-      "date": "2027-01-06",
-      "forecast": 10324,
-      "lower": 9843,
-      "upper": 10805
+      "date": "2027-01-07",
+      "forecast": 10302,
+      "lower": 9821,
+      "upper": 10783
     }
   ]
 }
